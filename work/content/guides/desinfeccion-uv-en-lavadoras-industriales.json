@@ -1,0 +1,104 @@
+{
+  "slug": "desinfeccion-uv-en-lavadoras-industriales",
+  "category": "Elegir máquinas",
+  "title": "¿Para qué sirve la desinfección UV en una lavadora industrial?",
+  "seo_title": "Desinfección UV en lavadoras industriales",
+  "description": "Las lavadoras LamaLux llevan dos lámparas UV que trabajan durante todo el lavado y centrifugado. Para qué sirven, qué no sustituyen y qué modelos las tienen.",
+  "answer": "La desinfección UV añade luz ultravioleta al ciclo como apoyo a la higiene del lavado. En las lavadoras LamaLux, dos lámparas UV funcionan durante todo el lavado y centrifugado. Complementa al detergente y a la temperatura, no los sustituye.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "2",
+      "l": "lámparas UV en cada lavadora"
+    },
+    {
+      "v": "10",
+      "l": "modelos con UV: 6 lavadoras y 4 columnas"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Cómo funciona",
+      "p": [
+        "La luz ultravioleta se usa en muchos sectores para higienizar superficies, aire y agua. En nuestras lavadoras, dos lámparas UV trabajan durante todo el lavado y el centrifugado."
+      ],
+      "figure": "uv"
+    },
+    {
+      "h2": "Para qué sirve",
+      "p": [
+        "Aporta un extra de higiene donde hay mucha rotación de ropa o de usuarios."
+      ],
+      "list": [
+        "Autoservicio, donde cada cliente usa la máquina después de otro.",
+        "Ropa de residencias, hostels y alojamientos con mucha rotación.",
+        "Textiles de hostelería, como mantelería y uniformes."
+      ],
+      "quote": "impecables"
+    },
+    {
+      "h2": "Qué no hace",
+      "p": [
+        "No sustituye al detergente, a la temperatura ni a un programa adecuado. No publicamos porcentajes de eliminación de microorganismos.",
+        "Si tu actividad tiene requisitos sanitarios concretos, consúltalos con tu técnico o con la administración."
+      ],
+      "note_t": "Ojo con lo que prometes",
+      "note": "Habla de un extra de higiene, no de porcentajes de desinfección: no hay una cifra publicada que los respalde."
+    },
+    {
+      "h2": "Qué modelos la llevan",
+      "p": [
+        "Las seis lavadoras soft mount y la lavadora de las cuatro columnas:"
+      ],
+      "list": [
+        "Lavadoras: LX13-W, LX16-W, LX22-W, LX27-W, LX35-W y LX45-W.",
+        "Columnas: LX13-WD, LX16-WD, LX22-WD y LX27-WD (en la lavadora de abajo)."
+      ]
+    },
+    {
+      "h2": "Cómo contarlo a tus clientes",
+      "p": [
+        "En autoservicio, la higiene preocupa a mucha gente. Un cartel que explique que las lavadoras llevan lámparas UV ayuda a que el cliente lo sepa."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué lavadoras LamaLux tienen UV?",
+      "a": "Las seis lavadoras soft mount, de LX13-W a LX45-W, y la lavadora de las columnas LX13-WD a LX27-WD."
+    },
+    {
+      "q": "¿Funciona también en el centrifugado?",
+      "a": "Sí. Las dos lámparas trabajan durante todo el lavado y el centrifugado."
+    },
+    {
+      "q": "¿Sustituye a lavar a alta temperatura?",
+      "a": "No, es un complemento. La temperatura y el detergente siguen siendo la base de la higiene."
+    },
+    {
+      "q": "¿Cuánto consumen las lámparas?",
+      "a": "No tenemos ese dato publicado. Pregúntanos por WhatsApp al +34 613 856 675."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX22-W",
+    "LX45-W",
+    "LX13-WD"
+  ],
+  "related": [
+    "programas-de-lavado-industrial",
+    "lavanderia-para-residencias-de-estudiantes",
+    "lavanderia-para-hostels-y-apartamentos-turisticos",
+    "mantenimiento-de-lavadoras-industriales"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir precio de lavadoras con UV",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de desinfección UV. Quiero precio de lavadoras.",
+    "title": "¿Higiene que tus clientes noten?",
+    "text": "Te proponemos lavadoras con UV para tu local y te enviamos el precio."
+  }
+}

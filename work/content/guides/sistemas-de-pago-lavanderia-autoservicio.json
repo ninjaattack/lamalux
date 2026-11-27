@@ -1,0 +1,127 @@
+{
+  "slug": "sistemas-de-pago-lavanderia-autoservicio",
+  "category": "Pago y gestión",
+  "title": "¿Qué sistemas de pago puede tener una lavandería autoservicio?",
+  "seo_title": "Sistemas de pago para lavandería autoservicio",
+  "description": "Monedas, fichas, QR, tarjeta, monedero digital y app. El monedero de las máquinas LamaLux acepta hasta 12 tipos de monedas o fichas y pago sin efectivo.",
+  "answer": "Una lavandería autoservicio puede cobrar con monedas, fichas, QR, tarjeta, monedero digital y app. El monedero programable de las máquinas LamaLux admite hasta 12 tipos de monedas o fichas, y también QR, tarjeta y app. Combinar varios sistemas evita perder clientes que no llevan suelto.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "6",
+      "l": "formas de pago combinables"
+    },
+    {
+      "v": "12",
+      "l": "tipos de monedas o fichas en el monedero"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Las formas de pago",
+      "figure": "payments",
+      "p": [
+        "Combinar varios sistemas evita perder clientes que no llevan suelto."
+      ],
+      "quote": "varias opciones de pago"
+    },
+    {
+      "h2": "Monedas y fichas",
+      "p": [
+        "El monedero programable acepta hasta 12 tipos de monedas o fichas. Las fichas te sirven para bonos, promociones o clientes de empresa.",
+        "Con efectivo tendrás que vaciar el monedero y gestionar el cambio."
+      ]
+    },
+    {
+      "h2": "QR y tarjeta",
+      "p": [
+        "El cliente paga escaneando un código QR o con tarjeta. No necesita monedas y tú manejas menos efectivo. Es la opción natural en locales sin personal, como hostels o apartamentos turísticos."
+      ],
+      "photos": [
+        "pago-tamarit",
+        "interior-tamarit"
+      ]
+    },
+    {
+      "h2": "Monedero digital y app",
+      "p": [
+        "El monedero digital y la app permiten pagar desde el móvil. Con la app, el cliente ve qué máquina está libre, la reserva y paga. También recibe avisos y recompensas, y tú, informes de ingresos y ocupación."
+      ]
+    },
+    {
+      "h2": "Cómo elegir la combinación",
+      "table": {
+        "cap": "Qué combinación encaja con tu cliente",
+        "head": [
+          "Tu cliente",
+          "Empieza por",
+          "Añade"
+        ],
+        "rows": [
+          [
+            "Vecinos de barrio que pagan en efectivo",
+            "Monedas o fichas",
+            "Tarjeta"
+          ],
+          [
+            "Estudiantes",
+            "App con reservas",
+            "QR y tarjeta"
+          ],
+          [
+            "Turistas y huéspedes",
+            "Tarjeta y QR",
+            "App"
+          ],
+          [
+            "Residencia que incluye lavados en la cuota",
+            "Fichas",
+            "App con reservas"
+          ]
+        ],
+        "src": "Formas de pago de las máquinas LamaLux"
+      },
+      "p2": [
+        "Con el [control a distancia](/guias/control-remoto-de-lavanderias/) cambias precios sin ir a la tienda, uses el sistema de pago que uses."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo combinar varios sistemas de pago?",
+      "a": "Sí. Además de monedas o fichas, las máquinas LamaLux admiten QR, tarjeta y app. Te ayudamos a elegir la combinación."
+    },
+    {
+      "q": "¿Cuántos tipos de fichas acepta el monedero?",
+      "a": "Hasta 12 tipos de monedas o fichas."
+    },
+    {
+      "q": "¿Qué comisión tiene el pago con tarjeta?",
+      "a": "Depende del proveedor de pago. Pregúntanos por WhatsApp al +34 613 856 675."
+    },
+    {
+      "q": "¿Puedo cambiar los precios a distancia?",
+      "a": "Sí. Con el control a distancia cambias precios, programas y duración de los ciclos."
+    }
+  ],
+  "models": [],
+  "related": [
+    "app-de-reservas-para-lavanderias",
+    "precios-de-una-lavanderia-autoservicio",
+    "control-remoto-de-lavanderias",
+    "como-funciona-una-lavanderia-autoservicio"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir precio con el pago incluido",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de sistemas de pago. Quiero precio de máquinas con pago integrado.",
+    "title": "¿Cobrar como prefieren tus clientes?",
+    "text": "Te proponemos máquinas con el pago que encaja y te enviamos el precio."
+  },
+  "stats_src": [
+    "Datos del catálogo LamaLux",
+    "/catalogo/LamaLux-catalogo-ES.pdf"
+  ]
+}

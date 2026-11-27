@@ -1,0 +1,5703 @@
+{
+  "head" : {
+    "vars" : [ "m", "mLabel", "pop", "date", "ccaa", "ccaaLabel", "prov", "provLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181359"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54929"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5748"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "83803"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Talavera de la Reina"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla-La Mancha"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Toledo"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q203040"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81978"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "89983"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "El Puerto de Santa María"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Cádiz"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q210093"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q82142"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "59862"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Motril"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Granada"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q210887"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81978"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "70012"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Sanlúcar de Barrameda"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Cádiz"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q215822"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54932"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5748"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "45565"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Puertollano"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla-La Mancha"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Ciudad Real"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q221749"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54936"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "98533"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Torrevieja"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Alicante"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q241767"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81977"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5777"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "40132"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Plasencia"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Extremadura"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Cáceres"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q257707"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54936"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "39709"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Santa Pola"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Alicante"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q273413"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95088"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "39659"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Écija"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Sevilla"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q277302"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81978"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "90864"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Chiclana de la Frontera"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Cádiz"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q281272"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95025"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "55633"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Linares"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Jaén"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q353618"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q99976"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "50021"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Adeje"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Santa Cruz de Tenerife"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q385070"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54942"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "37915"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Burriana"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Castellón"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q428954"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95088"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "38761"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Los Palacios y Villafranca"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Sevilla"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q484552"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81978"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "126589"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Algeciras"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Cádiz"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q484799"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95028"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "159786"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Marbella"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Málaga"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q487786"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54936"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "84560"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Orihuela"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Alicante"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q487801"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93366"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3995"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "102986"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Baracaldo"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "País Vasco"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Vizcaya"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q487981"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54936"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "77327"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Benidorm"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Alicante"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q488869"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95028"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "78338"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Benalmádena"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Málaga"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q489205"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95088"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "142519"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Dos Hermanas"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Sevilla"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q491667"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54936"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "60247"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "San Vicente del Raspeig"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Alicante"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q492420"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93366"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3995"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "75752"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Guecho"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "País Vasco"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Vizcaya"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q492735"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95028"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "85211"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Fuengirola"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Málaga"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q492737"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95028"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "71329"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Torremolinos"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Málaga"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q492741"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95028"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "86048"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Vélez-Málaga"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Málaga"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q492744"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95028"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "95104"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Mijas"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Málaga"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q492748"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95028"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "79621"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Estepona"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Málaga"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q493933"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81802"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "91440"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "El Ejido"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Almería"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q494777"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54936"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "61468"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Alcoy"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Alicante"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q494781"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95088"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "77474"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Alcalá de Guadaíra"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Sevilla"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q499184"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81802"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "111240"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Roquetas de Mar"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Almería"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q504598"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81972"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "43408"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Lucena"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Córdoba"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q528530"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95025"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "35610"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andújar"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Jaén"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q540185"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95080"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "46150"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Puerto del Rosario"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Las Palmas"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q572041"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95028"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "41849"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Antequera"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Málaga"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q608985"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54936"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "55222"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Elda"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Alicante"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q636120"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81803"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5777"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "37986"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Don Benito"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Extremadura"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Badajoz"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q646725"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54936"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "47261"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Denia"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Alicante"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q647543"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95080"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "70811"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Arrecife"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Las Palmas"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q681893"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95010"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3995"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "39363"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Rentería"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "País Vasco"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Guipúzcoa"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q693258"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95080"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "54291"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "San Bartolomé de Tirajana"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Las Palmas"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q716384"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95080"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "39232"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Arucas"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Las Palmas"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q738674"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95080"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "78584"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Santa Lucía de Tirajana"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Las Palmas"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q741765"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81978"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "93338"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "San Fernando"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Cádiz"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q753825"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95088"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "52403"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Utrera"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Sevilla"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q794315"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54925"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5748"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "35924"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Azuqueca de Henares"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla-La Mancha"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Guadalajara"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q820229"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54932"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5748"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "37060"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Tomelloso"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla-La Mancha"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Ciudad Real"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q846159"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81978"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "42527"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Puerto Real"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Cádiz"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q931780"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54939"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "48236"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Alcira"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Valencia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q935589"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54936"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "37449"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Villajoyosa"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Alicante"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q698246"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q99976"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "87793"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Arona"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Santa Cruz de Tenerife"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q920391"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q99976"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "42514"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "La Orotava"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Santa Cruz de Tenerife"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q943431"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q99976"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "58752"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Granadilla de Abona"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Santa Cruz de Tenerife"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q953876"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q99976"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "37867"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Los Realejos"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Santa Cruz de Tenerife"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q973641"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54939"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "37012"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Onteniente"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Valencia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q976528"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95028"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "45066"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Alhaurín de la Torre"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Málaga"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1146785"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95088"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "40724"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "La Rinconada"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Sevilla"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1248474"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95028"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "52454"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Rincón de la Victoria"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Málaga"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1447391"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95088"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "48017"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Mairena del Aljarafe"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Sevilla"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5818"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81972"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "323262"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Córdoba"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Córdoba"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5836"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54929"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5748"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "87216"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Toledo"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla-La Mancha"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Toledo"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8356"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q71097"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5739"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "302614"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Valladolid"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla y León"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Valladolid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8378"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55269"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5739"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "77466"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Palencia"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla y León"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Palencia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8717"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95088"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "689423"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Sevilla"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Sevilla"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8810"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q82142"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "233975"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Granada"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Granada"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8851"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95028"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "599063"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Málaga"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Málaga"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9580"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55271"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5739"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "177402"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Burgos"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla y León"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Burgos"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10305"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55180"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4040"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "693091"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Zaragoza"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Aragón"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Zaragoza"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10400"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81802"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "205468"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Almería"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Almería"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11953"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54925"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5748"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "92834"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Guadalajara"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla-La Mancha"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Guadalajara"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11959"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54936"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "366221"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Alicante"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Alicante"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11967"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55182"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4040"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "55454"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Huesca"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Aragón"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Huesca"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11974"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95080"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "381868"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Las Palmas de Gran Canaria"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Las Palmas"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11994"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55271"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5739"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "36622"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Miranda de Ebro"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla y León"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Burgos"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12155"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55276"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5739"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "41025"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Soria"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla y León"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Soria"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12164"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q71140"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5739"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "63186"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ponferrada"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla y León"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de León"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12246"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95015"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "143215"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Huelva"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Huelva"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12292"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54942"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "53623"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Villarreal"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Castellón"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12303"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81978"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "213634"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Jerez de la Frontera"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Cádiz"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12442"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54939"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "47079"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Mislata"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Valencia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13148"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81978"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "64499"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "La Línea de la Concepción"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Cádiz"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14323"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81803"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5777"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "60225"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Mérida"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Extremadura"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Badajoz"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14328"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q99976"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "211957"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Santa Cruz de Tenerife"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Santa Cruz de Tenerife"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14336"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54955"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4040"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "36655"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Teruel"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Aragón"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Teruel"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15095"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54889"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5748"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "175400"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Albacete"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla-La Mancha"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Albacete"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15092"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54942"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "183711"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castellón de la Plana"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Castellón"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15093"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54932"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5748"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "76217"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ciudad Real"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla-La Mancha"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Ciudad Real"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15098"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54888"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5748"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "53600"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Cuenca"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla-La Mancha"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Cuenca"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15678"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81977"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5777"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "96651"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Cáceres"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Extremadura"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Cáceres"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15679"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81803"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5777"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "150209"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Badajoz"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Extremadura"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Badajoz"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15682"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81978"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "109950"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Cádiz"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Cádiz"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15681"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95025"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "112235"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Jaén"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Jaén"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15684"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55283"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5739"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "52375"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Segovia"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla y León"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Segovia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15688"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55288"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5739"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "59107"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ávila"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla y León"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Ávila"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15695"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q71080"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5739"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "146110"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Salamanca"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla y León"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Salamanca"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15699"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q71140"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5739"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "123446"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "León"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla y León"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de León"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15696"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q71113"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5739"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "59815"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Zamora"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla y León"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Zamora"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23042"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54939"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "76019"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Paterna"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Valencia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q33532"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54939"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "83135"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Gandía"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Valencia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46940"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q24004405"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "203208"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Alcalá de Henares"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Provincia de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47483"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54939"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "73031"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Sagunto"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Valencia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54898"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q99976"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "161108"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "San Cristóbal de La Laguna"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Santa Cruz de Tenerife"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55688"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54939"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "41299"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Burjasot"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Valencia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55845"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95080"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "104168"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Telde"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Las Palmas"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q161945"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54939"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "90928"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Torrente"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Valencia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q200201"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95010"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3995"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "63835"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Irún"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "País Vasco"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Guipúzcoa"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q548441"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93366"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3995"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "44843"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Portugalete"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "País Vasco"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Vizcaya"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q765496"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93366"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3995"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "40274"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Basauri"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "País Vasco"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Vizcaya"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q917886"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93366"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3995"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "46442"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Santurce"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "País Vasco"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Vizcaya"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8692"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93366"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3995"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "351124"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Bilbao"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "País Vasco"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Vizcaya"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8818"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54939"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "840792"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Valencia"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "provincia de Valencia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10313"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q95010"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3995"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "189866"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "San Sebastián"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "País Vasco"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Guipúzcoa"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14318"
+      },
+      "prov" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81801"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3995"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "260699"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Vitoria"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "País Vasco"
+      },
+      "provLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Álava"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q77433"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "195734"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Leganés"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q162615"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5772"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "220704"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Cartagena"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Región de Murcia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q164197"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "80512"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Coslada"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q187826"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "214817"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Móstoles"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q249941"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5772"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "37811"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Águilas"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Región de Murcia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q427505"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "73625"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Majadahonda"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q473914"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107356467"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "55337"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ibiza"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Islas Baleares"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q484717"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "96992"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "San Sebastián de los Reyes"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q486792"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "63040"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Aranjuez"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q487679"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "123342"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Alcobendas"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q489839"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "143526"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Torrejón de Ardoz"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q491786"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107356467"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "53793"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Calviá"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Islas Baleares"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q497692"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "60419"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Arganda del Rey"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q592747"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "99037"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Las Rozas de Madrid"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q639422"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "89770"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Pozuelo de Alarcón"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q644481"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "103148"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Rivas-Vaciamadrid"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q735759"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "67274"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Collado Villalba"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q824651"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "137471"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Parla"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q840373"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "85972"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Valdemoro"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q842211"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "39059"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "San Fernando de Henares"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q909718"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "56651"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Pinto"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q910410"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "54592"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Tres Cantos"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q913277"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5772"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "35449"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Mazarrón"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Región de Murcia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q917883"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5772"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "78458"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Molina de Segura"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Región de Murcia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q927498"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107356467"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "40502"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Llucmajor"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Islas Baleares"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q931116"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5772"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "36453"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Yecla"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Región de Murcia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q949880"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5772"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "41479"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Torre-Pacheco"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Región de Murcia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q950940"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107356467"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "40422"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Marrachí"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Islas Baleares"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954542"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5772"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "43876"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Alcantarilla"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Región de Murcia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q983465"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107356467"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "42479"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Santa Eulalia del Río"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Islas Baleares"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q987453"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5772"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "36524"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "San Javier"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Región de Murcia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q988688"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107356467"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "36262"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Inca"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Islas Baleares"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1014709"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5772"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "35577"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Cieza"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Región de Murcia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1615953"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "36758"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Galapagar"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1641013"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "66349"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Boadilla del Monte"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1778172"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "38075"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Arroyomolinos"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "3506730"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Madrid"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8802"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "193238"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Getafe"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8826"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107356467"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "434786"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Palma de Mallorca"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Islas Baleares"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10372"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "175719"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Alcorcón"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12225"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5772"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "479405"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Murcia"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Región de Murcia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12233"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3946"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "175425"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Santander"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Cantabria"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14325"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5727"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "152150"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Logroño"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "La Rioja"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47571"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5772"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "98969"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Lorca"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Región de Murcia"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q49567"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107356467"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "49153"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Manacor"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Islas Baleares"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54902"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "190076"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Fuenlabrada"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55480"
+      },
+      "ccaa" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "58730"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Colmenar Viejo"
+      },
+      "ccaaLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    } ]
+  }
+}

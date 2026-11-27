@@ -1,0 +1,134 @@
+{
+  "slug": "lavanderia-propia-para-hoteles-y-restaurantes",
+  "category": "Por tipo de negocio",
+  "title": "¿Qué máquinas necesita la lavandería propia de un hotel o restaurante?",
+  "seo_title": "Lavandería propia para hoteles y restaurantes",
+  "description": "Para la lavandería propia de un hotel o restaurante encajan lavadoras de 22 a 45 kg y secadoras de 27 o 33 kg, con calefacción eléctrica, por vapor o agua caliente.",
+  "answer": "La lavandería propia (OPL) de un hotel o restaurante suele usar lavadoras de 22 a 45 kg y secadoras de 27 o 33 kg. Las lavadoras LamaLux calientan con electricidad, agua caliente o vapor, y las secadoras con gas, electricidad o vapor. La capacidad exacta depende de los kilos de ropa que laves al día.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "45",
+      "u": "kg",
+      "l": "lavadora más grande, LX45-W"
+    },
+    {
+      "v": "560",
+      "u": "L",
+      "l": "tambor de la secadora LX33-DS"
+    },
+    {
+      "v": "3",
+      "l": "formas de calentar: electricidad, agua caliente o vapor"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Lavadoras de 22 a 45 kg",
+      "p": [
+        "Todas son soft mount: no necesitan bancada de acero ni hormigón."
+      ],
+      "spec": {
+        "cat": "w",
+        "keys": [
+          "load",
+          "vol",
+          "spin",
+          "water",
+          "size",
+          "net"
+        ],
+        "models": [
+          "LX22-W",
+          "LX27-W",
+          "LX35-W",
+          "LX45-W"
+        ],
+        "cap": "Lavadoras para lavandería propia"
+      }
+    },
+    {
+      "h2": "Secadoras de 27 y 33 kg",
+      "p": [
+        "La LX27-DS (477 L) y la LX33-DS (560 L) tienen giro inverso automático, para que la ropa de cama no se enrede, y puerta grande que abre 180°. Llevan filtro de pelusa y sensores con corte de emergencia."
+      ],
+      "spec": {
+        "cat": "ds",
+        "keys": [
+          "load",
+          "vol",
+          "heat",
+          "gas",
+          "size"
+        ],
+        "models": [
+          "LX27-DS",
+          "LX33-DS"
+        ],
+        "cap": "Secadoras para lavandería propia"
+      }
+    },
+    {
+      "h2": "Calefacción por vapor o agua caliente",
+      "p": [
+        "Si tu hotel ya tiene caldera de vapor o de agua caliente, puedes usarla para calentar las lavadoras y, con vapor, también las secadoras. Así reduces la potencia eléctrica que necesitas."
+      ]
+    },
+    {
+      "h2": "Programas y química",
+      "p": [
+        "En la pantalla táctil creas, editas y guardas programas para sábanas, toallas, mantelería o uniformes. Con la [dosificación automática](/guias/dosificacion-automatica-de-detergente/) de detergente líquido, cada programa recibe la dosis exacta.",
+        "La desinfección UV usa dos lámparas durante todo el lavado y el centrifugado."
+      ]
+    },
+    {
+      "h2": "Equipos de partida",
+      "p": [
+        "Nuestros conjuntos orientativos para hoteles y restaurantes, por superficie de la lavandería:"
+      ],
+      "tool": "plans",
+      "tool_cfg": {
+        "k0": "hotel"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué capacidad necesita mi hotel?",
+      "a": "Depende de las habitaciones, la ocupación y los cambios de ropa. Escríbenos por WhatsApp al +34 613 856 675 y te proponemos máquinas."
+    },
+    {
+      "q": "¿Puedo usar mi caldera de vapor?",
+      "a": "Sí. Las lavadoras y las secadoras LamaLux admiten calefacción por vapor."
+    },
+    {
+      "q": "¿Cuánto pesa la lavadora más grande?",
+      "a": "La LX45-W pesa 880 kg netos y mide 1099 × 1464 × 1719 mm (ancho × fondo × alto)."
+    },
+    {
+      "q": "¿Me ayudáis con la instalación?",
+      "a": "Sí. LamaLux te acompaña en la instalación y la puesta en marcha."
+    }
+  ],
+  "models": [
+    "LX22-W",
+    "LX45-W",
+    "LX27-DS",
+    "LX33-DS"
+  ],
+  "related": [
+    "que-es-una-lavanderia-opl",
+    "dosificacion-automatica-de-detergente",
+    "requisitos-de-instalacion-lavadora-industrial",
+    "desinfeccion-uv-en-lavadoras-industriales"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir precio para mi hotel",
+    "biz": "Hotel o restaurante",
+    "msg": "He leído la guía de lavandería propia para hoteles y restaurantes.",
+    "title": "¿Lavas en casa la ropa de tu hotel?",
+    "text": "El botón lleva el conjunto que has elegido arriba. Te enviamos máquinas y precio."
+  }
+}

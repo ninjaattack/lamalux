@@ -1,0 +1,169 @@
+{
+  "slug": "lavadora-industrial-o-domestica",
+  "category": "Elegir máquinas",
+  "title": "¿Qué diferencia hay entre una lavadora industrial y una doméstica?",
+  "seo_title": "Lavadora industrial o doméstica: diferencias",
+  "description": "Capacidad, uso diario, centrifugado, calefacción, pago e instalación. Las diferencias reales entre una lavadora industrial LamaLux y una doméstica, con datos.",
+  "answer": "Una lavadora industrial está hecha para lavar muchas cargas al día en un negocio: las LamaLux cargan de 13 a 45 kg, están diseñadas para 35.000 ciclos, cobran con monedero, QR, tarjeta o app y necesitan desagüe de 3\" y una línea eléctrica potente. Una doméstica de gran capacidad empieza en 10 kg, según la OCU, y está pensada para una casa.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "13 a 45",
+      "u": "kg",
+      "l": "carga de las lavadoras LamaLux"
+    },
+    {
+      "v": "10",
+      "u": "kg",
+      "l": "desde aquí, «gran capacidad» en doméstica según la OCU"
+    },
+    {
+      "v": "35.000",
+      "l": "ciclos de vida útil de diseño, LamaLux"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Las diferencias, de un vistazo",
+      "table": {
+        "cap": "Lavadora industrial LamaLux frente a doméstica",
+        "head": [
+          "",
+          "Industrial LamaLux",
+          "Doméstica"
+        ],
+        "rows": [
+          [
+            "Carga",
+            "De 13 a 45 kg; tambor de 116 a 423 L",
+            "«Gran capacidad» desde 10 kg, según la OCU"
+          ],
+          [
+            "Centrifugado",
+            "800 a 1000 rpm con tambor de 635 a 890 mm; factor G 325 a 363",
+            "Modelos de 1200 y de 1400 o 1600 rpm, según Xataka"
+          ],
+          [
+            "Uso",
+            "Diseñada para 35.000 ciclos; 48 horas de prueba de carga",
+            "Uso en una casa"
+          ],
+          [
+            "Calefacción",
+            "Eléctrica de 9 a 27 kW, agua caliente o vapor",
+            "Eléctrica"
+          ],
+          [
+            "Pago",
+            "Monedas, fichas, QR, tarjeta o app",
+            "No tiene"
+          ],
+          [
+            "Programas",
+            "Los creas y guardas; pantalla en 16 idiomas; control a distancia",
+            "Según el modelo"
+          ],
+          [
+            "Instalación",
+            "Agua de 3/4\" o 1\", desagüe de 3\"; de 396 a 880 kg",
+            "Toma de agua y desagüe de una vivienda"
+          ]
+        ],
+        "src": "Fuentes: ficha técnica LamaLux, OCU (agosto de 2026) y Xataka (abril de 2026)"
+      }
+    },
+    {
+      "h2": "Capacidad",
+      "p": [
+        "La OCU llama «gran capacidad» a las domésticas de 10 kg o más, con ejemplos de 10 y 10,5 kg. La lavadora LamaLux más pequeña carga 13 kg y la mayor, 45 kg."
+      ],
+      "figure": "lineup"
+    },
+    {
+      "h2": "Centrifugado: no mires solo las rpm",
+      "p": [
+        "Muchas domésticas giran más deprisa: Xataka compara modelos de 1200 y de 1400 o 1600 rpm. Pero la fuerza del centrifugado depende también del diámetro del tambor. Las LamaLux giran a 800 a 1000 rpm con tambores de 635 a 890 mm y tienen un factor G de 325 a 363. Te lo explicamos en [qué es el factor G](/guias/que-es-el-factor-g/)."
+      ]
+    },
+    {
+      "h2": "Hecha para el uso de un negocio",
+      "p": [
+        "Una lavandería lava muchas cargas al día, de clientes distintos. Por eso las LamaLux llevan monedero y pago sin efectivo, programas que editas, desinfección UV y control a distancia."
+      ],
+      "big": {
+        "v": "35.000",
+        "l": "ciclos de vida útil de diseño, y 48 horas de prueba de carga por máquina antes de salir."
+      }
+    },
+    {
+      "h2": "¿Una industrial en casa?",
+      "p": [
+        "Normalmente no encaja. Necesita desagüe de 3\", toma de agua de 3/4\" o 1\" y una línea con la potencia de su calefacción, de 9 a 27 kW según el modelo. Mide al menos 839 mm de ancho y pesa de 396 a 880 kg.",
+        "Para casa, mira una doméstica de gran capacidad. Para un negocio, una industrial."
+      ],
+      "spec": {
+        "cat": "w",
+        "keys": [
+          "load",
+          "heat",
+          "water",
+          "drain",
+          "net"
+        ],
+        "cap": "Lo que pide una lavadora industrial LamaLux"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo poner una lavadora industrial en casa?",
+      "a": "Normalmente no encaja: pide desagüe de 3\", agua de 3/4\" o 1\", una línea eléctrica para 9 a 27 kW de calefacción y pesa de 396 a 880 kg. Para casa, mejor una doméstica de gran capacidad."
+    },
+    {
+      "q": "¿Por qué una industrial centrifuga a menos rpm?",
+      "a": "Porque su tambor es mucho mayor. La fuerza depende de las rpm y del diámetro: las LamaLux llegan a un factor G de 363."
+    },
+    {
+      "q": "¿Puedo usar una doméstica en mi lavandería autoservicio?",
+      "a": "No está pensada para eso: no lleva monedero ni pago y está hecha para el uso de una casa."
+    },
+    {
+      "q": "¿Cuánto cuesta una lavadora industrial?",
+      "a": "LamaLux no publica precios: te enviamos el de cada modelo por WhatsApp al +34 613 856 675."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX16-W",
+    "LX22-W",
+    "LX45-W"
+  ],
+  "related": [
+    "que-capacidad-de-lavadora-industrial-elegir",
+    "que-es-el-factor-g",
+    "lavadora-industrial-nueva-o-de-segunda-mano",
+    "requisitos-de-instalacion-lavadora-industrial"
+  ],
+  "sources": [
+    {
+      "t": "OCU: lavadoras de gran capacidad (21 de agosto de 2026)",
+      "u": "https://www.ocu.org/electrodomesticos/lavadora/noticias/lavadoras-gran-capacidad"
+    },
+    {
+      "t": "Xataka: 1200 frente a 1400 o 1600 rpm en lavadoras (14 de abril de 2026)",
+      "u": "https://www.xataka.com/seleccion/1200-vs-1400-1600-rpm-lavadoras-merece-pena-pagar-extra-centrifugar-rapido"
+    }
+  ],
+  "quiz": {
+    "label": "Pedir precio de lavadoras industriales",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de lavadora industrial o doméstica. Quiero precio de lavadoras industriales.",
+    "title": "¿Es para un negocio?",
+    "text": "Dinos qué negocio tienes y te proponemos lavadoras con precio."
+  },
+  "stats_src": [
+    "Fuentes: ficha técnica LamaLux y OCU",
+    "#sobre-esta-guia"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "requisitos-de-instalacion-lavadora-industrial",
+  "category": "Instalación y uso",
+  "title": "¿Qué necesitas para instalar una lavadora industrial?",
+  "seo_title": "Requisitos para instalar una lavadora industrial",
+  "description": "Una lavadora LamaLux necesita agua de 3/4\" o 1\", desagüe de 3\" y potencia según el modelo. Al ser soft mount, no lleva bancada. Medidas, peso y comprobador de puerta.",
+  "answer": "Una lavadora industrial LamaLux necesita una toma de agua de 3/4\" (LX13-W a LX27-W) o de 1\" (LX35-W y LX45-W), un desagüe de 3\" y una línea eléctrica con potencia para su calefacción y su motor. Al ser soft mount, no necesita bancada de acero ni hormigón. La tensión y las fases de cada modelo confírmalas con LamaLux antes de preparar el local.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "3/4\" o 1\"",
+      "l": "entrada de agua según el modelo"
+    },
+    {
+      "v": "3\"",
+      "l": "desagüe en todas"
+    },
+    {
+      "v": "396 a 880",
+      "u": "kg",
+      "l": "peso neto, de LX13-W a LX45-W"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Agua y desagüe",
+      "p": [
+        "La entrada de agua es de 3/4\" en LX13-W, LX16-W, LX22-W y LX27-W, y de 1\" en LX35-W y LX45-W.",
+        "Todas llevan desagüe de 3\". Prevé la salida al saneamiento cerca de cada máquina. Si vas a calentar con agua caliente o vapor, necesitarás también esa toma."
+      ]
+    },
+    {
+      "h2": "Potencia eléctrica por modelo",
+      "p": [
+        "La calefacción eléctrica es lo que más potencia pide. Pásale estos datos a tu electricista para que dimensione la línea:"
+      ],
+      "spec": {
+        "cat": "w",
+        "keys": [
+          "load",
+          "heat",
+          "motor",
+          "water",
+          "drain"
+        ],
+        "cap": "Lavadoras: potencia y conexiones"
+      },
+      "p2": [
+        "Suma todo tu equipo en [potencia eléctrica de una lavandería](/guias/potencia-electrica-para-una-lavanderia/)."
+      ]
+    },
+    {
+      "h2": "Medidas y peso",
+      "p": [
+        "Comprueba que la máquina pasa por la puerta del local y que el suelo aguanta el peso. Medidas en ancho × fondo × alto:"
+      ],
+      "spec": {
+        "cat": "w",
+        "keys": [
+          "size",
+          "net"
+        ],
+        "cap": "Lavadoras: medidas y peso neto"
+      },
+      "tool": "fit"
+    },
+    {
+      "h2": "Sin bancada: soft mount",
+      "p": [
+        "Las lavadoras LamaLux son soft mount, con suspensión propia. No necesitan bancada de acero ni hormigón. Se colocan con transpalé y se conectan a luz y agua.",
+        "Te acompañamos en la instalación y la puesta en marcha."
+      ],
+      "figure": "softhard"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Tengo que hacer una bancada de hormigón?",
+      "a": "No. Las lavadoras LamaLux son soft mount, con suspensión propia, y se colocan con transpalé."
+    },
+    {
+      "q": "¿Qué tensión necesita la lavadora?",
+      "a": "Depende del modelo. Confírmalo con LamaLux por WhatsApp (+34 613 856 675) antes de encargar la instalación eléctrica."
+    },
+    {
+      "q": "¿Puedo calentar el agua sin electricidad?",
+      "a": "Sí. Las lavadoras LamaLux pueden calentar con electricidad, agua caliente o vapor."
+    },
+    {
+      "q": "¿Qué datos os paso para preparar la instalación?",
+      "a": "Los metros del local, las tomas de agua, luz y gas que tienes y tu tipo de cliente. Con eso te proponemos máquinas y presupuesto."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX22-W",
+    "LX35-W",
+    "LX45-W"
+  ],
+  "related": [
+    "requisitos-de-instalacion-secadora-industrial",
+    "potencia-electrica-para-una-lavanderia",
+    "lavadora-soft-mount-o-hard-mount",
+    "distribucion-de-una-lavanderia-autoservicio"
+  ],
+  "sources": [
+    {
+      "t": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión (BOE)",
+      "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099"
+    }
+  ],
+  "quiz": {
+    "label": "Pedir fichas de instalación",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de instalación de lavadoras. Necesito fichas y precio.",
+    "title": "¿Preparas la instalación?",
+    "text": "Te enviamos las fichas de las lavadoras que te encajan y el precio."
+  }
+}

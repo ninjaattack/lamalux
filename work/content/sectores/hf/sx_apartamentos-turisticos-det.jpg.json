@@ -1,0 +1,11 @@
+{
+ "model": "higgsfield-ai/soul/standard",
+ "payload": {
+  "prompt": "Close-up of a set of fresh folded white sheets and towels with a small sprig of lavender on a bed in a Mediterranean holiday apartment, ready for the next guests, soft sunlight. Photorealistic editorial still life, shot on a full-frame camera, 50mm lens, natural soft daylight, realistic fabric texture and fibres, shallow depth of field, calm and premium, Spain. No washing machines, no dryers, no appliances of any kind in the frame. No people's faces. Absolutely no text, no letters, no logos, no labels, no signage, no numbers anywhere in the image.",
+  "aspect_ratio": "4:3",
+  "resolution": "720p",
+  "num_images": 1
+ },
+ "request_id": "01a1d7bf-d7fc-7ce3-a345-913044e0acdb",
+ "usd": 0.094
+}

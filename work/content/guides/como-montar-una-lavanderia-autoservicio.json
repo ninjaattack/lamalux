@@ -1,0 +1,167 @@
+{
+  "slug": "como-montar-una-lavanderia-autoservicio",
+  "category": "Montar tu lavandería",
+  "title": "¿Cómo montar una lavandería autoservicio?",
+  "seo_title": "Cómo montar una lavandería autoservicio paso a paso",
+  "description": "Local, permiso municipal, tomas de agua, luz y gas, máquinas, sistema de pago y apertura. Los 8 pasos para montar una lavandería autoservicio, con plazos reales.",
+  "answer": "Para montar una lavandería autoservicio necesitas un local bien situado, el permiso de actividad del ayuntamiento, las instalaciones de agua, desagüe, luz, gas y salida de aire, las máquinas y un sistema de pago. Elige las máquinas antes de reformar, porque marcan las tomas que necesitas. Después solo queda probar todo y abrir.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "24",
+      "u": "h",
+      "l": "salida desde almacén tras el pago"
+    },
+    {
+      "v": "3 a 4",
+      "u": "meses",
+      "l": "si la máquina es bajo pedido"
+    },
+    {
+      "v": "48",
+      "u": "h",
+      "l": "de prueba de carga por máquina"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Los pasos, de un vistazo",
+      "steps": [
+        {
+          "t": "Busca el local",
+          "d": "Zona con pisos pequeños, estudiantes o turismo, a pie de calle y con agua, desagüe y salida posible para el aire."
+        },
+        {
+          "t": "Pregunta por el permiso",
+          "d": "En el ayuntamiento, antes de firmar el alquiler: licencia de actividad o declaración responsable."
+        },
+        {
+          "t": "Elige las máquinas",
+          "d": "Marcan las tomas de agua, luz y gas y el sitio que necesitas."
+        },
+        {
+          "t": "Pide el presupuesto",
+          "d": "Nos cuentas metros, tomas y tipo de cliente; te proponemos máquinas y precio."
+        },
+        {
+          "t": "Prepara las instalaciones",
+          "d": "Agua, desagüe, luz, gas y salida de aire, con empresas instaladoras habilitadas."
+        },
+        {
+          "t": "Recibe e instala",
+          "d": "Desde almacén sale en 24 horas tras el pago; bajo pedido, de 3 a 4 meses. Te acompañamos en la instalación."
+        },
+        {
+          "t": "Configura precios y pagos",
+          "d": "Monedas, fichas, QR, tarjeta o app. Programas y precios desde la pantalla o a distancia."
+        },
+        {
+          "t": "Prueba y abre",
+          "d": "Lavados de prueba con todas las máquinas antes del primer cliente."
+        }
+      ]
+    },
+    {
+      "h2": "1. Busca el local",
+      "p": [
+        "Busca una zona con muchos pisos pequeños, estudiantes o turismo. Comprueba que tenga agua, desagüe y un recorrido posible para el aire de las secadoras. Te lo contamos en [cómo elegir el local](/guias/como-elegir-local-para-una-lavanderia-autoservicio/)."
+      ],
+      "photos": [
+        "escaparate-valladolid",
+        "interior-valladolid"
+      ]
+    },
+    {
+      "h2": "2. Pregunta por el permiso",
+      "p": [
+        "Según el ayuntamiento, será una licencia de actividad o una declaración responsable. Pregunta antes de firmar el alquiler. También tienes que darte de alta como autónomo o crear una sociedad.",
+        "Los detalles, en [licencias para abrir una lavandería](/guias/licencias-para-abrir-una-lavanderia-autoservicio/) y en [qué epígrafe del IAE elegir](/guias/epigrafe-iae-de-una-lavanderia-autoservicio/)."
+      ]
+    },
+    {
+      "h2": "3. Elige las máquinas",
+      "p": [
+        "Elígelas antes de reformar: de ellas dependen las tomas y el espacio. Lo que cuesta todo junto, en [cuánto cuesta montar una lavandería](/guias/cuanto-cuesta-montar-una-lavanderia-autoservicio/). Estos son nuestros conjuntos de partida por superficie:"
+      ],
+      "tool": "plans"
+    },
+    {
+      "h2": "4. Prepara las instalaciones",
+      "p": [
+        "Planifica las tomas con el equipo ya elegido."
+      ],
+      "list": [
+        "Agua: entrada de 3/4\" en las lavadoras LX13-W a LX27-W y de 1\" en LX35-W y LX45-W.",
+        "Desagüe de 3\" en cada lavadora.",
+        "Luz con potencia para motores y calefacción. Suma la tuya en [potencia eléctrica de una lavandería](/guias/potencia-electrica-para-una-lavanderia/).",
+        "Secadoras: salida de aire de 200 mm y, si son de gas, entrada de gas de 1/2\"."
+      ],
+      "note_t": "Quién hace la instalación",
+      "note": "La instalación eléctrica la hace una empresa instaladora, como pide el Reglamento electrotécnico para baja tensión. La de gas, una empresa instaladora de gas habilitada."
+    },
+    {
+      "h2": "5. Máquinas, pago y apertura",
+      "p": [
+        "Las lavadoras LamaLux son soft mount: no necesitan bancada, se colocan con transpalé y se conectan a luz y agua. El monedero acepta hasta 12 tipos de monedas o fichas, y también QR, tarjeta y app.",
+        "Antes de abrir, revisa precios y programas y haz lavados de prueba."
+      ]
+    },
+    {
+      "h2": "6. Cómo te ayuda LamaLux",
+      "p": [
+        "Nos cuentas tu local: metros, tomas de agua, luz y gas y tipo de cliente. Te proponemos máquinas y presupuesto. Después vienen el pago, el envío, la instalación y la apertura.",
+        "Cada máquina pasa 48 horas de prueba de carga después del montaje. Te acompañamos en la instalación y la puesta en marcha. La misma empresa está detrás de las 17 lavanderías Flander de Valencia.",
+        "Si prefieres abrir con marca y acompañamiento, mira [cómo funciona la franquicia Flander](/franquicia/como-funciona/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto cuesta montar una lavandería autoservicio?",
+      "a": "Depende del local, la reforma y el número de máquinas. Escríbenos por WhatsApp al +34 613 856 675 con los metros y las tomas y te preparamos un presupuesto."
+    },
+    {
+      "q": "¿Necesito bancada para las lavadoras?",
+      "a": "No con las lavadoras LamaLux. Son soft mount, con suspensión propia, y no necesitan bancada de acero ni hormigón."
+    },
+    {
+      "q": "¿Cuánto tarda en llegar la maquinaria?",
+      "a": "Si la máquina está en almacén, sale en 24 horas tras recibir el pago. Bajo pedido, de 3 a 4 meses."
+    },
+    {
+      "q": "¿Puedo cobrar con tarjeta y con el móvil?",
+      "a": "Sí. Además de monedas y fichas, puedes cobrar con QR, tarjeta y app."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX22-W",
+    "LX16-DD"
+  ],
+  "related": [
+    "cuanto-cuesta-montar-una-lavanderia-autoservicio",
+    "montar-lavanderia-autoservicio-con-o-sin-franquicia",
+    "licencias-para-abrir-una-lavanderia-autoservicio",
+    "como-elegir-local-para-una-lavanderia-autoservicio",
+    "cuantas-lavadoras-y-secadoras-necesita-una-lavanderia",
+    "distribucion-de-una-lavanderia-autoservicio"
+  ],
+  "sources": [
+    {
+      "t": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión (BOE)",
+      "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099"
+    },
+    {
+      "t": "Real Decreto 919/2006, Reglamento técnico de distribución y utilización de combustibles gaseosos (BOE)",
+      "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-15345"
+    }
+  ],
+  "quiz": {
+    "label": "Empezar mi proyecto",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de cómo montar una lavandería autoservicio.",
+    "title": "¿Montamos tu lavandería?",
+    "text": "Tres preguntas sobre tu local y te enviamos el equipo y el precio. El botón lleva el conjunto que has elegido arriba."
+  }
+}

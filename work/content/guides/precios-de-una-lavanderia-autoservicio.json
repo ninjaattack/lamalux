@@ -1,0 +1,115 @@
+{
+  "slug": "precios-de-una-lavanderia-autoservicio",
+  "category": "Montar tu lavandería",
+  "title": "¿Cuánto cobrar por lavado y secado en una lavandería autoservicio?",
+  "seo_title": "Precios de una lavandería autoservicio: cuánto cobrar",
+  "description": "La OCU da 4,50 € de media por lavar 10 kg y 2,00 € por secar (enero de 2026). Cómo fijar tus precios por capacidad, qué incluir y cómo cambiarlos sin ir a la tienda.",
+  "answer": "Como referencia, la OCU sitúa la media en España en 4,50 € por lavar 10 kg con detergente incluido y 2,00 € por secar (enero de 2026). Fija tus precios por capacidad de lavadora, mira los de tu zona y decide si incluyes detergente y suavizante. Con el control a distancia de LamaLux los cambias sin ir a la tienda.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "4,50",
+      "u": "€",
+      "l": "lavado de 10 kg con detergente, media de la OCU"
+    },
+    {
+      "v": "2,00",
+      "u": "€",
+      "l": "secado, misma fuente"
+    },
+    {
+      "v": "6,50",
+      "u": "€",
+      "l": "colada completa, lavar y secar"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "La referencia de la OCU",
+      "p": [
+        "La OCU calculó en enero de 2026 lo que cuesta lavar en una lavandería autoservicio: 4,50 € el lavado de 10 kg con detergente incluido y 2,00 € el secado. La colada completa, 6,50 €.",
+        "Su conclusión para el consumidor: como opción habitual, lavar fuera sale más caro que en casa. Recomienda la lavandería para momentos concretos: falta de espacio, mudanzas o piezas voluminosas."
+      ],
+      "note_t": "Lo que te dice como dueño",
+      "note": "Tu cliente no viene a ahorrar. Viene porque no tiene sitio, se ha mudado o trae un nórdico que no cabe en casa. Cobra por esa solución y ten lavadoras grandes."
+    },
+    {
+      "h2": "Precio por capacidad",
+      "p": [
+        "Una lavadora de 22 kg lava lo que no cabe en casa, así que su lavado vale más que el de una de 13 kg. Pon un precio por cada tamaño de lavadora y de secadora.",
+        "Con el monedero programable puedes fijar el precio de cada máquina, y con el control a distancia cambiarlo cuando quieras."
+      ],
+      "quote": "precios son más económicos"
+    },
+    {
+      "h2": "Qué incluir en el precio",
+      "list": [
+        "Detergente y suavizante: si los incluyes, el cliente no tiene que traerlos. Con [dosificación automática](/guias/dosificacion-automatica-de-detergente/) cada programa recibe su dosis.",
+        "Duración de los ciclos: con el control a distancia ajustas cuánto dura cada ciclo y cuánto cuesta.",
+        "Programas: en la pantalla creas y guardas los tuyos, por ejemplo para nórdicos o prendas delicadas."
+      ],
+      "quote": "detergente y suavizante están incluidos"
+    },
+    {
+      "h2": "Cuánto factura con esos precios",
+      "p": [
+        "Pon tus precios y tus lavados al día en la calculadora:"
+      ],
+      "tool": "rev"
+    },
+    {
+      "h2": "Cómo cambiar precios sin ir a la tienda",
+      "p": [
+        "Con el [control a distancia](/guias/control-remoto-de-lavanderias/) de LamaLux cambias precios, programas y duración de los ciclos desde el móvil. Con la [app de reservas](/guias/app-de-reservas-para-lavanderias/) ves qué horas y qué máquinas se usan más, y ajustas con datos."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto cuesta lavar en una lavandería autoservicio en España?",
+      "a": "Según la OCU (enero de 2026), de media 4,50 € por lavar 10 kg con detergente incluido y 2,00 € por secar: 6,50 € la colada completa."
+    },
+    {
+      "q": "¿Cobro lo mismo en todas las lavadoras?",
+      "a": "No hace falta. Lo normal es un precio por capacidad: más por las lavadoras grandes, que lavan lo que no cabe en casa."
+    },
+    {
+      "q": "¿Incluyo el detergente?",
+      "a": "Es una decisión tuya. Si lo incluyes, el cliente no tiene que traerlo y tú controlas la dosis con dosificación automática."
+    },
+    {
+      "q": "¿Puedo cambiar los precios a distancia?",
+      "a": "Sí. Con el control a distancia de LamaLux cambias precios, programas y duración de los ciclos sin ir a la tienda."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX22-W",
+    "LX16-DD"
+  ],
+  "related": [
+    "cuanto-factura-una-lavanderia-autoservicio",
+    "plan-de-negocio-lavanderia-autoservicio",
+    "sistemas-de-pago-lavanderia-autoservicio",
+    "control-remoto-de-lavanderias",
+    "como-funciona-una-lavanderia-autoservicio"
+  ],
+  "sources": [
+    {
+      "t": "OCU: lavanderías autoservicio, coste de lavar y secar 10 kg (22 de enero de 2026)",
+      "u": "https://www.ocu.org/electrodomesticos/lavadora/noticias/lavanderias-autoservicio"
+    }
+  ],
+  "quiz": {
+    "label": "Pedir precio del equipo",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de precios de una lavandería autoservicio.",
+    "title": "¿Ya tienes tus precios?",
+    "text": "Ahora te falta el precio del equipo. Tres preguntas y te lo enviamos."
+  },
+  "stats_src": [
+    "Datos de la OCU, enero de 2026",
+    "https://www.ocu.org/electrodomesticos/lavadora/noticias/lavanderias-autoservicio"
+  ]
+}

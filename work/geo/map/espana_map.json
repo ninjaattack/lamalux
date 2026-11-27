@@ -1,0 +1,810 @@
+{
+ "w": 1000,
+ "h": 859,
+ "inset": [
+  10,
+  731.7,
+  252.4,
+  117.3
+ ],
+ "sede": [
+  639.0,
+  428.0
+ ],
+ "regions": {
+  "Andalucía": {
+   "id": "r-andalucia",
+   "bbox": [
+    129.1,
+    500.2,
+    555.8,
+    748.5
+   ]
+  },
+  "Aragón": {
+   "id": "r-aragon",
+   "bbox": [
+    511.0,
+    115.9,
+    708.2,
+    396.4
+   ]
+  },
+  "Asturias": {
+   "id": "r-asturias",
+   "bbox": [
+    175.7,
+    49.1,
+    353.0,
+    118.2
+   ]
+  },
+  "Canarias": {
+   "id": "r-canarias",
+   "bbox": [
+    20.2,
+    741.7,
+    248.5,
+    838.9
+   ]
+  },
+  "Cantabria": {
+   "id": "r-cantabria",
+   "bbox": [
+    330.1,
+    64.6,
+    443.2,
+    133.5
+   ]
+  },
+  "Castilla y León": {
+   "id": "r-castilla-y-leon",
+   "bbox": [
+    179.5,
+    89.0,
+    537.6,
+    376.5
+   ]
+  },
+  "Castilla-La Mancha": {
+   "id": "r-castilla-la-mancha",
+   "bbox": [
+    286.7,
+    264.0,
+    604.1,
+    565.1
+   ]
+  },
+  "Cataluña": {
+   "id": "r-cataluna",
+   "bbox": [
+    672.9,
+    117.5,
+    880.1,
+    331.3
+   ]
+  },
+  "Ceuta": {
+   "id": "r-ceuta",
+   "bbox": [
+    277.8,
+    756.4,
+    288.4,
+    760.7
+   ]
+  },
+  "Comunidad Valenciana": {
+   "id": "r-comunidad-valenciana",
+   "bbox": [
+    558.9,
+    309.0,
+    698.4,
+    578.7
+   ]
+  },
+  "Comunidad de Madrid": {
+   "id": "r-comunidad-de-madrid",
+   "bbox": [
+    345.0,
+    279.0,
+    451.1,
+    395.7
+   ]
+  },
+  "Extremadura": {
+   "id": "r-extremadura",
+   "bbox": [
+    136.2,
+    338.1,
+    338.9,
+    570.1
+   ]
+  },
+  "Galicia": {
+   "id": "r-galicia",
+   "bbox": [
+    32.7,
+    32.7,
+    202.1,
+    214.5
+   ]
+  },
+  "Islas Baleares": {
+   "id": "r-islas-baleares",
+   "bbox": [
+    754.4,
+    354.5,
+    967.3,
+    499.7
+   ]
+  },
+  "La Rioja": {
+   "id": "r-la-rioja",
+   "bbox": [
+    444.7,
+    143.9,
+    543.3,
+    209.3
+   ]
+  },
+  "Melilla": {
+   "id": "r-melilla",
+   "bbox": [
+    459.7,
+    812.4,
+    501.0,
+    825.3
+   ]
+  },
+  "Navarra": {
+   "id": "r-navarra",
+   "bbox": [
+    487.3,
+    81.5,
+    605.7,
+    209.5
+   ]
+  },
+  "País Vasco": {
+   "id": "r-pais-vasco",
+   "bbox": [
+    423.5,
+    69.6,
+    537.9,
+    159.3
+   ]
+  },
+  "Región de Murcia": {
+   "id": "r-region-de-murcia",
+   "bbox": [
+    503.4,
+    496.6,
+    623.4,
+    623.4
+   ]
+  }
+ },
+ "cities": {
+  "madrid": [
+   406.0,
+   347.2
+  ],
+  "barcelona": [
+   808.4,
+   246.8
+  ],
+  "valencia": [
+   640.0,
+   429.7
+  ],
+  "zaragoza": [
+   598.5,
+   232.1
+  ],
+  "sevilla": [
+   239.2,
+   620.9
+  ],
+  "malaga": [
+   353.0,
+   684.5
+  ],
+  "murcia": [
+   590.6,
+   566.9
+  ],
+  "palma": [
+   852.2,
+   409.8
+  ],
+  "las-palmas-de-gran-canaria": [
+   152.3,
+   813.2
+  ],
+  "alicante": [
+   636.0,
+   532.5
+  ],
+  "bilbao": [
+   457.7,
+   87.4
+  ],
+  "cordoba": [
+   328.0,
+   577.0
+  ],
+  "valladolid": [
+   336.4,
+   234.0
+  ],
+  "vigo": [
+   67.2,
+   170.9
+  ],
+  "l-hospitalet-de-llobregat": [
+   803.3,
+   249.2
+  ],
+  "gijon": [
+   275.9,
+   61.4
+  ],
+  "vitoria-gasteiz": [
+   475.5,
+   125.3
+  ],
+  "a-coruna": [
+   95.2,
+   68.7
+  ],
+  "elche": [
+   620.8,
+   540.1
+  ],
+  "granada": [
+   412.9,
+   643.0
+  ],
+  "terrassa": [
+   795.9,
+   231.2
+  ],
+  "badalona": [
+   812.0,
+   241.9
+  ],
+  "sabadell": [
+   802.8,
+   232.0
+  ],
+  "oviedo": [
+   264.1,
+   76.3
+  ],
+  "cartagena": [
+   602.1,
+   601.4
+  ],
+  "mostoles": [
+   394.6,
+   354.8
+  ],
+  "jerez-de-la-frontera": [
+   228.5,
+   683.5
+  ],
+  "santa-cruz-de-tenerife": [
+   112.9,
+   794.6
+  ],
+  "pamplona": [
+   544.0,
+   127.0
+  ],
+  "almeria": [
+   495.9,
+   673.0
+  ],
+  "alcala-de-henares": [
+   429.6,
+   341.3
+  ],
+  "leganes": [
+   401.7,
+   355.3
+  ],
+  "getafe": [
+   405.1,
+   357.8
+  ],
+  "fuenlabrada": [
+   399.3,
+   359.4
+  ],
+  "donostia": [
+   521.2,
+   81.4
+  ],
+  "castellon-de-la-plana": [
+   662.0,
+   381.8
+  ],
+  "burgos": [
+   406.7,
+   171.7
+  ],
+  "alcorcon": [
+   397.3,
+   353.3
+  ],
+  "santander": [
+   400.2,
+   68.8
+  ],
+  "albacete": [
+   536.7,
+   475.8
+  ],
+  "san-cristobal-de-la-laguna": [
+   109.7,
+   793.5
+  ],
+  "marbella": [
+   318.5,
+   702.8
+  ],
+  "logrono": [
+   491.1,
+   159.5
+  ],
+  "badajoz": [
+   173.7,
+   482.8
+  ],
+  "lleida": [
+   702.0,
+   231.2
+  ],
+  "salamanca": [
+   271.1,
+   295.4
+  ],
+  "tarragona": [
+   746.6,
+   274.6
+  ],
+  "torrejon-de-ardoz": [
+   421.3,
+   344.2
+  ],
+  "huelva": [
+   169.5,
+   631.3
+  ],
+  "dos-hermanas": [
+   244.2,
+   630.7
+  ],
+  "parla": [
+   401.1,
+   363.6
+  ],
+  "mataro": [
+   826.2,
+   231.8
+  ],
+  "algeciras": [
+   275.9,
+   737.1
+  ],
+  "santa-coloma-de-gramenet": [
+   810.4,
+   240.1
+  ],
+  "leon": [
+   281.3,
+   146.5
+  ],
+  "alcobendas": [
+   410.9,
+   336.6
+  ],
+  "jaen": [
+   399.3,
+   588.6
+  ],
+  "reus": [
+   736.5,
+   271.7
+  ],
+  "roquetas-de-mar": [
+   484.9,
+   678.6
+  ],
+  "cadiz": [
+   214.8,
+   698.2
+  ],
+  "girona": [
+   848.3,
+   189.1
+  ],
+  "ourense": [
+   125.8,
+   165.0
+  ],
+  "telde": [
+   153.1,
+   820.3
+  ],
+  "rivas-vaciamadrid": [
+   418.9,
+   354.3
+  ],
+  "barakaldo": [
+   453.9,
+   84.3
+  ],
+  "santiago-de-compostela": [
+   83.5,
+   112.6
+  ],
+  "lugo": [
+   149.3,
+   104.3
+  ],
+  "las-rozas-de-madrid": [
+   394.2,
+   340.3
+  ],
+  "lorca": [
+   550.2,
+   595.2
+  ],
+  "torrevieja": [
+   622.7,
+   566.5
+  ],
+  "sant-cugat-del-valles": [
+   801.7,
+   238.9
+  ],
+  "san-sebastian-de-los-reyes": [
+   411.4,
+   335.3
+  ],
+  "caceres": [
+   218.0,
+   430.0
+  ],
+  "mijas": [
+   336.7,
+   695.4
+  ],
+  "san-fernando": [
+   221.7,
+   704.7
+  ],
+  "guadalajara": [
+   443.2,
+   327.4
+  ],
+  "cornella-de-llobregat": [
+   801.4,
+   249.7
+  ],
+  "el-ejido": [
+   470.1,
+   678.6
+  ],
+  "torrente": [
+   633.7,
+   433.0
+  ],
+  "chiclana-de-la-frontera": [
+   225.3,
+   709.3
+  ],
+  "el-puerto-de-santa-maria": [
+   219.3,
+   692.3
+  ],
+  "pozuelo-de-alarcon": [
+   398.3,
+   345.0
+  ],
+  "arona": [
+   92.0,
+   814.6
+  ],
+  "toledo": [
+   382.8,
+   397.3
+  ],
+  "melilla": [
+   461.4,
+   815.8
+  ],
+  "velez-malaga": [
+   376.3,
+   678.7
+  ],
+  "valdemoro": [
+   408.0,
+   367.8
+  ],
+  "sant-boi-de-llobregat": [
+   799.4,
+   250.7
+  ],
+  "fuengirola": [
+   337.6,
+   700.3
+  ],
+  "orihuela": [
+   603.5,
+   557.2
+  ],
+  "talavera-de-la-reina": [
+   326.9,
+   387.6
+  ],
+  "ceuta": [
+   286.8,
+   759.3
+  ],
+  "pontevedra": [
+   73.5,
+   153.2
+  ],
+  "gandia": [
+   655.4,
+   475.1
+  ],
+  "rubi": [
+   798.0,
+   237.3
+  ],
+  "manresa": [
+   782.8,
+   216.9
+  ],
+  "coslada": [
+   415.6,
+   346.4
+  ],
+  "estepona": [
+   298.9,
+   710.4
+  ],
+  "santa-lucia-de-tirajana": [
+   147.1,
+   825.0
+  ],
+  "molina-de-segura": [
+   584.4,
+   560.6
+  ],
+  "benalmadena": [
+   342.9,
+   695.3
+  ],
+  "alcala-de-guadaira": [
+   249.6,
+   626.3
+  ],
+  "palencia": [
+   350.1,
+   200.9
+  ],
+  "benidorm": [
+   660.5,
+   514.4
+  ],
+  "ciudad-real": [
+   390.6,
+   477.9
+  ],
+  "paterna": [
+   635.4,
+   426.9
+  ],
+  "getxo": [
+   452.9,
+   80.0
+  ],
+  "aviles": [
+   259.8,
+   58.5
+  ],
+  "majadahonda": [
+   394.3,
+   342.1
+  ],
+  "sagunto": [
+   646.2,
+   410.3
+  ],
+  "vilanova-i-la-geltru": [
+   778.5,
+   263.1
+  ],
+  "torremolinos": [
+   346.8,
+   692.8
+  ],
+  "arrecife": [
+   242.4,
+   766.5
+  ],
+  "castelldefels": [
+   795.3,
+   256.9
+  ],
+  "sanlucar-de-barrameda": [
+   211.4,
+   675.8
+  ],
+  "viladecans": [
+   798.1,
+   253.5
+  ],
+  "collado-villalba": [
+   386.1,
+   326.3
+  ],
+  "boadilla-del-monte": [
+   394.1,
+   348.1
+  ],
+  "el-prat-de-llobregat": [
+   803.2,
+   252.4
+  ],
+  "granollers": [
+   814.8,
+   225.7
+  ],
+  "la-linea-de-la-concepcion": [
+   283.7,
+   734.2
+  ],
+  "ferrol": [
+   106.5,
+   58.9
+  ],
+  "irun": [
+   533.8,
+   79.6
+  ],
+  "ponferrada": [
+   212.3,
+   149.3
+  ],
+  "aranjuez": [
+   413.0,
+   382.2
+  ],
+  "alcoy": [
+   635.6,
+   500.3
+  ],
+  "arganda-del-rey": [
+   424.3,
+   357.9
+  ],
+  "san-vicente-del-raspeig": [
+   632.8,
+   527.9
+  ],
+  "merida": [
+   219.1,
+   480.9
+  ],
+  "motril": [
+   418.6,
+   682.2
+  ],
+  "zamora": [
+   266.0,
+   246.2
+  ],
+  "avila": [
+   337.4,
+   325.0
+  ],
+  "granadilla-de-abona": [
+   96.7,
+   813.7
+  ],
+  "colmenar-viejo": [
+   401.7,
+   325.1
+  ],
+  "cerdanyola-del-valles": [
+   805.2,
+   237.0
+  ],
+  "pinto": [
+   406.3,
+   363.2
+  ],
+  "linares": [
+   410.6,
+   558.5
+  ],
+  "huesca": [
+   629.3,
+   186.4
+  ],
+  "eivissa": [
+   770.1,
+   475.1
+  ],
+  "elda": [
+   613.6,
+   520.8
+  ],
+  "tres-cantos": [
+   405.8,
+   329.9
+  ],
+  "san-bartolome-de-tirajana": [
+   145.5,
+   824.3
+  ],
+  "calvia": [
+   842.8,
+   410.5
+  ],
+  "villarreal": [
+   657.7,
+   386.4
+  ],
+  "cuenca": [
+   515.4,
+   378.0
+  ],
+  "siero": [
+   276.7,
+   74.0
+  ],
+  "mollet-del-valles": [
+   809.9,
+   232.7
+  ],
+  "rincon-de-la-victoria": [
+   363.1,
+   684.6
+  ],
+  "utrera": [
+   254.2,
+   640.2
+  ],
+  "segovia": [
+   377.5,
+   298.6
+  ],
+  "torrelavega": [
+   383.7,
+   79.4
+  ],
+  "vic": [
+   810.5,
+   196.5
+  ],
+  "adeje": [
+   90.2,
+   813.6
+  ],
+  "soria": [
+   490.5,
+   223.7
+  ],
+  "teruel": [
+   586.4,
+   351.7
+  ]
+ },
+ "_src": "work/geo/map/SOURCES.md"
+}

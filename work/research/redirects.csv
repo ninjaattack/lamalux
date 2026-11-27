@@ -1,0 +1,65 @@
+old_url,new_url,code,match,lang,source,notes
+https://lamalux.es/,https://lamalux.es/,keep,exact,es,sitemap,Главная остаётся на том же URL (200). Старый hreflang es<->/en/ исчезает вместе со старым сайтом.
+https://lamalux.es/prod/lavadora/,https://lamalux.es/maquinas/lavadoras-industriales/,301,exact,es,sitemap,"HARD MOUNT DISCONTINUED: старая страница показывала и soft mount LX13/16/22/27-W, и hard mount LX13/16/22/27-WH (WH снят); цель = семейство soft mount (там есть ссылка на гид soft vs hard)."
+https://lamalux.es/prod/secadora-de-tambor-individual/,https://lamalux.es/maquinas/secadoras-industriales/,301,exact,es,sitemap,"Те же модели LX13/16/19/22/27/33-DS (старый сайт: одна страница на семейство, модели во вкладках)."
+https://lamalux.es/prod/secadora-de-tambor-apilable/,https://lamalux.es/maquinas/secadoras-dobles/,301,exact,es,sitemap,Те же модели LX13/16/19/22/27-DD.
+https://lamalux.es/prod/lavadora-secadora-apilable/,https://lamalux.es/maquinas/columnas-lavadora-secadora/,301,exact,es,sitemap,HARD MOUNT DISCONTINUED: старая страница показывала LX13/16/22/27-WD и hard mount LX13/16/19/22/27-WDH (WDH снят); цель = семейство колонн.
+https://lamalux.es/prod_cat/lavadora/,https://lamalux.es/maquinas/lavadoras-industriales/,301,exact,es,sitemap,"Архив таксономии prod_cat (1 товар), был в wp-sitemap-taxonomies-prod_cat-1.xml. Hard mount WH discontinued."
+https://lamalux.es/prod_cat/secadora-de-tambor-individual/,https://lamalux.es/maquinas/secadoras-industriales/,301,exact,es,sitemap,Архив таксономии prod_cat (1 товар).
+https://lamalux.es/prod_cat/secadora-de-tambor-apilable/,https://lamalux.es/maquinas/secadoras-dobles/,301,exact,es,sitemap,Архив таксономии prod_cat (1 товар).
+https://lamalux.es/prod_cat/lavadora-secadora-apilable/,https://lamalux.es/maquinas/columnas-lavadora-secadora/,301,exact,es,sitemap,Архив таксономии prod_cat (1 товар). Hard mount WDH discontinued.
+https://lamalux.es/glavnaya-espanol/,https://lamalux.es/,301,exact,es,wp-api,Slug главной ES в WordPress (id 382); WP уже отдаёт 301 на /.
+https://lamalux.es/prod_cat/stiralnye-mashiny/,,410,none,es,wp-api,"Пустая (0 товаров) русская таксономия «Стиральные машины», отдаёт 200 на .es; не в sitemap. Альтернатива без риска: 301 на /maquinas/lavadoras-industriales/."
+https://lamalux.es/prod_cat/sushilnye-mashiny/,,410,none,es,wp-api,Пустая русская таксономия «Сушильные машины» (0 товаров). Альтернатива: 301 на /maquinas/secadoras-industriales/.
+https://lamalux.es/prod_cat/tandem-sushilnyh-mashin/,,410,none,es,wp-api,Пустая русская таксономия «Тандем сушильных машин» (0 товаров). Альтернатива: 301 на /maquinas/secadoras-dobles/.
+https://lamalux.es/prod_cat/stiralno-sushilnyj-tandem/,,410,none,es,wp-api,Пустая русская таксономия «Стирально-сушильный тандем» (0 товаров). Альтернатива: 301 на /maquinas/columnas-lavadora-secadora/.
+https://lamalux.es/author/admin/,,410,none,es,sitemap,"Архив автора WP (был в wp-sitemap-users-1.xml), раскрывает логин admin."
+https://lamalux.es/category/bez-rubriki-es/,,410,none,es,wp-api,"Пустая рубрика WP «Sin categoría» (0 записей), 200."
+https://lamalux.es/category/%d0%b1%d0%b5%d0%b7-%d1%80%d1%83%d0%b1%d1%80%d0%b8%d0%ba%d0%b8/,,410,none,es,wp-api,"Пустая рубрика WP «Без рубрики» (кириллица в URL), 200."
+https://lamalux.es/page/2/,,410,none,es,wp-default,"Пагинация WP, отдаёт 200 (копия главной). На статике просто 404; правило не обязательно."
+https://lamalux.es/feed/,,410,none,es,wp-default,"RSS WP (пустой, 200)."
+https://lamalux.es/comments/feed/,,410,none,es,wp-default,RSS комментариев WP (200).
+https://lamalux.es/sitemap.xml,https://lamalux.es/sitemap.xml,keep,exact,es,sitemap,"Сейчас /sitemap.xml -> 301 -> /wp-sitemap.xml; на новом сайте это настоящий файл. Убедиться, что старое правило nginx/WP не переехало."
+https://lamalux.es/wp-sitemap.xml,https://lamalux.es/sitemap.xml,301,exact,es,sitemap,Индекс sitemap WordPress -> новый sitemap.
+https://lamalux.es/wp-sitemap-posts-page-1.xml,,410,none,es,sitemap,Под-sitemap WP. Если был отправлен в GSC: удалить из отчёта Sitemaps после переезда.
+https://lamalux.es/wp-sitemap-posts-prod-1.xml,,410,none,es,sitemap,Под-sitemap WP.
+https://lamalux.es/wp-sitemap-taxonomies-prod_cat-1.xml,,410,none,es,sitemap,Под-sitemap WP.
+https://lamalux.es/wp-sitemap-users-1.xml,,410,none,es,sitemap,Под-sitemap WP.
+https://lamalux.es/wp-sitemap-index.xsl,,410,none,es,sitemap,XSL-стиль sitemap WP.
+https://lamalux.es/wp-content/uploads/2024/11/lamalux_isp_ekranbez-dozaczii.pdf,https://lamalux.es/catalogo/LamaLux-catalogo-ES.pdf,301,exact,es,nav,"Старый каталог ES (12,2 МБ), кнопка «Descargar catálogo ES» в шапке. Самый вероятный URL во внешних ссылках/WhatsApp."
+https://lamalux.es/wp-content/uploads/2024/11/lamalux_angl_ekran.pdf,https://lamalux.es/catalogo/LamaLux-catalogo-EN.pdf,301,exact,en,nav,"Старый каталог EN (12,8 МБ), кнопка «Download catalog EN» на /en/."
+https://lamalux.es/wp-content/uploads/2024/11/lamalux_rus_ekran.pdf,https://lamalux.es/catalogo/LamaLux-catalogo-EN.pdf,301,closest,ru,wp-api,Русский каталог в медиатеке .es (на страницах .es не ссылается). RU-каталога нет -> EN. Если владелец против: 410.
+https://lamalux.es/wp-content/uploads/2024/10/soft-mount-washer.pdf,https://lamalux.es/maquinas/lavadoras-industriales/,301,closest,es,nav,PDF-чертежи (вкладка «Planos y archivos» на ES и EN страницах). На новом сайте чертежей нет. Если чертежи нужны монтажникам: оставить файл (keep) или выложить новый PDF и вести на него.
+https://lamalux.es/wp-content/uploads/2024/10/soft-mount-stack-washer-dryer.pdf,https://lamalux.es/maquinas/columnas-lavadora-secadora/,301,closest,es,nav,PDF-чертежи колонн soft mount. См. примечание к soft-mount-washer.pdf.
+https://lamalux.es/wp-content/uploads/2024/10/single-tumble-dryer.pdf,https://lamalux.es/maquinas/secadoras-industriales/,301,closest,es,nav,PDF-чертежи сушильных машин. См. примечание к soft-mount-washer.pdf.
+https://lamalux.es/wp-content/uploads/2024/10/stack-dryer.pdf,https://lamalux.es/maquinas/secadoras-dobles/,301,closest,es,nav,PDF-чертежи двойных сушильных. См. примечание к soft-mount-washer.pdf.
+https://lamalux.es/wp-content/uploads/*,,410,none,es,nav,Паттерн: остальные картинки старой темы (53 ссылки на страницах; REST API показывает 35 из 132 медиафайлов). На Cloudflare _redirects не умеет 410 -> пусть будет 404 (Google обрабатывает 404 и 410 одинаково).
+https://lamalux.es/wp-content/themes/*,,410,none,es,wp-default,"Паттерн: ассеты темы WP (style.css, app.js, favicon.svg). Можно оставить 404."
+https://lamalux.es/wp-content/plugins/*,,410,none,es,wp-default,Паттерн: Contact Form 7 и др. Можно оставить 404.
+https://lamalux.es/wp-includes/*,,410,none,es,wp-default,Паттерн: ядро WP. Можно оставить 404.
+https://lamalux.es/wp-json/*,,410,none,es,wp-default,"Паттерн: REST API WP (открыт, отдаёт пользователей, медиа, страницы). Можно оставить 404."
+https://lamalux.es/wp-admin/*,,410,none,es,wp-default,Паттерн: админка WP. Можно оставить 404.
+https://lamalux.es/wp-login.php,,410,none,es,wp-default,Логин WP (200). Боты будут стучаться ещё долго; 404 тоже нормально.
+https://lamalux.es/xmlrpc.php,,410,none,es,wp-default,XML-RPC WP (405). Можно оставить 404.
+http://lamalux.es/favicon.ico,https://lamalux.es/assets/favicon.svg,301,closest,es,wayback,Захват 2026-04-13 (парковка Gandi). Браузеры и Google запрашивают /favicon.ico: лучше положить настоящий /favicon.ico в корень (тогда keep).
+http://lamalux.es/main-dbee9253.css,,410,none,es,wayback,CSS парковочной страницы Gandi (захват 2026-04-12). Мусор; 404 тоже нормально.
+https://lamalux.es/glavnaya-english/,https://lamalux.es/en/,301,closest,en,wp-api,"27.11.2026: цель на новую /en/. Slug главной EN в WP (id 14), сейчас 301 -> /en/. EN-страница → ближайшая ES, пока нет EN-версии; когда появится EN, поменять цель прямо на EN-URL (без цепочки). Будущая цель: /en/."
+https://lamalux.es/en/glavnaya-english/,https://lamalux.es/en/,301,exact,en,wp-api,"27.11.2026: появилась английская версия, цель сразу на EN-страницу. Вариант slug с префиксом /en/ (сейчас 301 -> /en/). EN-страница → ближайшая ES, пока нет EN-версии; когда появится EN, поменять цель прямо на EN-URL (без цепочки)."
+https://lamalux.es/en/prod/washing-machines/,https://lamalux.es/en/machines/industrial-washing-machines/,301,exact,en,sitemap,"27.11.2026: появилась английская версия, цель сразу на EN-страницу. EN-страница → ближайшая ES, пока нет EN-версии; когда появится EN, поменять цель прямо на EN-URL (без цепочки). HARD MOUNT DISCONTINUED: старая страница показывала и soft mount LX13/16/22/27-W, и hard mount LX13/16/22/27-WH (WH снят); цель = семейство soft mount (там есть ссылка на гид soft vs hard)."
+https://lamalux.es/en/prod/single-tumble-dryer/,https://lamalux.es/en/machines/industrial-dryers/,301,exact,en,sitemap,"27.11.2026: появилась английская версия, цель сразу на EN-страницу. EN-страница → ближайшая ES, пока нет EN-версии; когда появится EN, поменять цель прямо на EN-URL (без цепочки)."
+https://lamalux.es/en/prod/stack-tumble-dryer/,https://lamalux.es/en/machines/double-stack-dryers/,301,exact,en,sitemap,"27.11.2026: появилась английская версия, цель сразу на EN-страницу. EN-страница → ближайшая ES, пока нет EN-версии; когда появится EN, поменять цель прямо на EN-URL (без цепочки)."
+https://lamalux.es/en/prod/stack-washer-dryer/,https://lamalux.es/en/machines/stacked-washer-dryers/,301,exact,en,sitemap,"27.11.2026: появилась английская версия, цель сразу на EN-страницу. EN-страница → ближайшая ES, пока нет EN-версии; когда появится EN, поменять цель прямо на EN-URL (без цепочки). HARD MOUNT DISCONTINUED: старая страница показывала LX13/16/22/27-WD и hard mount LX13/16/19/22/27-WDH (WDH снят); цель = семейство колонн."
+https://lamalux.es/en/prod_cat/washing-machines/,https://lamalux.es/en/machines/industrial-washing-machines/,301,exact,en,sitemap,"27.11.2026: появилась английская версия, цель сразу на EN-страницу. Архив таксономии EN. EN-страница → ближайшая ES, пока нет EN-версии; когда появится EN, поменять цель прямо на EN-URL (без цепочки)."
+https://lamalux.es/en/prod_cat/single-tumble-dryer/,https://lamalux.es/en/machines/industrial-dryers/,301,exact,en,sitemap,"27.11.2026: появилась английская версия, цель сразу на EN-страницу. Архив таксономии EN. EN-страница → ближайшая ES, пока нет EN-версии; когда появится EN, поменять цель прямо на EN-URL (без цепочки)."
+https://lamalux.es/en/prod_cat/stack-tumble-dryer/,https://lamalux.es/en/machines/double-stack-dryers/,301,exact,en,sitemap,"27.11.2026: появилась английская версия, цель сразу на EN-страницу. Архив таксономии EN. EN-страница → ближайшая ES, пока нет EN-версии; когда появится EN, поменять цель прямо на EN-URL (без цепочки)."
+https://lamalux.es/en/prod_cat/stack-washer-dryer/,https://lamalux.es/en/machines/stacked-washer-dryers/,301,exact,en,sitemap,"27.11.2026: появилась английская версия, цель сразу на EN-страницу. Архив таксономии EN. EN-страница → ближайшая ES, пока нет EN-версии; когда появится EN, поменять цель прямо на EN-URL (без цепочки)."
+https://lamalux.es/en/author/admin/,,410,none,en,sitemap,Архив автора WP EN.
+https://lamalux.es/en/category/bez-rubriki-en/,,410,none,en,wp-api,"Пустая рубрика WP EN, 200."
+https://lamalux.es/en/feed/,,410,none,en,wp-default,RSS WP EN.
+https://lamalux.es/en/wp-sitemap-posts-page-1.xml,,410,none,en,sitemap,Под-sitemap WP EN.
+https://lamalux.es/en/wp-sitemap-posts-prod-1.xml,,410,none,en,sitemap,Под-sitemap WP EN.
+https://lamalux.es/en/wp-sitemap-taxonomies-prod_cat-1.xml,,410,none,en,sitemap,Под-sitemap WP EN.
+https://lamalux.es/en/wp-sitemap-users-1.xml,,410,none,en,sitemap,Под-sitemap WP EN.
+https://lamalux.es/catalogo/LamaLux-catalogo-ES.pdf,https://lamalux.es/catalogo/LamaLux-catalogo-ES.pdf,keep,exact,es,nav,Новый каталог ES: держать путь стабильным (на него будут вести 301 и рассылки).
+https://lamalux.es/catalogo/LamaLux-catalogo-EN.pdf,https://lamalux.es/catalogo/LamaLux-catalogo-EN.pdf,keep,exact,en,nav,Новый каталог EN: держать путь стабильным.
+https://lamalux.es/robots.txt,https://lamalux.es/robots.txt,keep,exact,es,nav,Старый сайт отдаёт 404 на robots.txt; новый файл есть.

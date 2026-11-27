@@ -1,0 +1,120 @@
+{
+  "slug": "mantenimiento-de-lavadoras-industriales",
+  "category": "Instalación y uso",
+  "title": "¿Qué mantenimiento necesita una lavadora industrial?",
+  "seo_title": "Mantenimiento de lavadoras industriales",
+  "description": "Limpia juntas, puerta y desagüe, vacía el filtro de pelusa de las secadoras y programa revisiones. Lista de tareas, señales de aviso y el soporte 24/7 de LamaLux.",
+  "answer": "Una lavadora industrial necesita limpieza frecuente de la junta, la puerta y el desagüe, y revisiones técnicas periódicas. En las secadoras, el filtro de pelusa se limpia a menudo. LamaLux ofrece soporte técnico 24/7, repuestos esenciales en stock y 3 años de garantía.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "24/7",
+      "l": "soporte técnico de LamaLux"
+    },
+    {
+      "v": "3",
+      "u": "años",
+      "l": "de garantía, con servicio también después"
+    },
+    {
+      "v": "35.000",
+      "l": "ciclos de vida útil de diseño"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Lo que puedes hacer tú",
+      "p": [
+        "Unos hábitos sencillos alargan la vida de la máquina:"
+      ],
+      "list": [
+        "Limpia la junta de la puerta y el cristal para que no acumulen restos de detergente ni pelusa.",
+        "Comprueba que el desagüe evacúa bien y no hay obstrucciones.",
+        "Limpia la zona de entrada del detergente.",
+        "Pasa un paño por la carcasa y la pantalla.",
+        "Deja la puerta entreabierta cuando la máquina no se usa, para que se ventile el tambor."
+      ],
+      "quote": "buen mantenimiento",
+      "photos": [
+        "interior-tamarit"
+      ]
+    },
+    {
+      "h2": "Secadoras: filtro de pelusa",
+      "p": [
+        "Las secadoras LamaLux llevan un filtro de pelusa amplio y fácil de limpiar. Límpialo con frecuencia: un filtro lleno frena el paso de aire y alarga el secado.",
+        "Revisa también que el conducto de salida de aire no esté obstruido."
+      ]
+    },
+    {
+      "h2": "Revisión técnica",
+      "p": [
+        "Programa revisiones con un técnico para comprobar rodamientos, conexiones de agua y electricidad y, en secadoras de gas, el circuito de gas.",
+        "Los rodamientos de las lavadoras LamaLux llevan tres retenes de aceite y uno de agua, con aceite lubricante alemán."
+      ]
+    },
+    {
+      "h2": "Señales de aviso",
+      "p": [
+        "Si notas una de estas, para la máquina y escríbenos por WhatsApp al +34 613 856 675:"
+      ],
+      "list": [
+        "Un ruido o una vibración que antes no estaba.",
+        "Un error en la pantalla.",
+        "Agua en el suelo o un desagüe lento.",
+        "Secados más largos de lo normal con el filtro limpio."
+      ]
+    },
+    {
+      "h2": "Qué te ofrece LamaLux",
+      "list": [
+        "Soporte técnico 24/7.",
+        "Repuestos esenciales siempre en stock.",
+        "Garantía de 3 años, con servicio técnico durante y después.",
+        "Control a distancia con alertas: ves qué máquina está en mantenimiento sin ir a la tienda."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cada cuánto hay que revisar la lavadora?",
+      "a": "Depende del uso y del tipo de negocio. Pregúntanos por WhatsApp y te orientamos según tu volumen de lavados."
+    },
+    {
+      "q": "¿Hay repuestos disponibles?",
+      "a": "Sí. LamaLux tiene los repuestos esenciales siempre en stock."
+    },
+    {
+      "q": "¿Qué pasa cuando acaba la garantía?",
+      "a": "La garantía dura 3 años y el servicio técnico continúa después."
+    },
+    {
+      "q": "¿El control a distancia ayuda al mantenimiento?",
+      "a": "Sí. Ves si cada máquina está libre, en uso o en mantenimiento y recibes alertas por fallos sin ir a la tienda."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX13-DS"
+  ],
+  "related": [
+    "garantia-y-servicio-tecnico-lamalux",
+    "lavadora-industrial-nueva-o-de-segunda-mano",
+    "control-remoto-de-lavanderias",
+    "requisitos-de-instalacion-secadora-industrial",
+    "desinfeccion-uv-en-lavadoras-industriales"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Hablar con el servicio técnico",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de mantenimiento y tengo una consulta sobre mis máquinas.",
+    "title": "¿Buscas máquinas con servicio detrás?",
+    "text": "Garantía de 3 años, repuestos en stock y soporte 24/7. Te enviamos el precio."
+  },
+  "stats_src": [
+    "Datos del catálogo LamaLux",
+    "/catalogo/LamaLux-catalogo-ES.pdf"
+  ]
+}

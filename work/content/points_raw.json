@@ -1,0 +1,19 @@
+[
+{"addr":"Avinguda de Portugal, 7","rating":5.0,"reviews":22,"lat":39.4879529,"lon":-0.3776114,"cid":"0xd6045c99a0644df:0x6309847879d39d59"},
+{"addr":"Av. de Valladolid, 38","rating":4.6,"reviews":31,"lat":39.4886693,"lon":-0.3583247,"cid":"0xd6047d1ab0f88d7:0x57054bb98902f0c1"},
+{"addr":"Av. de la Malva-Rosa","rating":4.2,"reviews":24,"lat":39.4799792,"lon":-0.3279069,"cid":"0xd60498cb9f6043f:0xc3393580ad3347c3"},
+{"addr":"Av. d'Amado Granell Mesado, 7","rating":4.5,"reviews":113,"lat":39.4604514,"lon":-0.3656249,"cid":"0xd6048c8a9195001:0xf2eaf8fe3a71735b"},
+{"addr":"C. del Doctor Vicent Zaragoza, 46","rating":4.8,"reviews":28,"lat":39.4839775,"lon":-0.3600094,"cid":"0xd6049ddb8bed2cd:0x4ce1593f27bf325b"},
+{"addr":"Pl. d'Holanda, 1","rating":4.8,"reviews":21,"lat":39.4479937,"lon":-0.3882752,"cid":"0xd604f69a361045b:0xe7ef573162b66983"},
+{"addr":"C/ de José Grollo, 111","rating":4.7,"reviews":35,"lat":39.4936094,"lon":-0.3929214,"cid":"0xd6045f480a74ee9:0x5e9241487b91c278"},
+{"addr":"Carrer dels Sornells, 20","rating":4.7,"reviews":23,"lat":39.4606723,"lon":-0.3712089,"cid":"0xd6049212511c979:0xd6bdde7dc6da3c32"},
+{"addr":"C. Juan Ramón Jiménez, 31","rating":4.9,"reviews":18,"lat":39.4541926,"lon":-0.3754241,"cid":"0xd604ff92101e71b:0x6e1a68f207c33353"},
+{"addr":"Av. de Burjassot, 184","rating":4.3,"reviews":44,"lat":39.4923687,"lon":-0.3931203,"cid":"0xd60456835ce4009:0x2845da6eaf297112"},
+{"addr":"Pl. Prof. Tamarit Olmos, 20","rating":5.0,"reviews":24,"lat":39.4803036,"lon":-0.362078,"cid":"0xd6049ddb73533a9:0x6146ab2074b5c4dd"},
+{"addr":"Av. de Burjassot, 114","rating":4.1,"reviews":42,"lat":39.4882863,"lon":-0.3889614,"cid":"0xd6045f5d532b317:0x6d0d4e285abd3953"},
+{"addr":"C/ d'Enric Navarro, 24","rating":4.6,"reviews":7,"lat":39.4848231,"lon":-0.3585957,"cid":"0xd6049f000748b3f:0x6f72645bf929de3c"},
+{"addr":"Av. del Cid","rating":4.1,"reviews":26,"lat":39.4685442,"lon":-0.3952643,"cid":"0xd604f85fc559b85:0x9c507749d5336adf"},
+{"addr":"Carrer Camí Reial, 90","rating":4.2,"reviews":27,"lat":39.4348665,"lon":-0.477837,"cid":"0xd605105cfd1c2bf:0xbcbb6ccea10e9466"},
+{"addr":"C. de Bèrnia, 26","rating":4.1,"reviews":28,"lat":39.4543356,"lon":-0.3728604,"cid":"0xd6049fcced405ef:0xc54c897fe91507ef"},
+{"addr":"Plaça d'Artur Piera, 6","rating":5.0,"reviews":2,"lat":39.4703559,"lon":-0.3949471,"cid":"0xd604f5d07178953:0x24a7dad520aadb74"}
+]

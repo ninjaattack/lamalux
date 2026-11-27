@@ -1,0 +1,158 @@
+{
+  "slug": "lavadora-soft-mount-o-hard-mount",
+  "category": "Elegir máquinas",
+  "title": "¿Lavadora soft mount o hard mount: cuál elegir?",
+  "seo_title": "Lavadora soft mount o hard mount: diferencias",
+  "description": "La soft mount lleva suspensión propia y no necesita bancada; la hard mount va anclada a una base. Diferencias, dónde encaja cada una y por qué vendemos soft mount.",
+  "answer": "Una lavadora soft mount tiene suspensión propia que absorbe las vibraciones, así que no necesita bancada ni anclajes. Una hard mount (rígida) va atornillada a una base de hormigón o acero que absorbe la vibración. LamaLux vende solo soft mount: se colocan con transpalé, centrifugan hasta 1000 rpm y llegan a un factor G de 363.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "1000",
+      "u": "rpm",
+      "l": "centrifugado de LX13-W y LX16-W"
+    },
+    {
+      "v": "363",
+      "l": "factor G máximo de la gama"
+    },
+    {
+      "v": "6",
+      "l": "modelos soft mount, de 13 a 45 kg"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "La diferencia en un dibujo",
+      "p": [
+        "Las dos centrifugan. Lo que cambia es dónde va la vibración: a una base anclada al suelo o a una suspensión dentro de la máquina."
+      ],
+      "figure": "softhard"
+    },
+    {
+      "h2": "Qué es una hard mount",
+      "p": [
+        "Es una lavadora rígida que se fija al suelo con anclajes. La base de hormigón o acero absorbe las vibraciones del centrifugado, así que necesita obra previa.",
+        "Milnor, que fabrica los dos tipos, la recomienda cuando la lavadora va sobre una losa apoyada en el terreno."
+      ]
+    },
+    {
+      "h2": "Qué es una soft mount",
+      "p": [
+        "Lleva la suspensión dentro: muelles y amortiguadores sujetan el tambor y absorben la vibración. Por eso no se ancla al suelo.",
+        "Milnor recomienda las lavadoras suspendidas en plantas altas o sobre un espacio abierto, como un sótano."
+      ]
+    },
+    {
+      "h2": "Comparación rápida",
+      "table": {
+        "cap": "Soft mount frente a hard mount",
+        "head": [
+          "",
+          "Soft mount",
+          "Hard mount"
+        ],
+        "rows": [
+          [
+            "Base",
+            "Se apoya en el suelo, sin bancada",
+            "Bancada de hormigón o acero, con anclajes"
+          ],
+          [
+            "Instalación",
+            "Con transpalé; se conecta a luz y agua",
+            "Obra previa para la base"
+          ],
+          [
+            "Dónde la recomienda Milnor",
+            "Plantas altas o sobre un espacio abierto",
+            "Sobre una losa apoyada en el terreno"
+          ],
+          [
+            "Vibración",
+            "La absorbe la suspensión",
+            "La absorbe la base"
+          ],
+          [
+            "Gama LamaLux",
+            "6 lavadoras de 13 a 45 kg y 4 columnas",
+            "No la vendemos"
+          ]
+        ],
+        "src": "Fuentes: Milnor y ficha técnica LamaLux"
+      }
+    },
+    {
+      "h2": "Por qué LamaLux vende solo soft mount",
+      "p": [
+        "Porque se instalan sin obra y centrifugan con fuerza."
+      ],
+      "list": [
+        "No necesita bancada de acero ni hormigón.",
+        "Se coloca con transpalé y se conecta a luz y agua.",
+        "Centrifugado alto de 1000 rpm en LX13-W y LX16-W.",
+        "Factor G de 325 a 363 según el modelo."
+      ],
+      "spec": {
+        "cat": "w",
+        "keys": [
+          "load",
+          "spin",
+          "g",
+          "net"
+        ],
+        "cap": "Centrifugado y peso de las lavadoras soft mount"
+      }
+    },
+    {
+      "h2": "Qué ganas con más centrifugado",
+      "p": [
+        "Con más factor G, la ropa sale con menos agua. La secadora trabaja menos tiempo y el cliente espera menos. Lo explicamos en [qué es el factor G](/guias/que-es-el-factor-g/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Necesito obra para instalar una soft mount?",
+      "a": "No hace falta bancada. Necesitas las tomas: agua de 3/4\" o 1\" según el modelo, desagüe de 3\" y luz."
+    },
+    {
+      "q": "¿Puedo poner una soft mount en una planta alta?",
+      "a": "Milnor recomienda las suspendidas para plantas altas. Aun así, un técnico debe comprobar que el forjado aguanta el peso: la LX13-W pesa 396 kg netos y la LX45-W, 880 kg."
+    },
+    {
+      "q": "¿Qué centrifugado tienen los modelos grandes?",
+      "a": "LX22-W y LX27-W centrifugan a 900 rpm. LX35-W y LX45-W, a 800 rpm."
+    },
+    {
+      "q": "¿Las columnas también son soft mount?",
+      "a": "Sí. En las columnas LX13-WD a LX27-WD, la lavadora de abajo es soft mount y la secadora va arriba."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX16-W",
+    "LX22-W",
+    "LX35-W"
+  ],
+  "related": [
+    "que-es-el-factor-g",
+    "requisitos-de-instalacion-lavadora-industrial",
+    "que-capacidad-de-lavadora-industrial-elegir",
+    "columna-lavadora-secadora-cuando-conviene"
+  ],
+  "sources": [
+    {
+      "t": "Milnor: rigid mount frente a soft mount (MilFact, en inglés)",
+      "u": "https://www.milnor.com/protected/resources/milfacts/milfact-a-tale-of-two-washers-rigid-mount-vs-soft-mount-washer-extractors"
+    }
+  ],
+  "quiz": {
+    "label": "Pedir precio de lavadoras soft mount",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía soft mount o hard mount. Quiero precio de lavadoras soft mount.",
+    "title": "¿Sin obra y con buen centrifugado?",
+    "text": "Te decimos qué lavadoras soft mount caben en tu local y te enviamos el precio."
+  }
+}

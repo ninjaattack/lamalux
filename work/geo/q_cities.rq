@@ -1,0 +1,9 @@
+SELECT ?m ?mLabel ?pop ?date ?prov ?provLabel ?ccaa ?ccaaLabel ?cap WHERE {
+  ?m wdt:P31 wd:Q2074737 .
+  ?m p:P1082 ?st . ?st ps:P1082 ?pop . OPTIONAL { ?st pq:P585 ?date }
+  ?m wdt:P131 ?prov . ?prov wdt:P31 wd:Q162620 .
+  ?prov wdt:P131 ?ccaa . ?ccaa wdt:P31 wd:Q10742 .
+  OPTIONAL { ?prov wdt:P36 ?cap . FILTER(?cap = ?m) }
+  FILTER(?pop >= 35000)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es". }
+}

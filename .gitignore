@@ -1,0 +1,41 @@
+# секреты и окружение
+.env
+deploy/server.env
+.venv/
+.claude/
+.playwright-mcp/
+__pycache__/
+.DS_Store
+
+# база прачечных: телефоны и почты владельцев, в git не кладём
+work/baza-ispaniya/
+
+# собранный сайт: HTML, CSS и JS пересобираются (src/build_site.py, tools/i18n.py); медиа оставляем
+site/**/*.html
+site/css/
+site/js/
+site/en/
+site/ca/
+site/eu/
+site/gl/
+site/sitemap.xml
+site/llms.txt
+site/robots.txt
+site/_redirects
+site/_headers
+
+# черновики, копии и тяжёлые исходники
+work/hf_pending/
+work/hf/
+work/scenes/
+work/maquinas_tmp/
+work/pdfimg/
+work/shots/
+work/backup/
+work/old/
+work/oldhi/
+work/i18n/chunks/
+work/i18n/out/
+manufacturer/
+lamalux-site/
+*.log

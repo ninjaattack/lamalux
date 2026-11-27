@@ -1,0 +1,11 @@
+{
+ "model": "higgsfield-ai/soul/standard",
+ "payload": {
+  "prompt": "A dry cleaner's shop counter in Spain, freshly cleaned garments on hangers under clear plastic covers on a rail, a folded wool coat and a silk blouse on the counter, warm light, elegant and tidy. Photorealistic editorial still life, shot on a full-frame camera, 50mm lens, natural soft daylight, realistic fabric texture and fibres, shallow depth of field, calm and premium, Spain. No washing machines, no dryers, no appliances of any kind in the frame. No people's faces. Absolutely no text, no letters, no logos, no labels, no signage, no numbers anywhere in the image.",
+  "aspect_ratio": "4:3",
+  "resolution": "720p",
+  "num_images": 1
+ },
+ "request_id": "01a1d7bf-b706-7861-bc3c-caa31e53ca56",
+ "usd": 0.094
+}

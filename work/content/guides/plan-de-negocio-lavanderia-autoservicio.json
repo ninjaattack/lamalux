@@ -1,0 +1,163 @@
+{
+  "slug": "plan-de-negocio-lavanderia-autoservicio",
+  "category": "Montar tu lavandería",
+  "title": "¿Cómo hacer el plan de negocio de una lavandería autoservicio?",
+  "seo_title": "Plan de negocio de una lavandería autoservicio",
+  "description": "Las partes del plan de negocio de una lavandería autoservicio, qué cifras necesitas en cada una, de dónde sacarlas y las calculadoras para hacer tus números.",
+  "answer": "Un plan de negocio de lavandería autoservicio tiene siete partes: zona y cliente, local, inversión, ingresos, gastos, punto de equilibrio y calendario de apertura. Las cifras salen del presupuesto del local, de las máquinas y de tus precios. Nuestras calculadoras te dan los ingresos brutos y a partir de cuántos lavados al día cubres gastos.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "7",
+      "l": "partes del plan, de la zona al calendario"
+    },
+    {
+      "v": "4,50",
+      "u": "€",
+      "l": "lavado de 10 kg, media en España (OCU, enero de 2026)"
+    },
+    {
+      "v": "1.976",
+      "l": "lavanderías autoservicio en España, como mínimo (AEF, 2025)"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Las partes del plan",
+      "steps": [
+        {
+          "t": "Zona y cliente",
+          "d": "Quién vive cerca: pisos pequeños, estudiantes, turismo. La OCU recomienda la lavandería para falta de espacio, mudanzas o piezas voluminosas."
+        },
+        {
+          "t": "Local",
+          "d": "Metros, visibilidad y tomas de agua, desagüe, luz, gas y salida de aire."
+        },
+        {
+          "t": "Inversión",
+          "d": "Local, obra, máquinas, sistema de pago, licencias y fondo inicial."
+        },
+        {
+          "t": "Ingresos",
+          "d": "Lavadoras × lavados al día × 30 × (precio del lavado + % que seca × precio del secado)."
+        },
+        {
+          "t": "Gastos",
+          "d": "Alquiler, luz, agua y gas, química, limpieza, mantenimiento, seguros, gestoría e impuestos."
+        },
+        {
+          "t": "Punto de equilibrio",
+          "d": "A partir de cuántos lavados al día por lavadora cubres los gastos."
+        },
+        {
+          "t": "Calendario",
+          "d": "Permiso, obra y entrega de máquinas: desde almacén en 24 horas tras el pago, bajo pedido de 3 a 4 meses."
+        }
+      ]
+    },
+    {
+      "h2": "El mercado, con fuente",
+      "p": [
+        "Si el plan va a un banco, apoya el mercado en datos publicados, con su fecha:"
+      ],
+      "list": [
+        "Más de 1.976 lavanderías autoservicio abiertas en España, según la AEF citada por Electrolux Professional (marzo de 2025).",
+        "4,50 € el lavado de 10 kg y 2,00 € el secado de media en España, según la OCU (enero de 2026).",
+        "Montar una lavandería cuesta entre 30.000 y 80.000 € según Electrolux Professional, o de 30.000 a 120.000 € según Infoautónomos (2026)."
+      ],
+      "photos": [
+        "escaparate-portugal",
+        "interior-portugal"
+      ]
+    },
+    {
+      "h2": "La inversión",
+      "p": [
+        "Pide presupuesto de cada partida y súmalas. Las partidas y las cifras publicadas están en [cuánto cuesta montar una lavandería](/guias/cuanto-cuesta-montar-una-lavanderia-autoservicio/). El precio del equipo te lo damos nosotros para tu local."
+      ]
+    },
+    {
+      "h2": "Ingresos",
+      "p": [
+        "Haz tres escenarios: prudente, medio y optimista. Cambia los lavados al día; el resto de datos suele moverse menos."
+      ],
+      "tool": "rev"
+    },
+    {
+      "h2": "Gastos y punto de equilibrio",
+      "p": [
+        "Pon tus gastos reales del mes y mira a partir de cuántos lavados al día por lavadora los cubres en el [simulador con gastos y punto de equilibrio](/franquicia/rentabilidad/)."
+      ],
+      "formula": "Punto de equilibrio = gastos al mes ÷ (lavadoras × 30 × (precio del lavado + % que seca × precio del secado))",
+      "note_t": "Lo que el plan no puede olvidar",
+      "note": "Impuestos y cuotas, la compra o financiación de las máquinas y los meses que tarda en llenarse una tienda nueva."
+    },
+    {
+      "h2": "Riesgos que conviene escribir",
+      "list": [
+        "Que el ayuntamiento tarde en dar el permiso o ponga condiciones a la salida de aire.",
+        "Que la obra cueste más de lo previsto si el local no tiene las tomas.",
+        "Que haya otra lavandería cerca: visítala y apunta precios y horarios.",
+        "Que una máquina pare: garantía, repuestos y soporte técnico."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué debe incluir un plan de negocio de lavandería autoservicio?",
+      "a": "Zona y cliente, local, inversión, ingresos, gastos, punto de equilibrio y calendario de apertura, con las cifras de tus presupuestos y tus precios."
+    },
+    {
+      "q": "¿Tenéis una plantilla del plan?",
+      "a": "Usa la estructura de esta guía y nuestras calculadoras de facturación y punto de equilibrio. Si quieres, te enviamos el presupuesto del equipo para completar la inversión."
+    },
+    {
+      "q": "¿Qué precio pongo al lavado en el plan?",
+      "a": "Como referencia, la media en España para 10 kg es de 4,50 € el lavado y 2,00 € el secado (OCU, enero de 2026). Ajusta a tu zona."
+    },
+    {
+      "q": "¿Cuántos lavados al día pongo?",
+      "a": "No hay una cifra fija: depende de la zona y la competencia. Haz un escenario prudente y otro optimista."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX16-DD"
+  ],
+  "related": [
+    "cuanto-cuesta-montar-una-lavanderia-autoservicio",
+    "cuanto-factura-una-lavanderia-autoservicio",
+    "precios-de-una-lavanderia-autoservicio",
+    "montar-lavanderia-autoservicio-con-o-sin-franquicia"
+  ],
+  "sources": [
+    {
+      "t": "Electrolux Professional citando a la AEF: más de 1.976 lavanderías autoservicio en España (9 de marzo de 2025)",
+      "u": "https://www.electroluxprofessional.com/es/historia-lavanderias-autoservicio/"
+    },
+    {
+      "t": "OCU: lavanderías autoservicio, coste de lavar y secar 10 kg (22 de enero de 2026)",
+      "u": "https://www.ocu.org/electrodomesticos/lavadora/noticias/lavanderias-autoservicio"
+    },
+    {
+      "t": "Electrolux Professional: cómo montar tu lavandería de autoservicio (23 de abril de 2026)",
+      "u": "https://www.electroluxprofessional.com/es/montar-lavanderia-autoservicio/"
+    },
+    {
+      "t": "Infoautónomos: montar una lavandería autoservicio (actualizado el 20 de mayo de 2026)",
+      "u": "https://www.infoautonomos.com/blog/montar-lavanderia-autoservicio/"
+    }
+  ],
+  "quiz": {
+    "label": "Pedir el presupuesto del equipo",
+    "biz": "Lavandería autoservicio",
+    "msg": "Estoy haciendo el plan de negocio de mi lavandería. Necesito el presupuesto del equipo.",
+    "title": "¿Te falta la cifra del equipo?",
+    "text": "Te enviamos el presupuesto de las máquinas para tu local y lo metes en tu plan."
+  },
+  "stats_src": [
+    "Fuentes: OCU y AEF",
+    "#sobre-esta-guia"
+  ]
+}

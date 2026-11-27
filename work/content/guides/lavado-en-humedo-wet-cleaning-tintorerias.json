@@ -1,0 +1,95 @@
+{
+  "slug": "lavado-en-humedo-wet-cleaning-tintorerias",
+  "category": "Por tipo de negocio",
+  "title": "¿Qué es el lavado en húmedo (wet cleaning) para tintorerías?",
+  "seo_title": "Lavado en húmedo (wet cleaning) para tintorerías",
+  "description": "El wet cleaning limpia con agua prendas delicadas que antes iban a seco, con programas suaves y detergentes específicos. Cómo encaja en tu tintorería y qué lavadora usar.",
+  "answer": "El lavado en húmedo, o wet cleaning, limpia con agua prendas delicadas que antes se limpiaban en seco con disolventes. Usa programas de poca acción mecánica, temperatura controlada y detergentes específicos. Las lavadoras LamaLux incluyen lavado en húmedo y programas que puedes crear, editar y guardar.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "420",
+      "u": "rpm",
+      "l": "centrifugado medio para prendas delicadas"
+    },
+    {
+      "v": "16",
+      "l": "idiomas en la pantalla de programas"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Qué es el wet cleaning",
+      "p": [
+        "Es un proceso profesional de limpieza con agua. Se controlan la temperatura, el movimiento del tambor y el centrifugado para no dañar la prenda. Después se seca y se plancha con cuidado."
+      ]
+    },
+    {
+      "h2": "Por qué interesa a una tintorería",
+      "list": [
+        "Permite tratar con agua muchas prendas que antes iban a seco.",
+        "Reduce el uso de disolventes en el local.",
+        "Amplía los servicios con la misma lavadora."
+      ]
+    },
+    {
+      "h2": "Qué aportan las lavadoras LamaLux",
+      "p": [
+        "Tienen función de lavado en húmedo y programas que se crean, editan y guardan desde la pantalla táctil. Ajustas cada programa al tipo de prenda: lavado a 32 rpm y centrifugado medio a 420 rpm para lo delicado.",
+        "Con la [dosificación de detergente líquido](/guias/dosificacion-automatica-de-detergente/), cada programa recibe su dosis exacta. Funciona con cualquier proveedor de química."
+      ],
+      "figure": "cycle"
+    },
+    {
+      "h2": "Qué tamaño de lavadora",
+      "p": [
+        "Nuestro conjunto de partida para una tintorería de 40 a 80 m² es una lavadora de 16 kg, otra de 22 kg y una secadora. Mira el de tu superficie:"
+      ],
+      "tool": "plans",
+      "tool_cfg": {
+        "k0": "tintoreria"
+      }
+    },
+    {
+      "h2": "Antes de empezar",
+      "p": [
+        "Cada prenda pide su programa, su detergente y su secado. Pide formación a tu proveedor de química y prueba con prendas propias antes de ofrecer el servicio."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El wet cleaning sustituye del todo a la limpieza en seco?",
+      "a": "No en todos los casos. Depende de la prenda y de su etiqueta de cuidado."
+    },
+    {
+      "q": "¿Necesito una lavadora especial?",
+      "a": "Necesitas una lavadora con programas configurables. Las LamaLux incluyen lavado en húmedo y te dejan crear y guardar tus programas."
+    },
+    {
+      "q": "¿Qué capacidad elijo para una tintorería?",
+      "a": "Depende de tu volumen diario y del espacio. Nuestro conjunto de partida para menos de 40 m² es una lavadora LX16-W y una secadora LX16-DS."
+    }
+  ],
+  "models": [
+    "LX16-W",
+    "LX22-W",
+    "LX16-DS",
+    "LX22-DS"
+  ],
+  "related": [
+    "programas-de-lavado-industrial",
+    "dosificacion-automatica-de-detergente",
+    "que-capacidad-de-lavadora-industrial-elegir",
+    "que-es-una-lavanderia-opl"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir precio para mi tintorería",
+    "biz": "Tintorería",
+    "msg": "He leído la guía de wet cleaning. Quiero precio para mi tintorería.",
+    "title": "¿Amplías servicios en tu tintorería?",
+    "text": "Te proponemos lavadoras con wet cleaning y te enviamos el precio."
+  }
+}

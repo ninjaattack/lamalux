@@ -1,0 +1,190 @@
+{
+  "slug": "cuanto-cuesta-montar-una-lavanderia-autoservicio",
+  "category": "Montar tu lavandería",
+  "title": "¿Cuánto cuesta montar una lavandería autoservicio?",
+  "seo_title": "Cuánto cuesta montar una lavandería autoservicio",
+  "description": "Entre 30.000 y 80.000 € en España según Electrolux Professional (2026); de 30.000 a 120.000 € según Infoautónomos. Partidas, de qué depende y cómo bajar la inversión.",
+  "answer": "Según Electrolux Professional (abril de 2026), montar una lavandería autoservicio en España cuesta entre 30.000 y 80.000 euros; Infoautónomos (mayo de 2026) da de 30.000 a 120.000 €. La cifra depende sobre todo del local, la obra y cuántas máquinas pongas. LamaLux no publica precios: te damos el del equipo para tu local.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "30.000 a 80.000",
+      "u": "€",
+      "l": "inversión en España según Electrolux Professional (abril de 2026)"
+    },
+    {
+      "v": "30.000 a 120.000",
+      "u": "€",
+      "l": "según Infoautónomos (mayo de 2026)"
+    },
+    {
+      "v": "2.000 a 8.000",
+      "u": "€",
+      "l": "por lavadora industrial, según Infoautónomos"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Lo que dicen las fuentes",
+      "table": {
+        "cap": "Cuánto cuesta montar una lavandería autoservicio en España",
+        "head": [
+          "Fuente",
+          "Cifra",
+          "Fecha"
+        ],
+        "rows": [
+          [
+            "[Electrolux Professional](https://www.electroluxprofessional.com/es/montar-lavanderia-autoservicio/)",
+            "Entre 30.000 y 80.000 € en España",
+            "23 de abril de 2026"
+          ],
+          [
+            "[Infoautónomos](https://www.infoautonomos.com/blog/montar-lavanderia-autoservicio/)",
+            "De 30.000 a 120.000 €; con 4 lavadoras y 3 secadoras, unos 50.000 a 70.000 €",
+            "20 de mayo de 2026"
+          ],
+          [
+            "[Franquicias Hoy](https://www.franquiciashoy.es/rankings-detalle/las-10-mejores-franquicias-de-lavanderia-del-mercado)",
+            "Las redes de franquicia anuncian inversiones «desde» 8.900 € hasta 72.000 €",
+            "Ranking 2026"
+          ]
+        ],
+        "src": "Cifras publicadas por terceros. Cada una incluye cosas distintas: compara qué entra."
+      },
+      "note_t": "Por qué varía tanto",
+      "note": "No es lo mismo un local que ya tiene agua, desagüe y salida de aire que uno que hay que reformar entero. Y no cuestan igual 5 máquinas que 18."
+    },
+    {
+      "h2": "En qué se va el dinero",
+      "table": {
+        "cap": "Partidas de la inversión",
+        "head": [
+          "Partida",
+          "Qué incluye",
+          "De qué depende"
+        ],
+        "rows": [
+          [
+            "Local",
+            "Fianza, primeros alquileres o compra",
+            "Zona, metros y contrato"
+          ],
+          [
+            "Obra e instalaciones",
+            "Agua, desagüe, electricidad, gas si lo usas, salida de aire, suelo, rótulo",
+            "Lo que ya tenga el local"
+          ],
+          [
+            "Máquinas",
+            "Lavadoras y secadoras",
+            "Cuántas y de qué capacidad"
+          ],
+          [
+            "Sistema de pago",
+            "Monedero, QR, tarjeta o app",
+            "Cuántas formas de pago ofreces"
+          ],
+          [
+            "Licencias y proyecto",
+            "Permiso municipal, técnico si lo piden, alta del negocio",
+            "Tu ayuntamiento"
+          ],
+          [
+            "Fondo inicial",
+            "Alquiler, energía y química de los primeros meses",
+            "Lo que tarde en llenarse la tienda"
+          ]
+        ],
+        "src": "Electrolux Professional e Infoautónomos citan local, obra, equipamiento, pago y licencias. El fondo inicial lo añadimos nosotros."
+      },
+      "photos": [
+        "fachada-valladolid",
+        "interior-valladolid"
+      ]
+    },
+    {
+      "h2": "Una lavandería pequeña",
+      "p": [
+        "Nuestro conjunto de partida más pequeño, para locales de menos de 40 m², son 5 máquinas: 3 lavadoras LX13-W y 2 secadoras dobles LX13-DD. Así son el resto de conjuntos:"
+      ],
+      "tool": "plans",
+      "tool_cfg": {
+        "s0": "Menos de 40 m²"
+      }
+    },
+    {
+      "h2": "Cómo bajar la inversión",
+      "list": [
+        "Lavadoras soft mount: no necesitan bancada de hormigón ni anclajes, solo tomas de agua, desagüe y luz.",
+        "Secadoras dobles: dos tambores en el hueco de una máquina, menos metros para el mismo secado.",
+        "Secadoras de gas: piden poca potencia eléctrica y la acometida de luz es menor. Lo ves en [potencia eléctrica](/guias/potencia-electrica-para-una-lavanderia/).",
+        "Elige el local con las tomas ya hechas: la obra es la partida que más varía.",
+        "Máquinas en almacén: salen en 24 horas tras el pago y abres antes."
+      ]
+    },
+    {
+      "h2": "Ingresos y punto de equilibrio",
+      "p": [
+        "La inversión es la mitad de la cuenta. La otra mitad es cuánto factura y cuándo cubres gastos.",
+        "Calcula tus ingresos en [cuánto factura una lavandería](/guias/cuanto-factura-una-lavanderia-autoservicio/) y tus gastos en el [simulador con gastos y punto de equilibrio](/franquicia/rentabilidad/). Para ordenar todo, sigue el [plan de negocio](/guias/plan-de-negocio-lavanderia-autoservicio/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto cuesta montar una lavandería autoservicio en España?",
+      "a": "Electrolux Professional habla de 30.000 a 80.000 € (abril de 2026) e Infoautónomos de 30.000 a 120.000 € (mayo de 2026). Depende del local, la obra y el número de máquinas."
+    },
+    {
+      "q": "¿Cuánto cuesta montar una lavandería pequeña?",
+      "a": "Infoautónomos pone el ejemplo de 4 lavadoras y 3 secadoras: unos 50.000 a 70.000 €. Pídenos el precio de nuestro conjunto para menos de 40 m² y suma tu local y tu obra."
+    },
+    {
+      "q": "¿Cuánto cuesta una lavadora industrial?",
+      "a": "Infoautónomos da de 2.000 a 8.000 € por lavadora. LamaLux no publica precios: te enviamos el de cada modelo por WhatsApp al +34 613 856 675."
+    },
+    {
+      "q": "¿Es más barato sin franquicia?",
+      "a": "Infoautónomos dice que sin franquicia el coste inicial es menor, pero tienes que buscar proveedores y diseñar el negocio tú. Lo comparamos en [con o sin franquicia](/guias/montar-lavanderia-autoservicio-con-o-sin-franquicia/)."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX22-W",
+    "LX13-DD",
+    "LX16-DD"
+  ],
+  "related": [
+    "plan-de-negocio-lavanderia-autoservicio",
+    "cuanto-factura-una-lavanderia-autoservicio",
+    "montar-lavanderia-autoservicio-con-o-sin-franquicia",
+    "como-montar-una-lavanderia-autoservicio"
+  ],
+  "sources": [
+    {
+      "t": "Electrolux Professional: cómo montar tu lavandería de autoservicio (23 de abril de 2026)",
+      "u": "https://www.electroluxprofessional.com/es/montar-lavanderia-autoservicio/"
+    },
+    {
+      "t": "Infoautónomos: montar una lavandería autoservicio (actualizado el 20 de mayo de 2026)",
+      "u": "https://www.infoautonomos.com/blog/montar-lavanderia-autoservicio/"
+    },
+    {
+      "t": "Franquicias Hoy: las mejores franquicias de lavandería (ranking, 2026)",
+      "u": "https://www.franquiciashoy.es/rankings-detalle/las-10-mejores-franquicias-de-lavanderia-del-mercado"
+    }
+  ],
+  "quiz": {
+    "label": "Pedir el precio de mi equipo",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de cuánto cuesta montar una lavandería. Quiero el precio del equipo.",
+    "title": "¿Cuánto cuestan las máquinas para tu local?",
+    "text": "El botón lleva el conjunto que has elegido arriba. Tres preguntas y te enviamos el precio."
+  },
+  "stats_src": [
+    "Fuentes: Electrolux Professional e Infoautónomos",
+    "#sobre-esta-guia"
+  ]
+}

@@ -1,0 +1,21 @@
+[Unit]
+Description=LamaLux: приём заявок с сайта (сохранение + письмо)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=-/etc/lamalux/leads.env
+ExecStart=/usr/bin/python3 /opt/lamalux/lead_server.py
+DynamicUser=yes
+StateDirectory=lamalux-leads
+StateDirectoryMode=0700
+Environment=LEADS_DIR=/var/lib/lamalux-leads
+Restart=always
+RestartSec=3
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

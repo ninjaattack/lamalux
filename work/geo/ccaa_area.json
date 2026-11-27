@@ -1,0 +1,293 @@
+{
+  "head" : {
+    "vars" : [ "c", "cLabel", "area" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4018"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "10391"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Navarra"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "18.5"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "12.338"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3908"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "29574"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Galicia"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3934"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "10603.57"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Asturias"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3946"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "5321"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Cantabria"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3995"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "7234"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "País Vasco"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4040"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "47719"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Aragón"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5705"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "31895"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Cataluña"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5720"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "23255"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad Valenciana"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5727"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "5045"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "La Rioja"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5739"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "94223"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla y León"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5748"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "79463"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Castilla-La Mancha"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5756"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "8028"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Comunidad de Madrid"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5772"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "11313"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Región de Murcia"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5777"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "41634"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Extremadura"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5783"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "87268"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Andalucía"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5813"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "7447"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Canarias"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107356467"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "4991.66"
+      },
+      "cLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Islas Baleares"
+      }
+    } ]
+  }
+}

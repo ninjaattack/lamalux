@@ -1,0 +1,9 @@
+{
+ "_how": "Заполнить, когда владелец пришлёт материалы (ВОПРОСЫ_КЛИЕНТУ.md, п.1-4). Пока списки пустые, блоки на сайте не показываются. Видео класть в site/assets/proof/ (mp4 H.264, вертикальные 9:16, 5-15 с, без звука), фото туда же. Город пишем как в work/geo/city_facts.json (поле name), тогда точка появится и на странице города.",
+ "locations": [
+  {"_example": true, "name": "Lavandería Ejemplo Centro", "city": "Valencia", "address": "Calle Ejemplo 1", "maps_url": "https://maps.google.com/...", "rating": 4.8, "reviews": 120, "photo": "/assets/proof/ejemplo.jpg", "video": "/assets/proof/ejemplo.mp4", "machines": "6 × LX13-W, 3 × LX16-DD"}
+ ],
+ "reviews": [
+  {"_example": true, "author": "Nombre A.", "rating": 5, "text": "Texto real del cliente de Google.", "place": "Lavandería Ejemplo Centro", "date": "2026-10"}
+ ]
+}

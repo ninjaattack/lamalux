@@ -1,0 +1,97 @@
+{
+  "slug": "dosificacion-automatica-de-detergente",
+  "category": "Instalación y uso",
+  "title": "¿Cómo funciona la dosificación automática de detergente?",
+  "seo_title": "Dosificación automática de detergente líquido",
+  "description": "El sistema de LamaLux añade la dosis exacta de detergente líquido en cada programa, con química de cualquier proveedor, alertas y control desde el móvil. Por suscripción.",
+  "answer": "La dosificación automática añade la dosis exacta de detergente líquido que necesita cada programa. El sistema de LamaLux funciona por suscripción, acepta química de cualquier proveedor y se controla desde el móvil, la tablet o el ordenador. Con la suscripción, el sistema tiene garantía de por vida.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "4",
+      "l": "partes: software, módulo principal, módulo externo y bidones"
+    },
+    {
+      "v": "De por vida",
+      "l": "garantía del sistema mientras mantengas la suscripción"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Las piezas del sistema",
+      "p": [
+        "Según el catálogo LamaLux, el sistema tiene cuatro partes:"
+      ],
+      "figure": "dosing",
+      "list": [
+        "Software en la nube: reparte el detergente a cada máquina según el programa elegido (opcional).",
+        "Módulo principal: dosifica según las órdenes del software.",
+        "Módulo externo: envía las señales de la máquina al software.",
+        "Bidones de detergente líquido."
+      ]
+    },
+    {
+      "h2": "Cómo funciona",
+      "p": [
+        "Configuras la dosis de cada programa. Cuando arranca el lavado, el sistema toma el producto de los bidones y añade la cantidad exacta.",
+        "Lleva sensores de presión y de corriente que detectan problemas a tiempo. Si falla un componente, salta una alerta y el resto del sistema sigue funcionando."
+      ]
+    },
+    {
+      "h2": "Ventajas frente a dosificar a mano",
+      "list": [
+        "Dosis exacta en cada programa: sin exceso ni falta de detergente.",
+        "Química de cualquier proveedor.",
+        "Control del consumo de producto y datos de cualquier periodo.",
+        "Control desde móvil, tablet u ordenador.",
+        "Garantía de por vida mientras mantengas la suscripción: si se avería, se repara o se cambia."
+      ]
+    },
+    {
+      "h2": "Para quién tiene sentido",
+      "p": [
+        "Para lavanderías propias (OPL) de hoteles, restaurantes y residencias, donde el personal carga la máquina y no debería calcular la dosis a ojo.",
+        "También para lavanderías autoservicio que incluyen el detergente en el precio del lavado."
+      ],
+      "quote": "detergente y suavizante están incluidos"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Tengo que comprar el detergente a LamaLux?",
+      "a": "No. El sistema funciona con química de cualquier proveedor."
+    },
+    {
+      "q": "¿Cuánto cuesta la suscripción?",
+      "a": "Depende del número de máquinas y de tu instalación. Pregúntanos por WhatsApp al +34 613 856 675."
+    },
+    {
+      "q": "¿Qué garantía tiene el sistema?",
+      "a": "Garantía de por vida mientras mantengas la suscripción activa."
+    },
+    {
+      "q": "¿Sirve con detergente en polvo?",
+      "a": "No. El sistema está pensado para detergente líquido."
+    }
+  ],
+  "models": [],
+  "related": [
+    "que-es-una-lavanderia-opl",
+    "lavanderia-propia-para-hoteles-y-restaurantes",
+    "programas-de-lavado-industrial",
+    "control-remoto-de-lavanderias"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir precio de la dosificación",
+    "biz": "Hotel o restaurante",
+    "msg": "He leído la guía de dosificación automática. Quiero precio de la suscripción.",
+    "title": "¿Dosis exacta en cada lavado?",
+    "text": "Dinos cuántas máquinas tienes o vas a tener y te enviamos la propuesta."
+  },
+  "stats_src": [
+    "Datos del catálogo LamaLux",
+    "/catalogo/LamaLux-catalogo-ES.pdf"
+  ]
+}

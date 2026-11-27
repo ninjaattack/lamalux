@@ -1,0 +1,11 @@
+{
+ "model": "higgsfield-ai/soul/standard",
+ "payload": {
+  "prompt": "Macro close-up of black salon towels with faint hair dye stains and a few cut hair strands on them, on a marble counter next to a comb and scissors, shallow depth of field. Photorealistic editorial still life, shot on a full-frame camera, 50mm lens, natural soft daylight, realistic fabric texture and fibres, shallow depth of field, calm and premium, Spain. No washing machines, no dryers, no appliances of any kind in the frame. No people's faces. Absolutely no text, no letters, no logos, no labels, no signage, no numbers anywhere in the image.",
+  "aspect_ratio": "4:3",
+  "resolution": "720p",
+  "num_images": 1
+ },
+ "request_id": "01a1d7bf-ee7e-7b3f-92b5-bc4e45df88c7",
+ "usd": 0.094
+}

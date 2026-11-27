@@ -1,0 +1,101 @@
+{
+  "slug": "plazos-de-entrega-de-maquinaria-de-lavanderia",
+  "category": "Montar tu lavandería",
+  "title": "¿Cuánto tarda en llegar la maquinaria de una lavandería?",
+  "seo_title": "Plazos de entrega de maquinaria de lavandería",
+  "description": "Si la máquina está en almacén, LamaLux la envía en 24 horas tras el pago. Bajo pedido, de 3 a 4 meses. Cómo cuadrar los plazos con el local y las licencias.",
+  "answer": "Si la máquina está en el almacén de LamaLux, sale en 24 horas tras recibir el pago. Si es bajo pedido, el plazo es de 3 a 4 meses. El tiempo de transporte hasta tu ciudad te lo confirmamos con el presupuesto.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "24",
+      "u": "h",
+      "l": "salida desde almacén tras el pago"
+    },
+    {
+      "v": "3 a 4",
+      "u": "meses",
+      "l": "bajo pedido"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Máquinas en almacén",
+      "p": [
+        "Las máquinas que están en almacén salen en 24 horas tras recibir el pago. A eso se suma el transporte hasta tu local. Depende de tu ubicación y te lo confirmamos con el presupuesto."
+      ]
+    },
+    {
+      "h2": "Máquinas bajo pedido",
+      "p": [
+        "Si el modelo no está en almacén, el plazo es de 3 a 4 meses. Tenlo en cuenta al firmar el alquiler del local y al pedir las licencias."
+      ]
+    },
+    {
+      "h2": "El proceso con LamaLux",
+      "steps": [
+        {
+          "t": "Nos cuentas tu local",
+          "d": "Metros, tomas de agua, luz y gas y tipo de cliente."
+        },
+        {
+          "t": "Te proponemos máquinas y presupuesto",
+          "d": "Con lo que hay en almacén y lo que sería bajo pedido."
+        },
+        {
+          "t": "Pago y envío",
+          "d": "Desde almacén, salida en 24 horas tras el pago."
+        },
+        {
+          "t": "Instalación y apertura",
+          "d": "Te acompañamos en la instalación y la puesta en marcha."
+        }
+      ]
+    },
+    {
+      "h2": "Prepara el local mientras esperas",
+      "p": [
+        "Mientras llegan las máquinas, prepara las tomas de agua, el desagüe, la electricidad y la salida de aire de las secadoras.",
+        "Antes de fijar la fecha de apertura, confirma qué máquinas hay en almacén y el plazo a tu ciudad. Escríbenos por WhatsApp al +34 613 856 675."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Enviáis a mi ciudad?",
+      "a": "Consúltanos tu ciudad por WhatsApp. El envío y el plazo te los confirmamos con el presupuesto."
+    },
+    {
+      "q": "¿Cuándo empieza a contar el plazo?",
+      "a": "En las máquinas de almacén, desde que recibimos el pago: salen en 24 horas."
+    },
+    {
+      "q": "¿Cuánto tarda una máquina bajo pedido?",
+      "a": "De 3 a 4 meses."
+    },
+    {
+      "q": "¿Me ayudáis a instalarlas?",
+      "a": "Sí. LamaLux te acompaña en la instalación y la puesta en marcha."
+    }
+  ],
+  "models": [],
+  "related": [
+    "como-montar-una-lavanderia-autoservicio",
+    "licencias-para-abrir-una-lavanderia-autoservicio",
+    "garantia-y-servicio-tecnico-lamalux",
+    "requisitos-de-instalacion-lavadora-industrial"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Preguntar qué hay en almacén",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de plazos. ¿Qué máquinas tenéis ahora en almacén?",
+    "title": "¿Qué hay ahora en almacén?",
+    "text": "Dinos qué necesitas y te decimos qué sale en 24 horas y qué va bajo pedido."
+  },
+  "stats_src": [
+    "Datos del catálogo LamaLux",
+    "/catalogo/LamaLux-catalogo-ES.pdf"
+  ]
+}

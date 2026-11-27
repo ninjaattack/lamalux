@@ -1,0 +1,11 @@
+{
+ "model": "higgsfield-ai/soul/standard",
+ "payload": {
+  "prompt": "Macro close-up of a white linen tablecloth with a red wine stain and a few breadcrumbs, the base of a wine glass and a folded linen napkin, warm evening light. Photorealistic editorial still life, shot on a full-frame camera, 50mm lens, natural soft daylight, realistic fabric texture and fibres, shallow depth of field, calm and premium, Spain. No washing machines, no dryers, no appliances of any kind in the frame. No people's faces. Absolutely no text, no letters, no logos, no labels, no signage, no numbers anywhere in the image.",
+  "aspect_ratio": "4:3",
+  "resolution": "720p",
+  "num_images": 1
+ },
+ "request_id": "01a1d7c0-0fc3-75b4-9ca9-346f32c1cb4f",
+ "usd": 0.094
+}

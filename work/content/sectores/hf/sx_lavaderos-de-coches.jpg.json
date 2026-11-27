@@ -1,0 +1,11 @@
+{
+ "model": "higgsfield-ai/soul/standard",
+ "payload": {
+  "prompt": "A neat pile of folded microfiber cleaning cloths in blue, grey and yellow on the hood of a freshly detailed glossy dark car inside a bright detailing studio, water droplets beading on the paint, a spray bottle without label, soft reflections. Photorealistic editorial still life, shot on a full-frame camera, 50mm lens, natural soft daylight, realistic fabric texture and fibres, shallow depth of field, calm and premium, Spain. No washing machines, no dryers, no appliances of any kind in the frame. No people's faces. Absolutely no text, no letters, no logos, no labels, no signage, no numbers anywhere in the image.",
+  "aspect_ratio": "3:4",
+  "resolution": "1080p",
+  "num_images": 1
+ },
+ "request_id": "01a1d79f-1ef3-7715-b233-744a9fa4cfbc",
+ "usd": 0.188
+}

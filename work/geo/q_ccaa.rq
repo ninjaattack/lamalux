@@ -1,0 +1,5 @@
+SELECT ?c ?cLabel ?pop ?date WHERE {
+  { ?c wdt:P31 wd:Q10742 } UNION { VALUES ?c { wd:Q5823 wd:Q5831 wd:Q4018 } }
+  ?c p:P1082 ?st . ?st ps:P1082 ?pop ; wikibase:rank wikibase:PreferredRank . OPTIONAL { ?st pq:P585 ?date }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es". }
+}

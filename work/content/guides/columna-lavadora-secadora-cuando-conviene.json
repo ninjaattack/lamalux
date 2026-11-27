@@ -1,0 +1,112 @@
+{
+  "slug": "columna-lavadora-secadora-cuando-conviene",
+  "category": "Elegir máquinas",
+  "title": "¿Cuándo conviene una columna lavadora secadora?",
+  "seo_title": "Columna lavadora secadora industrial: cuándo conviene",
+  "description": "Una columna pone la lavadora abajo y la secadora arriba en el hueco de una máquina. Cuándo conviene, alturas a escala y si cabe en tu techo.",
+  "answer": "Una columna conviene cuando tienes poco suelo y techo suficiente. Pone una lavadora soft mount abajo y una secadora arriba, cada una con su control, en el hueco de una sola máquina. LamaLux tiene columnas de 13+13 a 27+27 kg, de 2.165 a 2.315 mm de alto.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "2",
+      "l": "máquinas en el suelo de una, cada una con su control"
+    },
+    {
+      "v": "2165",
+      "u": "mm",
+      "l": "de alto LX13-WD y LX16-WD"
+    },
+    {
+      "v": "2315",
+      "u": "mm",
+      "l": "de alto LX22-WD y LX27-WD"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Cómo es una columna",
+      "p": [
+        "La lavadora soft mount va abajo y la secadora arriba. Cada una tiene su propio control, así que pueden trabajar a la vez con cargas distintas."
+      ]
+    },
+    {
+      "h2": "Dónde encaja",
+      "p": [
+        "Encaja donde hay poco suelo y techo suficiente."
+      ],
+      "list": [
+        "Hostels y apartamentos turísticos con un cuarto de lavado pequeño.",
+        "Residencias con una lavandería compartida.",
+        "Locales estrechos de autoservicio.",
+        "Lavandería propia de restaurantes y hoteles pequeños."
+      ]
+    },
+    {
+      "h2": "Alturas y medidas",
+      "p": [
+        "La altura es lo primero que hay que mirar. Aquí, a escala, frente a una secadora y dos secadoras dobles:"
+      ],
+      "figure": "stack",
+      "spec": {
+        "cat": "wd",
+        "keys": [
+          "load",
+          "washer:spin",
+          "washer:g",
+          "size",
+          "net"
+        ],
+        "cap": "Columnas: carga, centrifugado, medidas y peso"
+      },
+      "tool": "fit"
+    },
+    {
+      "h2": "Qué revisar antes",
+      "list": [
+        "La altura libre del techo, con margen para las conexiones de arriba.",
+        "El paso de las puertas: de 860 a 910 mm de ancho según el modelo.",
+        "Agua, desagüe, luz y salida de aire en el mismo punto.",
+        "Si la secadora va a gas, la entrada de gas de 1/2\"."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿La lavadora de la columna es soft mount?",
+      "a": "Sí. Va abajo, con suspensión propia, y no necesita bancada."
+    },
+    {
+      "q": "¿Sirve para autoservicio?",
+      "a": "Sí. Todas nuestras máquinas funcionan en autoservicio con monedero o en lavandería propia (OPL)."
+    },
+    {
+      "q": "¿Columna o lavadora y secadora por separado?",
+      "a": "Si te sobra suelo, puedes ponerlas por separado. Si falta suelo y tienes techo, la columna aprovecha la altura."
+    },
+    {
+      "q": "¿La lavadora de la columna lleva UV?",
+      "a": "Sí. El catálogo LamaLux indica dos lámparas UV en el tambor de la lavadora durante todo el ciclo."
+    }
+  ],
+  "models": [
+    "LX13-WD",
+    "LX16-WD",
+    "LX22-WD",
+    "LX27-WD"
+  ],
+  "related": [
+    "secadora-doble-cuando-conviene",
+    "lavanderia-para-hostels-y-apartamentos-turisticos",
+    "lavanderia-para-residencias-de-estudiantes",
+    "como-elegir-local-para-una-lavanderia-autoservicio"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir precio de columnas",
+    "biz": "Hostel o apartahotel",
+    "msg": "He leído la guía de columnas lavadora y secadora. Quiero precio.",
+    "title": "¿Lavar y secar en el hueco de una máquina?",
+    "text": "Dinos la altura y el ancho de tu cuarto de lavado y te proponemos columnas con precio."
+  }
+}

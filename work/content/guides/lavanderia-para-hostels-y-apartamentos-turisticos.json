@@ -1,0 +1,112 @@
+{
+  "slug": "lavanderia-para-hostels-y-apartamentos-turisticos",
+  "category": "Por tipo de negocio",
+  "title": "¿Qué lavandería conviene en un hostel o en apartamentos turísticos?",
+  "seo_title": "Lavandería para hostels y apartamentos turísticos",
+  "description": "En un hostel o en apartamentos turísticos encajan las columnas LX13-WD o LX16-WD con pago por QR o tarjeta. El huésped lava solo, en una pantalla en 16 idiomas.",
+  "answer": "En un hostel o en apartamentos turísticos suele encajar una columna de lavadora y secadora, como la LX13-WD o la LX16-WD, con pago por QR o tarjeta. Ocupa el suelo de una sola máquina y el huésped la usa sin ayuda de personal. La pantalla táctil de las lavadoras LamaLux está en 16 idiomas.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "2",
+      "l": "máquinas en el suelo de una con una columna"
+    },
+    {
+      "v": "16",
+      "l": "idiomas en la pantalla de la lavadora"
+    },
+    {
+      "v": "860",
+      "u": "mm",
+      "l": "de ancho la LX13-WD"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Por qué una columna",
+      "p": [
+        "La columna pone la lavadora soft mount abajo y la secadora arriba, cada una con su control. Aprovechas la altura en lugar del suelo.",
+        "La lavadora no necesita bancada: se coloca con transpalé y se conecta a luz y agua."
+      ],
+      "figure": "stack"
+    },
+    {
+      "h2": "Qué modelo elegir",
+      "p": [
+        "Para empezar, estas dos columnas:"
+      ],
+      "spec": {
+        "cat": "wd",
+        "keys": [
+          "load",
+          "washer:spin",
+          "size",
+          "net"
+        ],
+        "models": [
+          "LX13-WD",
+          "LX16-WD"
+        ],
+        "cap": "Columnas para hostels y apartamentos"
+      },
+      "tool": "fit"
+    },
+    {
+      "h2": "Pago sin personal",
+      "p": [
+        "Con QR o tarjeta el huésped paga sin monedas y tú no gestionas efectivo. Con la app ve qué máquina está libre, la reserva y paga desde el móvil.",
+        "Con el control a distancia ves el estado de cada máquina, recibes alertas y cambias precios sin ir al local."
+      ],
+      "figure": "payments"
+    },
+    {
+      "h2": "También para tu ropa",
+      "p": [
+        "Las máquinas LamaLux funcionan en autoservicio o en lavandería propia (OPL). Si además lavas sábanas y toallas del alojamiento, cuéntanos tu volumen y vemos si te conviene una lavadora de más capacidad."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Hace falta personal en la lavandería?",
+      "a": "No. Con pago por QR, tarjeta o app y el control a distancia, la sala funciona sin personal."
+    },
+    {
+      "q": "¿Cuánto espacio ocupa una columna?",
+      "a": "La LX13-WD mide 860 × 1049 × 2165 mm (ancho × fondo × alto). Comprueba la altura del techo."
+    },
+    {
+      "q": "¿La entienden los huéspedes extranjeros?",
+      "a": "La pantalla táctil de las lavadoras LamaLux está en 16 idiomas, entre ellos español, inglés y francés."
+    },
+    {
+      "q": "¿Cuánto cobro por lavado?",
+      "a": "Lo decides tú. Como referencia, la media en España para 10 kg según la OCU (enero de 2026) es de 4,50 € el lavado y 2,00 € el secado."
+    }
+  ],
+  "models": [
+    "LX13-WD",
+    "LX16-WD",
+    "LX22-WD"
+  ],
+  "related": [
+    "columna-lavadora-secadora-cuando-conviene",
+    "sistemas-de-pago-lavanderia-autoservicio",
+    "control-remoto-de-lavanderias",
+    "app-de-reservas-para-lavanderias"
+  ],
+  "sources": [
+    {
+      "t": "OCU: lavanderías autoservicio, coste de lavar y secar 10 kg (22 de enero de 2026)",
+      "u": "https://www.ocu.org/electrodomesticos/lavadora/noticias/lavanderias-autoservicio"
+    }
+  ],
+  "quiz": {
+    "label": "Pedir precio para mi alojamiento",
+    "biz": "Hostel o apartahotel",
+    "msg": "He leído la guía de lavandería para hostels y apartamentos turísticos.",
+    "title": "¿Lavandería para tus huéspedes?",
+    "text": "Dinos cuántas plazas tienes y el espacio, y te proponemos columnas con precio."
+  }
+}

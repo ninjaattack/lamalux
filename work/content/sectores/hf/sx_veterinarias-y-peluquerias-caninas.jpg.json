@@ -1,0 +1,11 @@
+{
+ "model": "higgsfield-ai/soul/standard",
+ "payload": {
+  "prompt": "A veterinary clinic examination room, a stack of folded soft pastel towels and small blankets on a stainless steel shelf, a dog leash hanging, a clean examination table, bright and calm. Photorealistic editorial still life, shot on a full-frame camera, 50mm lens, natural soft daylight, realistic fabric texture and fibres, shallow depth of field, calm and premium, Spain. No washing machines, no dryers, no appliances of any kind in the frame. No people's faces. Absolutely no text, no letters, no logos, no labels, no signage, no numbers anywhere in the image.",
+  "aspect_ratio": "3:4",
+  "resolution": "1080p",
+  "num_images": 1
+ },
+ "request_id": "01a1d79f-fdb3-772f-9e0c-1c2627b93109",
+ "usd": 0.188
+}

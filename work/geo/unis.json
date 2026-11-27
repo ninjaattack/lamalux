@@ -1,0 +1,1936 @@
+{
+  "head" : {
+    "vars" : [ "c", "u", "uLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14325"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q120795"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de La Rioja"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15688"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q176866"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Católica de Ávila"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15695"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q179501"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Pontificia de Salamanca"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15684"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q283501"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "IE Universidad"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q283501"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "IE Universidad"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15695"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q308963"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Salamanca"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1492"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219615"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Barcelona"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219694"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Complutense de Madrid"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q485329"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q280305"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de La Coruña"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8757"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q280305"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de La Coruña"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8717"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q477988"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Pablo de Olavide"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8717"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q477988"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Pablo de Olavide"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12246"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478464"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Huelva"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54898"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q539881"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de La Laguna"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8818"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q383568"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Valencia"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q421739"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Nacional de Educación a Distancia"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q421739"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Nacional de Educación a Distancia"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8745"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q666916"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Vigo"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15681"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q573144"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Jaén"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q99151"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q666916"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Vigo"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12411"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q666916"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Vigo"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15093"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q941806"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Castilla-La Mancha"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q484799"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q941862"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Les Roches Marbella"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13855"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q935460"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Vic - Universidad Central de Cataluña"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11974"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q940302"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Las Palmas de Gran Canaria"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10305"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q633561"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Zaragoza"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10305"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q633561"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Zaragoza"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8851"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q958650"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Málaga"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12233"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1442385"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Internacional Menéndez Pelayo"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8692"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1468481"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Deusto"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10400"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1218488"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Almería"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8717"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1229996"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Sevilla"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8810"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1232180"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Granada"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15090"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1235594"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Lérida"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12225"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1236345"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Murcia"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46940"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1243904"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Alcalá"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1247135"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Carlos III de Madrid"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1247135"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Carlos III de Madrid"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12233"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q766962"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Cantabria"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8356"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q768224"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Valladolid"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15699"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q781108"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de León"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15699"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q781108"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de León"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15679"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q729391"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Extremadura"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5818"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q734010"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Córdoba"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q788091"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Autónoma de Madrid"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10282"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q926068"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Navarra"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q926068"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Navarra"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1492"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q926068"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Navarra"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q491667"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2037040"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Alicante"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15682"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2000065"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Cádiz"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2000629"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Rey Juan Carlos"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8818"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2003976"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Politécnica de Valencia"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q639422"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2495688"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Francisco de Vitoria"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14314"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1473677"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Santiago de Compostela"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9580"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1510657"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Burgos"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1599574"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Alfonso X el Sabio"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8826"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1811146"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de las Islas Baleares"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7038"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1814503"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Gerona"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14317"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2303432"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Oviedo"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1492"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3042433"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Abierta de Cataluña"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10282"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3179598"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Pública de Navarra"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1492"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3329652"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Internacional de Cataluña"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3551375"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Nebrija"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1492"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5413406"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "EU Business School"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4116998"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Saint Louis University Madrid Campus"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12233"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5644120"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Centro Universitario CESINE"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5062913"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Fundación Universitaria San Pablo CEU"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5279923"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Escuela Diplomática"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5853261"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Real Instituto Universitario de Estudios Europeos"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9580"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6156480"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Isabel I"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8818"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6156487"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Internacional de Valencia"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14325"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6156490"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Internacional de La Rioja"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11974"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6156632"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Politécnica de Canarias"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11974"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6156632"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Politécnica de Canarias"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q162615"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6156635"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Politécnica de Cartagena"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15684"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6101697"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Real Academia de Historia y Arte de San Quirce"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8356"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6844859"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Europea Miguel de Cervantes"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7894248"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Camilo José Cela"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7894257"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Centro Universitario Villanueva"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1492"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9018931"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "La Salle Campus Barcelona"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q489205"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11222484"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Loyola"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8810"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11222484"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Loyola"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5818"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11222484"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Loyola"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8826"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9091563"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Luliana"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q735759"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9091618"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad a Distancia de Madrid"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1492"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11953993"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Autónoma de Barcelona (1933–1939)"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8745"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12387973"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Escuela Municipal de Artes y Oficios de Vigo"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14715871"
+      },
+      "uLabel" : {
+        "type" : "literal",
+        "value" : "Q14715871"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16985595"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "IE School of Global and Public Affairs"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16558738"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Diseño y Tecnología"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12233"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16644465"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Europea del Atlántico"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8810"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18417021"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Euroinnova International Online Education"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20977975"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "ESIC Universidad"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21006795"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Europea"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11974"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q24021177"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Campus Universitario de Tafira"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25409994"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "CUNEF Universidad"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26910836"
+      },
+      "uLabel" : {
+        "type" : "literal",
+        "value" : "Q26910836"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15679"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40211067"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de Extremadura - Campus Badajoz"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q53719627"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "CES Cardenal Cisneros"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10313"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54818537"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad del Pais Vasco, San Sebastian"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46940"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q62132446"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Manzana Fundacional Cisneriana de la Universidad de Alcalá"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q63226588"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Villanueva"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q105756873"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "ENYD Escuela de Negocios y Direccion"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15092"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108139435"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "CEU FP Castellón"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14318"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109582450"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad EUNEIZ"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8757"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q111737585"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Intercontinental de la Empresa"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8745"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q111737585"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Intercontinental de la Empresa"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14318"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q114826768"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Libre de Vitoria"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8818"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q116876982"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Europea de Valencia"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11974"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124418889"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad de las Hespérides"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8851"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q127950085"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Europea de Andalucía"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q484799"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131745179"
+      },
+      "uLabel" : {
+        "type" : "literal",
+        "value" : "Q131745179"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11974"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133247549"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad del Atlántico Medio"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8851"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q132603029"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Tecnológica Atlántico-Mediterráneo"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q132765520"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Internacional de la Empresa"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14318"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q136448828"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Escuela de Arte y Superior de Diseño Pública de Euskadi"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10305"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q138583307"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Centro San Valero"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140621409"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Colegio Universitario San Pablo CEU"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8717"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140875475"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Vniversitas Senioribvs CEU Fernando III"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8745"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140885303"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Vniversitas Senioribvs CEU Vigo"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10372"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140886039"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad CEU San Pablo. Facultad de Medicina"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10372"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140889478"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Facultad de Farmacia de la Universidad CEU San Pablo"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10372"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140890728"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Escuela Politécnica Superior (Universidad CEU San Pablo)"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140891441"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Facultad de Derecho  de la Universidad CEU San Pablo"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140797140"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Centro de Estudios Universitarios"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8818"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q141623475"
+      },
+      "uLabel" : {
+        "type" : "literal",
+        "value" : "Q141623475"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10509"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q141192265"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Centro Universitario San Pablo de Elche"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1492"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q24543"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Pompeu Fabra"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10509"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q24676"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Miguel Hernández"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25864"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Politécnica de Madrid"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29293"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "ESCP Business School"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15092"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29718"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universitat Jaume I"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15092"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29718"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universitat Jaume I"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q32821"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad CEU San Pablo"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q32821"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad CEU San Pablo"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13922"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43452"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Universidad Autónoma de Barcelona"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2807"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140857790"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Instituto CEU de Humanidades Ángel Ayala"
+      }
+    }, {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1492"
+      },
+      "u" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140857790"
+      },
+      "uLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Instituto CEU de Humanidades Ángel Ayala"
+      }
+    } ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "model": "higgsfield-ai/soul/standard",
+ "payload": {
+  "prompt": "A tidy tack room in an equestrian centre, folded horse rugs and quilted saddle pads in navy and grey stacked on wooden racks, leather saddles softly blurred, warm afternoon light, hay dust in the air. Photorealistic editorial still life, shot on a full-frame camera, 50mm lens, natural soft daylight, realistic fabric texture and fibres, shallow depth of field, calm and premium, Spain. No washing machines, no dryers, no appliances of any kind in the frame. No people's faces. Absolutely no text, no letters, no logos, no labels, no signage, no numbers anywhere in the image.",
+  "aspect_ratio": "3:4",
+  "resolution": "1080p",
+  "num_images": 1
+ },
+ "request_id": "01a1d7a0-2ada-7de5-9c53-8d0ff826ba54",
+ "usd": 0.188
+}

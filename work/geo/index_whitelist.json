@@ -1,0 +1,500 @@
+{
+ "_about": "Какие города /zonas/ индексировать. Хаб и 19 регионов индексируются всегда. Остальные города: noindex,follow, вне sitemap.",
+ "_rule": "В индекс: (1) подсказка Google «lavadora(s) industrial(es) {ciudad}» подтверждена дважды: прямая проверка 28 городов (2 балла) или не меньше 2 списков в keywords.csv (по 1 баллу); города, у которых прямая проверка пустая, исключены; (2) или своя местная фактура: точка сети Flander. Данные INE без своей местной фактуры город в индекс не вводят.",
+ "_sources": [
+  "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md (разделы 2 и 6.5)",
+  "work/research/keywords.csv",
+  "work/content/points.json"
+ ],
+ "_built": "2026-11-14, work/geo/build_index_whitelist.py",
+ "cities": [
+  {
+   "slug": "madrid",
+   "name": "Madrid",
+   "ccaa": "Comunidad de Madrid",
+   "score": 2,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales madrid",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20madrid",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "slug": "barcelona",
+   "name": "Barcelona",
+   "ccaa": "Cataluña",
+   "score": 2,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales barcelona",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20barcelona",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "slug": "valencia",
+   "name": "Valencia",
+   "ccaa": "Comunidad Valenciana",
+   "score": 5,
+   "why": [
+    "local",
+    "demanda"
+   ],
+   "local": "Сеть Flander: 16 лавандерий в городе (work/content/points.json).",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales valencia",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20valencia",
+     "note": ""
+    },
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadoras industriales valencia",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadoras+industriales+alicante",
+     "lists": 2
+    },
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadora industrial valencia",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadora+industrial+v",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "slug": "zaragoza",
+   "name": "Zaragoza",
+   "ccaa": "Aragón",
+   "score": 3,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales zaragoza",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20zaragoza",
+     "note": ""
+    },
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadoras industriales zaragoza",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadoras+industriales+z",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "slug": "sevilla",
+   "name": "Sevilla",
+   "ccaa": "Andalucía",
+   "score": 2,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales sevilla",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20sevilla",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "slug": "malaga",
+   "name": "Málaga",
+   "ccaa": "Andalucía",
+   "score": 3,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales malaga",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20malaga",
+     "note": ""
+    },
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadora industrial malaga",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadora+industrial+andalucia",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "slug": "murcia",
+   "name": "Murcia",
+   "ccaa": "Región de Murcia",
+   "score": 3,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales murcia",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20murcia",
+     "note": ""
+    },
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadoras industriales murcia",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadoras+industriales+cartagena",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "slug": "las-palmas-de-gran-canaria",
+   "name": "Las Palmas de Gran Canaria",
+   "ccaa": "Canarias",
+   "score": 5,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales las palmas",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20las%20palmas",
+     "note": "«Las Palmas» = Las Palmas de Gran Canaria."
+    },
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadoras industriales las palmas",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadoras+industriales+tenerife",
+     "lists": 2
+    },
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadora industrial las palmas",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadora+industrial+canarias",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "slug": "alicante",
+   "name": "Alicante",
+   "ccaa": "Comunidad Valenciana",
+   "score": 2,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales alicante",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20alicante",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "slug": "bilbao",
+   "name": "Bilbao",
+   "ccaa": "País Vasco",
+   "score": 4,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales bilbao",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20bilbao",
+     "note": ""
+    },
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadoras industriales bilbao",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadoras+industriales+burgos",
+     "lists": 2
+    }
+   ]
+  },
+  {
+   "slug": "cordoba",
+   "name": "Córdoba",
+   "ccaa": "Andalucía",
+   "score": 2,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales cordoba",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20cordoba",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "slug": "valladolid",
+   "name": "Valladolid",
+   "ccaa": "Castilla y León",
+   "score": 3,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales valladolid",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20valladolid",
+     "note": ""
+    },
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadoras industriales valladolid",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadoras+industriales+v",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "slug": "vigo",
+   "name": "Vigo",
+   "ccaa": "Galicia",
+   "score": 3,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales vigo",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20vigo",
+     "note": ""
+    },
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadoras industriales vigo",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadoras+industriales+v",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "slug": "cartagena",
+   "name": "Cartagena",
+   "ccaa": "Región de Murcia",
+   "score": 2,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadoras industriales cartagena",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadoras+industriales+murcia",
+     "lists": 2
+    }
+   ]
+  },
+  {
+   "slug": "santa-cruz-de-tenerife",
+   "name": "Santa Cruz de Tenerife",
+   "ccaa": "Canarias",
+   "score": 6,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales tenerife",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20tenerife",
+     "note": "Подсказка называет остров; Santa Cruz de Tenerife его столица и единственная страница с «Tenerife» в названии."
+    },
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadora industrial tenerife",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadora+industrial+canarias",
+     "lists": 2
+    },
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadoras industriales tenerife",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadoras+industriales+t",
+     "lists": 2
+    }
+   ]
+  },
+  {
+   "slug": "albacete",
+   "name": "Albacete",
+   "ccaa": "Castilla-La Mancha",
+   "score": 2,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadoras industriales albacete",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadoras+industriales+alicante",
+     "lists": 2
+    }
+   ]
+  },
+  {
+   "slug": "santiago-de-compostela",
+   "name": "Santiago de Compostela",
+   "ccaa": "Galicia",
+   "score": 2,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/research_notes/LamaLux план лидерства в Испании/nicho_x_ciudad.md, раздел 2",
+     "query": "lavadoras industriales santiago",
+     "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=es&gl=es&q=lavadoras%20industriales%20santiago",
+     "note": "«Santiago» в Испании = Santiago de Compostela."
+    }
+   ]
+  },
+  {
+   "slug": "torrente",
+   "name": "Torrente",
+   "ccaa": "Comunidad Valenciana",
+   "score": 0,
+   "why": [
+    "local"
+   ],
+   "local": "Сеть Flander: лавандерия Carrer Camí Reial, 90, Torrent (work/content/points.json).",
+   "evidence": []
+  },
+  {
+   "slug": "toledo",
+   "name": "Toledo",
+   "ccaa": "Castilla-La Mancha",
+   "score": 2,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadora industrial toledo",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadora+industrial+t",
+     "lists": 1
+    },
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadoras industriales toledo",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadoras+industriales+t",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "slug": "zamora",
+   "name": "Zamora",
+   "ccaa": "Castilla y León",
+   "score": 2,
+   "why": [
+    "demanda"
+   ],
+   "local": "",
+   "evidence": [
+    {
+     "src": "work/research/keywords.csv (Geo B2B)",
+     "query": "lavadoras industriales zamora",
+     "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=es&gl=es&q=lavadoras+industriales+z",
+     "lists": 2
+    }
+   ]
+  }
+ ],
+ "not_indexed_with_some_evidence": [
+  {
+   "slug": "burgos",
+   "name": "Burgos",
+   "score": 1,
+   "reason": "подсказка только в 1 списке B"
+  },
+  {
+   "slug": "logrono",
+   "name": "Logroño",
+   "score": 1,
+   "reason": "подсказка только в 1 списке B"
+  },
+  {
+   "slug": "badajoz",
+   "name": "Badajoz",
+   "score": 1,
+   "reason": "подсказка только в 1 списке B"
+  },
+  {
+   "slug": "tarragona",
+   "name": "Tarragona",
+   "score": 1,
+   "reason": "подсказка только в 1 списке B"
+  },
+  {
+   "slug": "jaen",
+   "name": "Jaén",
+   "score": 1,
+   "reason": "подсказка только в 1 списке B"
+  },
+  {
+   "slug": "girona",
+   "name": "Girona",
+   "score": 1,
+   "reason": "подсказка только в 1 списке B"
+  },
+  {
+   "slug": "caceres",
+   "name": "Cáceres",
+   "score": 1,
+   "reason": "подсказка только в 1 списке B"
+  },
+  {
+   "slug": "ponferrada",
+   "name": "Ponferrada",
+   "score": 1,
+   "reason": "подсказка только в 1 списке B"
+  },
+  {
+   "slug": "eivissa",
+   "name": "Eivissa",
+   "score": 1,
+   "reason": "в прямой проверке A подсказки нет"
+  }
+ ]
+}

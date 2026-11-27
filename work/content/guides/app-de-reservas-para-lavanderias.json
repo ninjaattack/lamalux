@@ -1,0 +1,93 @@
+{
+  "slug": "app-de-reservas-para-lavanderias",
+  "category": "Pago y gestión",
+  "title": "¿Para qué sirve una app de reservas en una lavandería?",
+  "seo_title": "App de reservas y pago para lavanderías",
+  "description": "Con la app de LamaLux tu cliente ve qué máquina está libre, la reserva y paga desde el móvil, con avisos y recompensas. Tú recibes informes de ingresos y de ocupación.",
+  "answer": "Una app de reservas permite al cliente ver qué máquina está libre, reservarla y pagar desde el móvil. La app de LamaLux también envía avisos y recompensas al cliente. Al dueño le da informes de ingresos y de ocupación.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "6",
+      "l": "formas de pago: la app es una más"
+    },
+    {
+      "v": "1",
+      "l": "panel para ver varias tiendas"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Qué hace el cliente",
+      "p": [
+        "El cliente gestiona su lavado desde el móvil:"
+      ],
+      "list": [
+        "Ve qué lavadoras y secadoras están libres antes de salir de casa.",
+        "Reserva la máquina que quiere.",
+        "Paga desde el móvil, sin monedas.",
+        "Recibe avisos y recompensas."
+      ],
+      "figure": "journey"
+    },
+    {
+      "h2": "Qué te aporta como dueño",
+      "p": [
+        "Recibes informes y paneles de ingresos y de ocupación. Ves qué horas y qué máquinas se usan más.",
+        "Con esos datos ajustas precios, programas y duración de ciclos desde el [control a distancia](/guias/control-remoto-de-lavanderias/), sin ir a la tienda."
+      ]
+    },
+    {
+      "h2": "Dónde encaja mejor",
+      "p": [
+        "En residencias de estudiantes, hostels y apartamentos turísticos, donde mucha gente comparte pocas máquinas y no hay personal en la sala. La reserva evita colas y viajes en balde.",
+        "En una lavandería de barrio, los avisos y las recompensas ayudan a que el cliente vuelva."
+      ]
+    },
+    {
+      "h2": "Convive con otros pagos",
+      "p": [
+        "La app es una forma de pago más. Puedes mantener monedas, fichas, QR, tarjeta y monedero digital para quien no quiera instalar nada."
+      ],
+      "figure": "payments"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿El cliente necesita la app para lavar?",
+      "a": "No, si mantienes otros sistemas de pago como monedas, fichas, QR o tarjeta."
+    },
+    {
+      "q": "¿Qué informes veo como dueño?",
+      "a": "Informes de ingresos y de ocupación de tus máquinas."
+    },
+    {
+      "q": "¿Cuánto cuesta la app?",
+      "a": "Depende de tu proyecto. Pregúntanos por WhatsApp al +34 613 856 675."
+    },
+    {
+      "q": "¿Puedo gestionar varias tiendas?",
+      "a": "Sí. El control a distancia de LamaLux muestra varias tiendas en un solo panel."
+    }
+  ],
+  "models": [],
+  "related": [
+    "sistemas-de-pago-lavanderia-autoservicio",
+    "control-remoto-de-lavanderias",
+    "lavanderia-para-residencias-de-estudiantes",
+    "lavanderia-para-hostels-y-apartamentos-turisticos"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir una demo de la app",
+    "biz": "Residencia de estudiantes",
+    "msg": "He leído la guía de la app de reservas. Quiero ver una demo y el precio.",
+    "title": "¿Quieres verla funcionando?",
+    "text": "Te enseñamos la app y te enviamos el precio con las máquinas."
+  },
+  "stats_src": [
+    "Datos del catálogo LamaLux",
+    "/catalogo/LamaLux-catalogo-ES.pdf"
+  ]
+}

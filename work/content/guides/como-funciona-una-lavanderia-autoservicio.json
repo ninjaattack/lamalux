@@ -1,0 +1,117 @@
+{
+  "slug": "como-funciona-una-lavanderia-autoservicio",
+  "category": "Montar tu lavandería",
+  "title": "¿Cómo funciona una lavandería autoservicio?",
+  "seo_title": "Cómo funciona una lavandería autoservicio, paso a paso",
+  "description": "El cliente elige máquina, paga con monedas, QR, tarjeta o app, lava y seca sin personal. Tú lo controlas a distancia. El recorrido completo y lo que valoran los clientes.",
+  "answer": "En una lavandería autoservicio el cliente llega, elige una lavadora libre, paga con monedas, fichas, QR, tarjeta o app, lava y después seca. No hace falta personal en la sala: el dueño ve el estado de cada máquina, recibe alertas y cambia precios a distancia. Con app, el cliente puede ver qué máquina está libre y reservarla antes de salir de casa.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "6",
+      "l": "formas de pago que admiten las máquinas"
+    },
+    {
+      "v": "17",
+      "l": "lavanderías Flander de la misma empresa en Valencia"
+    },
+    {
+      "v": "4,5",
+      "u": "★",
+      "l": "media de 515 reseñas en Google"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "El recorrido del cliente",
+      "figure": "journey"
+    },
+    {
+      "h2": "Cómo paga",
+      "p": [
+        "Las máquinas LamaLux admiten varias formas de pago a la vez. Cuantas más ofrezcas, menos clientes se van por no llevar suelto."
+      ],
+      "figure": "payments"
+    },
+    {
+      "h2": "Qué hace el dueño",
+      "p": [
+        "La sala funciona sin personal. Desde el móvil ves si cada máquina está libre, en uso o en mantenimiento, recibes alertas por fallos o falta de detergente y cambias precios, programas y duración de los ciclos."
+      ],
+      "figure": "states"
+    },
+    {
+      "h2": "Lo que valoran los clientes",
+      "p": [
+        "Las 17 lavanderías autoservicio Flander de Valencia son de la misma empresa que LamaLux. Tienen 4,5 ★ de media con 515 reseñas en Google. Lo que más repiten los clientes: limpieza, máquinas que funcionan, varias formas de pago y detergente incluido."
+      ],
+      "quote": "varias opciones de pago",
+      "photos": [
+        "interior-portugal",
+        "cristalera-tamarit"
+      ]
+    },
+    {
+      "h2": "Horarios",
+      "p": [
+        "Las 17 lavanderías Flander abren a las 8:00, según Google Maps. Sin personal en la sala, el horario no depende de turnos. Consulta en tu ayuntamiento si hay límites de horario para tu local."
+      ]
+    },
+    {
+      "h2": "Quién la usa",
+      "p": [
+        "La OCU recomienda la lavandería autoservicio para momentos concretos: falta de espacio en casa, mudanzas o piezas voluminosas. Suma estudiantes, pisos turísticos y vecinos sin sitio para tender."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Hace falta personal en una lavandería autoservicio?",
+      "a": "No en la sala. Con pago automático y control a distancia, el dueño gestiona la tienda desde el móvil. Sí hace falta alguien para limpieza y reposición."
+    },
+    {
+      "q": "¿Cómo paga el cliente?",
+      "a": "Con monedas o fichas (el monedero admite hasta 12 tipos), QR, tarjeta, monedero digital o app."
+    },
+    {
+      "q": "¿Puede el cliente reservar la máquina?",
+      "a": "Sí, con la app de reservas: ve qué máquina está libre, la reserva y paga desde el móvil."
+    },
+    {
+      "q": "¿Qué pasa si una máquina falla?",
+      "a": "El control a distancia te envía una alerta. El soporte técnico de LamaLux está disponible 24/7 y los repuestos esenciales están en stock."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX16-DD"
+  ],
+  "related": [
+    "sistemas-de-pago-lavanderia-autoservicio",
+    "control-remoto-de-lavanderias",
+    "app-de-reservas-para-lavanderias",
+    "como-montar-una-lavanderia-autoservicio"
+  ],
+  "sources": [
+    {
+      "t": "Google Maps: lavanderías autoservicio Flander en Valencia, rating y reseñas (consultado el 14 de noviembre de 2026)",
+      "u": "https://www.google.com/maps/search/Lavander%C3%ADa+Autoservicio+Flander+Valencia"
+    },
+    {
+      "t": "OCU: lavanderías autoservicio, coste de lavar y secar 10 kg (22 de enero de 2026)",
+      "u": "https://www.ocu.org/electrodomesticos/lavadora/noticias/lavanderias-autoservicio"
+    }
+  ],
+  "quiz": {
+    "label": "Montar mi lavandería",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído cómo funciona una lavandería autoservicio y quiero montar una.",
+    "title": "¿Quieres una que funcione sola?",
+    "text": "Máquinas, pago y control a distancia. Te enviamos el equipo y el precio."
+  },
+  "stats_src": [
+    "Red Flander en Google Maps, 14 de noviembre de 2026",
+    "/#red-flander"
+  ]
+}

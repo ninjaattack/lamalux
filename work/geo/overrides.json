@@ -1,0 +1,9 @@
+{
+  "_about": "Correcciones a city_facts.json que aplica src/sections/zonas.py. Solo para ocultar datos dudosos, nunca para inventar otros.",
+  "Q693258": {
+    "name": "San Bartolomé de Tirajana",
+    "elev": null,
+    "why": "Wikidata P2044 = 1900 m, importado de Wikipedia (P143) sin fuente primaria; no describe el núcleo urbano. Se oculta hasta verificarlo con IGN.",
+    "checked": "2026-11-14, https://www.wikidata.org/wiki/Q693258"
+  }
+}

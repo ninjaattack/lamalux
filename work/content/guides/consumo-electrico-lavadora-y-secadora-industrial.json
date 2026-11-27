@@ -1,0 +1,112 @@
+{
+  "slug": "consumo-electrico-lavadora-y-secadora-industrial",
+  "category": "Instalación y uso",
+  "title": "¿Cuánta electricidad consume una lavadora o secadora industrial?",
+  "seo_title": "Consumo eléctrico de lavadoras y secadoras industriales",
+  "description": "Consumo = kW × horas × precio del kWh de tu factura. Calculadora con la potencia de cada lavadora y secadora LamaLux y qué cambia con gas, agua caliente o vapor.",
+  "answer": "Para estimar el gasto, multiplica la potencia en kW por las horas de uso y por el precio del kWh de tu factura. En las lavadoras LamaLux la calefacción eléctrica va de 9 a 27 kW y en las secadoras de 10,5 a 25,2 kW. El resultado es un máximo, porque la resistencia no está encendida todo el ciclo.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "9 a 27",
+      "u": "kW",
+      "l": "calefacción de las lavadoras, de LX13-W a LX45-W"
+    },
+    {
+      "v": "10,5 a 25,2",
+      "u": "kW",
+      "l": "calefacción de las secadoras eléctricas"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "La fórmula",
+      "p": [
+        "Consumo (kWh) = potencia (kW) × horas de funcionamiento. Coste (€) = kWh × precio del kWh de tu tarifa.",
+        "Usa el precio que aparece en tu factura o tu contrato. Si tu tarifa cambia según la hora, calcula con el tramo en que abre tu lavandería."
+      ]
+    },
+    {
+      "h2": "Calcula el gasto de una máquina",
+      "tool": "kw"
+    },
+    {
+      "h2": "Potencia de las lavadoras",
+      "p": [
+        "La calefacción es lo que más pesa. El motor se suma mientras la máquina gira:"
+      ],
+      "spec": {
+        "cat": "w",
+        "keys": [
+          "load",
+          "heat",
+          "motor"
+        ],
+        "cap": "Lavadoras: calefacción y motor"
+      }
+    },
+    {
+      "h2": "Potencia de las secadoras",
+      "p": [
+        "Calefacción eléctrica de cada secadora de un tambor. En las secadoras dobles, cada tambor tiene la suya:"
+      ],
+      "spec": {
+        "cat": "ds",
+        "keys": [
+          "load",
+          "heat",
+          "gas"
+        ],
+        "cap": "Secadoras: calefacción eléctrica o consumo de gas"
+      }
+    },
+    {
+      "h2": "Qué baja la factura eléctrica",
+      "list": [
+        "Programas en frío o a baja temperatura: la resistencia trabaja menos.",
+        "Lavadoras con agua caliente o vapor: la calefacción no sale de la factura eléctrica, pero pagas la otra energía.",
+        "Secadoras de gas: de 0,6 kg/h en la LX13-DS a 1,5 kg/h en la LX33-DS, en lugar de calefacción eléctrica.",
+        "Buen centrifugado: con un factor G alto la ropa entra en la secadora con menos agua."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto cuesta un lavado en electricidad?",
+      "a": "Depende de tu tarifa, del programa y de la temperatura. Usa la calculadora de esta guía con tu precio del kWh o escríbenos por WhatsApp (+34 613 856 675)."
+    },
+    {
+      "q": "¿Cuánta agua gasta cada lavado?",
+      "a": "Varía según el programa y la carga. No tenemos una cifra publicada: pregúntanos por el modelo que te interesa."
+    },
+    {
+      "q": "¿Cuánto gas gasta una secadora de gas?",
+      "a": "De 0,6 kg/h en la LX13-DS a 1,5 kg/h en la LX33-DS, según la ficha técnica."
+    },
+    {
+      "q": "¿Qué potencia necesito contratar?",
+      "a": "Suma tu equipo en [potencia eléctrica de una lavandería](/guias/potencia-electrica-para-una-lavanderia/) y pásaselo a tu electricista."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX27-W",
+    "LX13-DS",
+    "LX33-DS"
+  ],
+  "related": [
+    "potencia-electrica-para-una-lavanderia",
+    "secadora-industrial-de-gas-o-electrica",
+    "cuanto-factura-una-lavanderia-autoservicio",
+    "que-es-el-factor-g"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir precio y fichas",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de consumo eléctrico. Quiero precio y fichas técnicas.",
+    "title": "¿Haces los números de energía?",
+    "text": "Te enviamos las fichas de las máquinas que te encajan y el precio."
+  }
+}

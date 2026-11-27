@@ -1,0 +1,11 @@
+{
+ "model": "higgsfield-ai/soul/standard",
+ "payload": {
+  "prompt": "A woman seen from behind measuring the width of an empty street-level shop with a long yellow tape measure, bare concrete floor, white walls, a wide glass shopfront to a quiet Valencian street with balconies, soft morning light. Realistic documentary photography, natural colors, soft natural light, slight film grain, matte, no gloss, no HDR, no CGI look. Absolutely no text, letters, numbers, logos or signs anywhere. No washing machines, no dryers, no appliances.",
+  "aspect_ratio": "16:9",
+  "resolution": "1080p",
+  "num_images": 1
+ },
+ "request_id": "01a1d7a3-eadd-7525-b13c-0e79a58ee030",
+ "usd": 0.188
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "que-es-el-factor-g",
+  "category": "Elegir máquinas",
+  "title": "¿Qué es el factor G de una lavadora industrial?",
+  "seo_title": "Qué es el factor G de una lavadora industrial",
+  "description": "El factor G mide la fuerza del centrifugado: cuántas veces la gravedad empuja la ropa contra el tambor. Calculadora y valores de cada lavadora LamaLux.",
+  "answer": "El factor G mide la fuerza del centrifugado: cuántas veces la fuerza de la gravedad empuja la ropa contra el tambor. Depende de las vueltas por minuto y del diámetro del tambor. Cuanto más alto, más agua sale de la ropa y menos trabaja la secadora. Las lavadoras LamaLux tienen un factor G de 325 a 363.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "363",
+      "l": "factor G de LX13-W y LX16-W, a 1000 rpm"
+    },
+    {
+      "v": "343",
+      "l": "LX22-W y LX27-W, a 900 rpm"
+    },
+    {
+      "v": "325",
+      "l": "LX35-W y LX45-W, a 800 rpm"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "En palabras sencillas",
+      "p": [
+        "Al centrifugar, el tambor gira deprisa y empuja la ropa contra su pared. El agua sale por los agujeros.",
+        "Un factor G de 363 significa que la ropa soporta 363 veces la fuerza de la gravedad."
+      ],
+      "figure": "gforce"
+    },
+    {
+      "h2": "De qué depende",
+      "p": [
+        "De dos cosas: las vueltas por minuto (rpm) y el diámetro del tambor. El factor G crece con el cuadrado de las vueltas: si duplicas las rpm, se multiplica por cuatro. Con el mismo giro, un tambor más grande da más factor G."
+      ],
+      "tool": "gcalc",
+      "note_t": "Al comparar lavadoras",
+      "note": "Pide el factor G, no solo las rpm. Dos lavadoras con las mismas rpm pueden tener distinto factor G si sus tambores no miden lo mismo."
+    },
+    {
+      "h2": "Factor G de las lavadoras LamaLux",
+      "p": [
+        "Valores de la ficha técnica del fabricante para las seis lavadoras soft mount:"
+      ],
+      "spec": {
+        "cat": "w",
+        "keys": [
+          "load",
+          "dia",
+          "spin",
+          "g"
+        ],
+        "cap": "Diámetro, centrifugado y factor G"
+      }
+    },
+    {
+      "h2": "Qué significa para el secado",
+      "p": [
+        "Si la ropa sale de la lavadora con menos agua, la secadora necesita menos tiempo y menos energía por carga.",
+        "En autoservicio, el cliente espera menos y la secadora queda libre antes. No damos una cifra de ahorro fija: depende del tejido, la carga y la secadora."
+      ]
+    },
+    {
+      "h2": "Factor G y tipo de lavadora",
+      "p": [
+        "Las lavadoras soft mount absorben la vibración con su suspensión y pueden centrifugar fuerte sin bancada. Las rígidas (hard mount) necesitan una base sólida.",
+        "Milnor, fabricante de los dos tipos, indica que las rígidas con variador pueden llegar a 300 G. Te lo explicamos en [soft mount o hard mount](/guias/lavadora-soft-mount-o-hard-mount/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Más rpm significa siempre más factor G?",
+      "a": "No siempre, porque también cuenta el diámetro del tambor. La LX45-W centrifuga a 800 rpm y la LX13-W a 1000 rpm, pero la diferencia de factor G es menor (325 frente a 363) porque el tambor de la LX45-W es más grande: 890 mm frente a 635 mm."
+    },
+    {
+      "q": "¿Cómo se calcula el factor G?",
+      "a": "G = (2π × rpm / 60)² × radio / 9,81, con el radio del tambor en metros. La calculadora de esta guía lo hace por ti con el diámetro y las rpm."
+    },
+    {
+      "q": "¿Cuánto tiempo de secado ahorro?",
+      "a": "Depende del tejido, la carga y la secadora, así que no damos una cifra fija. Pregúntanos por WhatsApp al +34 613 856 675 para tu caso."
+    },
+    {
+      "q": "¿Las hard mount tienen menos factor G?",
+      "a": "Depende del modelo. Milnor, que fabrica los dos tipos, indica que las rígidas con variador pueden llegar a 300 G. Las lavadoras LamaLux son soft mount y su ficha da de 325 a 363."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX16-W",
+    "LX22-W",
+    "LX45-W"
+  ],
+  "related": [
+    "lavadora-soft-mount-o-hard-mount",
+    "secadora-industrial-de-gas-o-electrica",
+    "lavadora-industrial-o-domestica",
+    "programas-de-lavado-industrial",
+    "que-capacidad-de-lavadora-industrial-elegir"
+  ],
+  "sources": [
+    {
+      "t": "Milnor: rigid mount frente a soft mount (MilFact, en inglés)",
+      "u": "https://www.milnor.com/protected/resources/milfacts/milfact-a-tale-of-two-washers-rigid-mount-vs-soft-mount-washer-extractors"
+    }
+  ],
+  "quiz": {
+    "label": "Elegir lavadoras para mi local",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía del factor G y quiero elegir lavadoras.",
+    "title": "¿Qué lavadora encaja en tu local?",
+    "text": "Dinos qué vas a montar y te proponemos modelos y precio por WhatsApp."
+  }
+}

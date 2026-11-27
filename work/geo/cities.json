@@ -1,0 +1,792 @@
+[
+{
+"name": "Montaberner",
+"slug": "montaberner",
+"pop": 1679000,
+"year": "2013",
+"prov": "Valencia",
+"ccaa": "Comunidad Valenciana",
+"capital": false,
+"wd": "Q1993034"
+},
+{
+"name": "Zaragoza",
+"slug": "zaragoza",
+"pop": 693091,
+"year": "2025",
+"prov": "Zaragoza",
+"ccaa": "Aragón",
+"capital": false,
+"wd": "Q10305"
+},
+{
+"name": "Sevilla",
+"slug": "sevilla",
+"pop": 689423,
+"year": "2025",
+"prov": "Sevilla",
+"ccaa": "Andalucía",
+"capital": true,
+"wd": "Q8717"
+},
+{
+"name": "Vélez de Benaudalla",
+"slug": "velez-de-benaudalla",
+"pop": 654456,
+"year": "2017",
+"prov": "Granada",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q619690"
+},
+{
+"name": "Málaga",
+"slug": "malaga",
+"pop": 603144,
+"year": "2026",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"capital": true,
+"wd": "Q8851"
+},
+{
+"name": "Las Palmas de Gran Canaria",
+"slug": "las-palmas-de-gran-canaria",
+"pop": 381868,
+"year": "2025",
+"prov": "Las Palmas",
+"ccaa": "Canarias",
+"capital": true,
+"wd": "Q11974"
+},
+{
+"name": "Alicante",
+"slug": "alicante",
+"pop": 366221,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"capital": true,
+"wd": "Q11959"
+},
+{
+"name": "Bonrepós y Mirambell",
+"slug": "bonrepos-y-mirambell",
+"pop": 345497,
+"year": "2013",
+"prov": "Valencia",
+"ccaa": "Comunidad Valenciana",
+"capital": false,
+"wd": "Q1312589"
+},
+{
+"name": "Córdoba",
+"slug": "cordoba",
+"pop": 323262,
+"year": "2025",
+"prov": "Córdoba",
+"ccaa": "Andalucía",
+"capital": true,
+"wd": "Q5818"
+},
+{
+"name": "Valladolid",
+"slug": "valladolid",
+"pop": 302614,
+"year": "2025",
+"prov": "Valladolid",
+"ccaa": "Castilla y León",
+"capital": true,
+"wd": "Q8356"
+},
+{
+"name": "Granada",
+"slug": "granada",
+"pop": 233975,
+"year": "2025",
+"prov": "Granada",
+"ccaa": "Andalucía",
+"capital": true,
+"wd": "Q8810"
+},
+{
+"name": "Jerez de la Frontera",
+"slug": "jerez-de-la-frontera",
+"pop": 213634,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q12303"
+},
+{
+"name": "Santa Cruz de Tenerife",
+"slug": "santa-cruz-de-tenerife",
+"pop": 211957,
+"year": "2025",
+"prov": "Santa Cruz de Tenerife",
+"ccaa": "Canarias",
+"capital": false,
+"wd": "Q14328"
+},
+{
+"name": "Almería",
+"slug": "almeria",
+"pop": 205468,
+"year": "2025",
+"prov": "Almería",
+"ccaa": "Andalucía",
+"capital": true,
+"wd": "Q10400"
+},
+{
+"name": "Alcalá de Henares",
+"slug": "alcala-de-henares",
+"pop": 203208,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"capital": false,
+"wd": "Q46940"
+},
+{
+"name": "Castellón de la Plana",
+"slug": "castellon-de-la-plana",
+"pop": 183711,
+"year": "2025",
+"prov": "Castellón",
+"ccaa": "Comunidad Valenciana",
+"capital": true,
+"wd": "Q15092"
+},
+{
+"name": "Burgos",
+"slug": "burgos",
+"pop": 177402,
+"year": "2025",
+"prov": "Burgos",
+"ccaa": "Castilla y León",
+"capital": true,
+"wd": "Q9580"
+},
+{
+"name": "Albacete",
+"slug": "albacete",
+"pop": 175400,
+"year": "2025",
+"prov": "Albacete",
+"ccaa": "Castilla-La Mancha",
+"capital": true,
+"wd": "Q15095"
+},
+{
+"name": "San Cristóbal de La Laguna",
+"slug": "san-cristobal-de-la-laguna",
+"pop": 161108,
+"year": "2025",
+"prov": "Santa Cruz de Tenerife",
+"ccaa": "Canarias",
+"capital": false,
+"wd": "Q54898"
+},
+{
+"name": "Marbella",
+"slug": "marbella",
+"pop": 159786,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q484799"
+},
+{
+"name": "Badajoz",
+"slug": "badajoz",
+"pop": 150209,
+"year": "2025",
+"prov": "Badajoz",
+"ccaa": "Extremadura",
+"capital": true,
+"wd": "Q15679"
+},
+{
+"name": "Salamanca",
+"slug": "salamanca",
+"pop": 146110,
+"year": "2025",
+"prov": "Salamanca",
+"ccaa": "Castilla y León",
+"capital": true,
+"wd": "Q15695"
+},
+{
+"name": "Huelva",
+"slug": "huelva",
+"pop": 143215,
+"year": "2025",
+"prov": "Huelva",
+"ccaa": "Andalucía",
+"capital": true,
+"wd": "Q12246"
+},
+{
+"name": "Dos Hermanas",
+"slug": "dos-hermanas",
+"pop": 142519,
+"year": "2025",
+"prov": "Sevilla",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q489205"
+},
+{
+"name": "Algeciras",
+"slug": "algeciras",
+"pop": 126589,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q484552"
+},
+{
+"name": "León",
+"slug": "leon",
+"pop": 123446,
+"year": "2025",
+"prov": "León",
+"ccaa": "Castilla y León",
+"capital": true,
+"wd": "Q15699"
+},
+{
+"name": "Jaén",
+"slug": "jaen",
+"pop": 112235,
+"year": "2025",
+"prov": "Jaén",
+"ccaa": "Andalucía",
+"capital": true,
+"wd": "Q15681"
+},
+{
+"name": "Roquetas de Mar",
+"slug": "roquetas-de-mar",
+"pop": 111240,
+"year": "2025",
+"prov": "Almería",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q499184"
+},
+{
+"name": "Cádiz",
+"slug": "cadiz",
+"pop": 109950,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"capital": true,
+"wd": "Q15682"
+},
+{
+"name": "Telde",
+"slug": "telde",
+"pop": 104168,
+"year": "2025",
+"prov": "Las Palmas",
+"ccaa": "Canarias",
+"capital": false,
+"wd": "Q55845"
+},
+{
+"name": "Baracaldo",
+"slug": "baracaldo",
+"pop": 102986,
+"year": "2025",
+"prov": "Vizcaya",
+"ccaa": "País Vasco",
+"capital": false,
+"wd": "Q487801"
+},
+{
+"name": "Torrevieja",
+"slug": "torrevieja",
+"pop": 98533,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"capital": false,
+"wd": "Q221749"
+},
+{
+"name": "Cáceres",
+"slug": "caceres",
+"pop": 96651,
+"year": "2025",
+"prov": "Cáceres",
+"ccaa": "Extremadura",
+"capital": true,
+"wd": "Q15678"
+},
+{
+"name": "Mijas",
+"slug": "mijas",
+"pop": 95104,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q492744"
+},
+{
+"name": "San Fernando",
+"slug": "san-fernando",
+"pop": 93338,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q741765"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"pop": 92834,
+"year": "2025",
+"prov": "Guadalajara",
+"ccaa": "Castilla-La Mancha",
+"capital": true,
+"wd": "Q11953"
+},
+{
+"name": "El Ejido",
+"slug": "el-ejido",
+"pop": 91440,
+"year": "2025",
+"prov": "Almería",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q493933"
+},
+{
+"name": "Chiclana de la Frontera",
+"slug": "chiclana-de-la-frontera",
+"pop": 90864,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q277302"
+},
+{
+"name": "El Puerto de Santa María",
+"slug": "el-puerto-de-santa-maria",
+"pop": 89983,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q203040"
+},
+{
+"name": "Toledo",
+"slug": "toledo",
+"pop": 87216,
+"year": "2025",
+"prov": "Toledo",
+"ccaa": "Castilla-La Mancha",
+"capital": true,
+"wd": "Q5836"
+},
+{
+"name": "Melilla",
+"slug": "melilla",
+"pop": 86780,
+"year": "2025",
+"prov": "Melilla",
+"ccaa": "Melilla",
+"capital": true,
+"wd": "Q5831"
+},
+{
+"name": "Vélez-Málaga",
+"slug": "velez-malaga",
+"pop": 86048,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q492741"
+},
+{
+"name": "Fuengirola",
+"slug": "fuengirola",
+"pop": 85211,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q492735"
+},
+{
+"name": "Orihuela",
+"slug": "orihuela",
+"pop": 84560,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"capital": false,
+"wd": "Q487786"
+},
+{
+"name": "Talavera de la Reina",
+"slug": "talavera-de-la-reina",
+"pop": 83803,
+"year": "2025",
+"prov": "Toledo",
+"ccaa": "Castilla-La Mancha",
+"capital": false,
+"wd": "Q181359"
+},
+{
+"name": "Ceuta",
+"slug": "ceuta",
+"pop": 83595,
+"year": "2025",
+"prov": "Ceuta",
+"ccaa": "Ceuta",
+"capital": true,
+"wd": "Q5823"
+},
+{
+"name": "Gandía",
+"slug": "gandia",
+"pop": 83135,
+"year": "2025",
+"prov": "Valencia",
+"ccaa": "Comunidad Valenciana",
+"capital": false,
+"wd": "Q33532"
+},
+{
+"name": "Estepona",
+"slug": "estepona",
+"pop": 79621,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q492748"
+},
+{
+"name": "Santa Lucía de Tirajana",
+"slug": "santa-lucia-de-tirajana",
+"pop": 78584,
+"year": "2025",
+"prov": "Las Palmas",
+"ccaa": "Canarias",
+"capital": false,
+"wd": "Q738674"
+},
+{
+"name": "Benalmádena",
+"slug": "benalmadena",
+"pop": 78338,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q488869"
+},
+{
+"name": "Alcalá de Guadaíra",
+"slug": "alcala-de-guadaira",
+"pop": 77474,
+"year": "2025",
+"prov": "Sevilla",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q494781"
+},
+{
+"name": "Palencia",
+"slug": "palencia",
+"pop": 77466,
+"year": "2025",
+"prov": "Palencia",
+"ccaa": "Castilla y León",
+"capital": true,
+"wd": "Q8378"
+},
+{
+"name": "Benidorm",
+"slug": "benidorm",
+"pop": 77327,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"capital": false,
+"wd": "Q487981"
+},
+{
+"name": "Ciudad Real",
+"slug": "ciudad-real",
+"pop": 76217,
+"year": "2025",
+"prov": "Ciudad Real",
+"ccaa": "Castilla-La Mancha",
+"capital": false,
+"wd": "Q15093"
+},
+{
+"name": "Paterna",
+"slug": "paterna",
+"pop": 76019,
+"year": "2025",
+"prov": "Valencia",
+"ccaa": "Comunidad Valenciana",
+"capital": false,
+"wd": "Q23042"
+},
+{
+"name": "Guecho",
+"slug": "guecho",
+"pop": 75752,
+"year": "2025",
+"prov": "Vizcaya",
+"ccaa": "País Vasco",
+"capital": false,
+"wd": "Q492420"
+},
+{
+"name": "Sagunto",
+"slug": "sagunto",
+"pop": 73031,
+"year": "2025",
+"prov": "Valencia",
+"ccaa": "Comunidad Valenciana",
+"capital": false,
+"wd": "Q47483"
+},
+{
+"name": "Torremolinos",
+"slug": "torremolinos",
+"pop": 71329,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q492737"
+},
+{
+"name": "Arrecife",
+"slug": "arrecife",
+"pop": 70811,
+"year": "2025",
+"prov": "Las Palmas",
+"ccaa": "Canarias",
+"capital": false,
+"wd": "Q647543"
+},
+{
+"name": "Sanlúcar de Barrameda",
+"slug": "sanlucar-de-barrameda",
+"pop": 70012,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q210887"
+},
+{
+"name": "La Línea de la Concepción",
+"slug": "la-linea-de-la-concepcion",
+"pop": 64499,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q13148"
+},
+{
+"name": "Ponferrada",
+"slug": "ponferrada",
+"pop": 63186,
+"year": "2025",
+"prov": "León",
+"ccaa": "Castilla y León",
+"capital": false,
+"wd": "Q12164"
+},
+{
+"name": "Alcoy",
+"slug": "alcoy",
+"pop": 61468,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"capital": false,
+"wd": "Q494777"
+},
+{
+"name": "San Vicente del Raspeig",
+"slug": "san-vicente-del-raspeig",
+"pop": 60247,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"capital": false,
+"wd": "Q491667"
+},
+{
+"name": "Mérida",
+"slug": "merida",
+"pop": 60225,
+"year": "2025",
+"prov": "Badajoz",
+"ccaa": "Extremadura",
+"capital": false,
+"wd": "Q14323"
+},
+{
+"name": "Motril",
+"slug": "motril",
+"pop": 59862,
+"year": "2025",
+"prov": "Granada",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q210093"
+},
+{
+"name": "Zamora",
+"slug": "zamora",
+"pop": 59815,
+"year": "2025",
+"prov": "Zamora",
+"ccaa": "Castilla y León",
+"capital": true,
+"wd": "Q15696"
+},
+{
+"name": "Ávila",
+"slug": "avila",
+"pop": 59107,
+"year": "2025",
+"prov": "Ávila",
+"ccaa": "Castilla y León",
+"capital": true,
+"wd": "Q15688"
+},
+{
+"name": "Linares",
+"slug": "linares",
+"pop": 55633,
+"year": "2025",
+"prov": "Jaén",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q281272"
+},
+{
+"name": "Huesca",
+"slug": "huesca",
+"pop": 55454,
+"year": "2025",
+"prov": "Huesca",
+"ccaa": "Aragón",
+"capital": false,
+"wd": "Q11967"
+},
+{
+"name": "Elda",
+"slug": "elda",
+"pop": 55222,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"capital": false,
+"wd": "Q608985"
+},
+{
+"name": "San Bartolomé de Tirajana",
+"slug": "san-bartolome-de-tirajana",
+"pop": 54291,
+"year": "2025",
+"prov": "Las Palmas",
+"ccaa": "Canarias",
+"capital": false,
+"wd": "Q693258"
+},
+{
+"name": "Villarreal",
+"slug": "villarreal",
+"pop": 53623,
+"year": "2025",
+"prov": "Castellón",
+"ccaa": "Comunidad Valenciana",
+"capital": false,
+"wd": "Q12292"
+},
+{
+"name": "Cuenca",
+"slug": "cuenca",
+"pop": 53600,
+"year": "2025",
+"prov": "Cuenca",
+"ccaa": "Castilla-La Mancha",
+"capital": true,
+"wd": "Q15098"
+},
+{
+"name": "Rincón de la Victoria",
+"slug": "rincon-de-la-victoria",
+"pop": 52454,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q1248474"
+},
+{
+"name": "Utrera",
+"slug": "utrera",
+"pop": 52403,
+"year": "2025",
+"prov": "Sevilla",
+"ccaa": "Andalucía",
+"capital": false,
+"wd": "Q753825"
+},
+{
+"name": "Segovia",
+"slug": "segovia",
+"pop": 52375,
+"year": "2025",
+"prov": "Segovia",
+"ccaa": "Castilla y León",
+"capital": true,
+"wd": "Q15684"
+},
+{
+"name": "Adeje",
+"slug": "adeje",
+"pop": 50021,
+"year": "2025",
+"prov": "Santa Cruz de Tenerife",
+"ccaa": "Canarias",
+"capital": false,
+"wd": "Q353618"
+},
+{
+"name": "Soria",
+"slug": "soria",
+"pop": 41025,
+"year": "2025",
+"prov": "Soria",
+"ccaa": "Castilla y León",
+"capital": true,
+"wd": "Q12155"
+}
+]

@@ -1,0 +1,42 @@
+/* предложения владельцам прачечных: тёмный первый экран, шаги, карточки, расчёт стены (27.11.2026) */
+.of-hero{background:var(--ink);color:#fff;padding:110px 0 clamp(44px,6vw,80px);background-image:radial-gradient(60% 80% at 85% 20%,rgba(35,46,209,.55) 0%,transparent 70%)}
+.of-hero .crumbs,.of-hero .crumbs a{color:rgba(255,255,255,.7)}
+.of-hero .h1{font-size:clamp(38px,4.6vw,72px);max-width:17ch}
+.of-hero .answer{color:rgba(255,255,255,.86);max-width:52ch}
+.of-facts{margin-top:clamp(28px,4vw,48px)}
+.of-hero-img .of-hero-g{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.5fr);gap:clamp(20px,4vw,64px);align-items:center}
+.of-hero-pic img{display:block;width:100%;max-width:230px;height:auto;margin-left:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
+.of-soft{background:var(--steel-1)}
+.of-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:of}
+.of-steps li{position:relative;display:grid;gap:8px;align-content:start;padding:64px 22px 24px;background:#fff;border-radius:var(--radius-l);box-shadow:0 0 0 1px var(--steel-2)}
+.of-steps li::before{counter-increment:of;content:counter(of);position:absolute;left:22px;top:20px;width:32px;height:32px;border-radius:50%;background:var(--ultra);color:#fff;font-weight:750;display:grid;place-items:center}
+.of-steps li:not(:last-child)::after{content:"";position:absolute;top:36px;left:64px;right:-16px;height:2px;background:linear-gradient(90deg,var(--ultra),transparent)}
+.of-steps b{font-size:19px;font-stretch:112%}
+.of-steps span{color:var(--muted);font-size:15.5px}
+.of-cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.of-cards li{display:grid;gap:6px;align-content:start;background:#fff;border-radius:var(--radius-m);padding:22px}
+.of-cards b{font-size:18px;font-stretch:112%}
+.of-cards span{font-size:15.5px;color:var(--muted)}
+.of-end{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,.8fr);gap:clamp(24px,4vw,64px);align-items:start}
+.of-more{padding-top:0}
+.of-more .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.of-color .btn{margin-top:8px}
+.of-calc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);align-items:start;background:var(--steel-1);border-radius:var(--radius-l);padding:clamp(20px,3vw,36px)}
+.of-calc-in{display:grid;gap:10px}
+.of-calc-in label{display:flex;justify-content:space-between;align-items:baseline;font-weight:650;font-size:15px}
+.of-calc-in output{font-size:22px;font-stretch:112%;color:var(--ultra)}
+.of-calc-in input[type=range]{width:100%;accent-color:var(--ultra);min-height:32px}
+.of-calc-in select{min-height:46px;border:1.5px solid var(--steel-2);border-radius:12px;padding:8px 12px;background:#fff;font:inherit}
+.of-calc-out{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.of-res{display:grid;gap:4px;align-content:start;background:#fff;border-radius:var(--radius-m);padding:20px}
+.of-res span{font-size:14px;font-weight:650;color:var(--muted)}
+.of-res b{font-size:clamp(40px,5vw,64px);line-height:1;font-stretch:112%}
+.of-res small{font-size:14.5px;color:var(--muted)}
+.of-res-main{background:var(--ink);color:#fff}
+.of-res-main span,.of-res-main small{color:rgba(255,255,255,.78)}
+.of-note{grid-column:1/-1;margin:0;font-size:14px;color:var(--muted);max-width:80ch}
+/* главная: блок «у вас уже есть прачечная» */
+.of-home{background:var(--steel-1)}
+.of-home .cards .card b{font-size:19px}
+@media (max-width:900px){.of-more .cards{grid-template-columns:1fr}.of-hero-img .of-hero-g{grid-template-columns:minmax(0,1fr) 110px}.of-steps,.of-cards{grid-template-columns:1fr}.of-steps li:not(:last-child)::after{display:none}.of-end,.of-calc{grid-template-columns:1fr}}
+@media (max-width:520px){.of-hero{padding-top:92px}.of-calc-out{grid-template-columns:1fr}}

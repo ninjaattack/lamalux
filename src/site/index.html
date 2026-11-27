@@ -1,0 +1,228 @@
+<main id="top">
+<!-- ============ HERO ============ -->
+<section class="hero hero-store" aria-labelledby="h-hero">
+  <div class="hero-media" aria-hidden="true">
+    <video id="heroVid" muted playsinline loop preload="none" poster="/assets/video/hero_storefront-poster.webp"
+           data-src="/assets/video/hero_storefront.mp4" data-src-sm="/assets/video/hero_storefront-sm.mp4"></video>
+  </div>
+  <div class="wrap">
+    <div class="hero-badge rise">{{NETBADGE}}</div>
+    <h1 class="h1 rise d1" id="h-hero">Lavadoras y secadoras industriales para tu lavandería.</h1>
+    <p class="lead rise d2">Detrás de LamaLux está Flander: {{NPOINTS}} lavanderías autoservicio abiertas en Valencia. Te montamos la tuya llave en mano o te vendemos solo las máquinas.</p>
+    <div class="hero-cta rise d3">
+      <a class="btn btn-wa btn-lg" href="{{WA_PRICE}}" target="_blank" rel="noopener" data-ev="wa_hero"><svg class="ico"><use href="#i-wa"/></svg>Pedir precio por WhatsApp</a>
+      <a class="btn btn-line btn-lg" href="#maquinas" data-ev="hero_machines">Ver máquinas</a>
+    </div>
+    <p class="hero-help rise d3">¿No sabes qué necesitas? <a href="/#contacto" data-quiz data-ev="hero_quiz">Responde 3 preguntas</a> y te proponemos el equipo.</p>
+    <ul class="hero-facts rise d4">
+      <li><b>3 años de garantía</b>2 completos y el tercero en piezas</li>
+      <li><b>Pago a plazos sin banco</b>la mitad al principio, el resto en 6 a 12 meses</li>
+      <li><b>Envío en 24 horas</b>desde almacén, tras el pago</li>
+      <li><b>48 horas de prueba</b>de carga en cada máquina</li>
+    </ul>
+  </div>
+  <button class="vid-toggle" id="vidToggle" type="button" aria-label="Pausar vídeo" hidden><svg><use href="#i-pause"/></svg></button>
+</section>
+
+<!-- ============ DOS CAMINOS: llave en mano o solo máquinas ============ -->
+<section class="sec paths" id="llave-en-mano" aria-labelledby="h-paths">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2" id="h-paths">Te montamos la lavandería. O solo las máquinas.</h2>
+      <p class="lead">No solo vendemos equipos: detrás de LamaLux está la red Flander, con lavanderías autoservicio abiertas en Valencia. Sabemos qué hace falta para que una funcione.</p>
+    </div>
+    <div class="path-grid">
+      <article class="path key">
+        <span class="path-tag">Llave en mano</span>
+        <h3>Tu lavandería, abierta y funcionando</h3>
+        <ol>
+          <li><b>Modelo financiero</b>números de tu lavandería antes de invertir</li>
+          <li><b>Local</b>te ayudamos a elegirlo y a medirlo</li>
+          <li><b>Obra e instalación</b>agua, desagüe, luz, gas y salida de aire</li>
+          <li><b>Máquinas LamaLux</b>lavadoras, secadoras y pago con QR</li>
+          <li><b>Soporte 24/7</b>después de abrir, también</li>
+        </ol>
+        <div class="path-acts"><a class="btn btn-primary btn-lg" href="/#contacto" data-quiz="Lavandería autoservicio" data-msg="Quiero montar una lavandería llave en mano." data-ev="path_turnkey">Quiero mi lavandería</a><a class="link on-dark-link" href="/franquicia/como-funciona/" data-ev="path_franquicia">Cómo funciona la franquicia Flander</a></div>
+      </article>
+      <article class="path">
+        <span class="path-tag">Solo máquinas</span>
+        <h3>Ya tienes local o negocio</h3>
+        <ul>
+          <li><b>21 modelos</b>de 13 a 45 kg</li>
+          <li><b>Envío en 24 horas</b>si está en almacén</li>
+          <li><b>3 años de garantía</b>y repuestos en stock</li>
+          <li><b>Pago a plazos</b>la mitad al principio, sin banco</li>
+        </ul>
+        <a class="btn btn-line btn-lg" href="#maquinas" data-ev="path_machines">Ver máquinas</a>
+      </article>
+    </div>
+    <p class="own"><span class="dot" aria-hidden="true"></span>Red Flander: <b>{{NPOINTS}} lavanderías</b> abiertas en Valencia. <a class="link" href="#red-flander" data-ev="own_map">Verlas en el mapa</a>
+      <a class="link" href="https://www.instagram.com/lavanderias_flander/" target="_blank" rel="noopener" data-ev="ig_flander">Instagram</a></p>
+  </div>
+</section>
+
+<!-- ============ YA TIENES LAVANDERÍA: ofertas para locales que ya funcionan ============ -->
+<section class="sec" id="ya-tienes-lavanderia" aria-labelledby="h-ya" style="background:var(--steel-1)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2" id="h-ya">¿Ya tienes lavandería?</h2>
+      <p class="lead">Más máquinas, máquinas nuevas o pago a plazos.</p>
+    </div>
+    <div class="cards">{{OFERTAS}}</div>
+  </div>
+</section>
+
+{{ENMARCHA}}
+
+<!-- ============ MÁQUINAS ============ -->
+<section class="sec gama" id="maquinas" aria-labelledby="h-gama">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2" id="h-gama">Elige tu máquina.</h2>
+      <p class="lead">Cuatro tipos. Toca uno, elige la capacidad y pide el precio.</p>
+    </div>
+    <div class="fams tabs-fam" role="tablist" aria-label="Tipos de máquina">{{FAMCARDS}}</div>
+    <div class="stage">
+      <p class="stage-note">Alturas reales</p>
+      <div class="stage-scroll" id="stageScroll">
+        <div class="lineup" id="lineup" role="radiogroup" aria-label="Modelos">{{LINEUP}}</div>
+      </div>
+    </div>
+    <div class="detail" id="detail" aria-live="polite">{{DETAIL}}</div>
+  </div>
+</section>
+
+<!-- ============ PACKS ============ -->
+<section class="sec packs" id="packs" aria-labelledby="h-packs">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2" id="h-packs">Packs para empezar.</h2>
+      <p class="lead">Elige el que se parece a tu negocio. Te enviamos el precio por WhatsApp y lo ajustamos a tu local.</p>
+    </div>
+    <div class="pack-grid">{{PACKS}}</div>
+    <p class="packs-more">¿Gimnasio, peluquería, camping, clínica o autolavado? <a class="link" href="/sectores/" data-ev="home_sectores">Mira el equipo para tu sector</a></p>
+  </div>
+</section>
+
+{{PROOF}}
+<!-- ============ CALIDAD ============ -->
+<section class="sec on-dark calidad" aria-labelledby="h-cal">
+  <div class="wrap grid">
+    <div>
+      <h2 class="h2" id="h-cal">Cada máquina sale probada.</h2>
+      <ul class="facts">
+        <li><b>48 horas</b><span>de prueba de carga después del montaje</span></li>
+        <li><b><span class="count" data-to="35000">35.000</span> ciclos</b><span>de vida útil de diseño</span></li>
+        <li><b>3 años</b><span>de garantía: 2 completos y el tercero en piezas</span></li>
+        <li><b>Desinfección UV</b><span>dos lámparas durante todo el lavado</span></li>
+      </ul>
+    </div>
+    <div class="porthole real-port" aria-hidden="true">
+      <img src="/assets/img/m/porthole.webp" alt="" loading="lazy" width="1000" height="1000">
+      <span class="drum-fx"><i></i></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RENTABILIDAD ============ -->
+<section class="sec" id="rentabilidad" aria-labelledby="h-rent" style="background:var(--steel-1)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2" id="h-rent">¿Cuánto puede facturar tu lavandería?</h2>
+      <p class="lead">Mueve los valores con los precios de tu zona.</p>
+    </div>
+    <div class="calc">
+      <div class="calc-in">
+        <div class="field"><label for="cW">Lavadoras <output id="oW" for="cW">6</output></label><input id="cW" type="range" min="2" max="20" step="1" value="6"></div>
+        <div class="field"><label for="cU">Lavados por máquina al día <output id="oU" for="cU">4</output></label><input id="cU" type="range" min="1" max="10" step="1" value="4"></div>
+        <div class="field"><label for="cPW">Precio por lavado <output id="oPW" for="cPW">4,50 €</output></label><input id="cPW" type="range" min="2" max="9" step="0.5" value="4.5"></div>
+        <div class="field"><label for="cPD">Precio por secado <output id="oPD" for="cPD">2,00 €</output></label><input id="cPD" type="range" min="1" max="6" step="0.5" value="2"></div>
+        <div class="field"><label for="cD">Clientes que también secan <output id="oD" for="cD">70 %</output></label><input id="cD" type="range" min="0" max="100" step="5" value="70"></div>
+        <p class="note">Ingresos brutos en 30 días, sin gastos ni impuestos. Precios por defecto: media en España para 10&nbsp;kg (OCU, enero 2026).</p>
+      </div>
+      <div class="calc-out on-dark">
+        <div><div class="big" id="rev">4.250 €</div><p class="big-label">facturación bruta estimada al mes</p></div>
+        <ul class="cfg" id="cfg"></ul>
+        <div class="minis" id="minis" aria-hidden="true"></div>
+        <div class="row">
+          <a class="btn btn-white" href="/#contacto" id="cfgCta" data-quiz="Lavandería autoservicio" data-for="Según tu cálculo de rentabilidad." data-ev="cta_calc">Pedir precio de este equipo</a>
+          <a class="link" id="cfgWa" href="{{WA}}" target="_blank" rel="noopener" data-ev="wa_calc" style="align-self:center">o envíalo por WhatsApp</a>
+          <a class="link" href="/franquicia/rentabilidad/" data-ev="calc_franquicia" style="align-self:center">Simulador con gastos y punto de equilibrio</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SISTEMA ============ -->
+<section class="sec" id="sistema" aria-labelledby="h-sys">
+  <div class="wrap sys-main">
+    <figure><img src="/assets/img/owner_app-1600.webp" srcset="/assets/img/owner_app-960.webp 960w, /assets/img/owner_app-1600.webp 1600w" sizes="(max-width:900px) 100vw, 58vw" alt="Dueño de una lavandería revisa en el móvil qué máquinas están libres" loading="lazy" width="1600" height="900"></figure>
+    <div>
+      <h2 class="h2" id="h-sys">La tienda funciona sola.</h2>
+      <ul class="ticks">
+        <li>Tus clientes reservan y pagan desde el móvil.</li>
+        <li>Monedas, fichas, QR, tarjeta o app.</li>
+        <li>Cambias precios y programas a distancia.</li>
+        <li>Detergente dosificado solo, del proveedor que quieras.</li>
+      </ul>
+      <div class="detail-cta"><a class="btn btn-line" href="{{WA_APP}}" target="_blank" rel="noopener" data-ev="wa_app">Pedir una demo de la app</a>
+        <a class="link" href="/guias/app-de-reservas-para-lavanderias/">Cómo funciona</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CÓMO COMPRAR ============ -->
+<section class="sec" aria-labelledby="h-proc" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h2" id="h-proc">Cómo se compra.</h2></div>
+    <ol class="steps">
+      <li><h3>Nos escribes</h3><p>Por WhatsApp o teléfono: tu local y tu negocio.</p></li>
+      <li><h3>Te mandamos el equipo y el precio</h3><p>Máquinas, capacidades y presupuesto.</p></li>
+      <li><h3>Pago y envío</h3><p>En almacén sale en 24 horas. Bajo pedido, 3 a 4 meses.</p></li>
+      <li><h3>Instalación</h3><p>Te acompañamos hasta la primera colada.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec" aria-labelledby="h-faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h2" id="h-faq">Preguntas rápidas.</h2></div>
+    <div class="faq">{{FAQ}}</div>
+    <p style="margin-top:28px"><a class="link" href="/guias/">Todas las guías y respuestas</a></p>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="sec on-dark contact" id="contacto" aria-labelledby="h-con">
+  <div class="wrap grid">
+    <div>
+      <h2 class="h2" id="h-con">Escríbenos y te decimos el precio.</h2>
+      <div class="big-cta">
+        <a class="btn btn-wa btn-lg" href="{{WA}}" target="_blank" rel="noopener" data-ev="wa_contact"><svg class="ico"><use href="#i-wa"/></svg>WhatsApp {{PHONE}}</a>
+        <a class="btn btn-line btn-lg" href="tel:{{PHONE_TEL}}" data-ev="call_contact"><svg class="ico"><use href="#i-phone"/></svg>Llamar</a>
+      </div>
+      <ul class="direct">
+        <li><a href="mailto:{{EMAIL}}" data-ev="mail_contact"><svg class="ico"><use href="#i-mail"/></svg><span>{{EMAIL}}</span></a></li>
+        <li><a href="{{CATALOG_PDF}}" download data-ev="catalog_download"><svg class="ico"><use href="#i-down"/></svg><span>Catálogo PDF con todas las fichas</span></a></li>
+      </ul>
+    </div>
+    <form class="lf" id="lead" novalidate>
+      <p class="lf-title">O déjanos tus datos y te escribimos nosotros</p>
+      <div><label for="fName">Nombre</label><input id="fName" name="name" autocomplete="name"></div>
+      <div><label for="fPhone">Teléfono o WhatsApp</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="fPhoneErr"><p class="err" id="fPhoneErr"></p></div>
+      <div class="full"><label for="fBiz">Tipo de negocio</label>
+        <select id="fBiz" name="biz">
+          <option>Lavandería autoservicio</option><option>Hostel o apartahotel</option><option>Residencia de estudiantes</option>
+          <option>Hotel o restaurante</option><option>Tintorería</option><option>Otro</option>
+        </select></div>
+      <input type="hidden" id="fCity"><textarea id="fMsg" hidden></textarea>
+      <div class="full send">
+        <button class="btn btn-wa" type="submit"><svg class="ico"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
+        <button class="btn btn-line" type="button" id="sendMail"><svg class="ico"><use href="#i-mail"/></svg>Por email</button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>

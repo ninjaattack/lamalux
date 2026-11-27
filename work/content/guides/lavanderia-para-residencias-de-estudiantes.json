@@ -1,0 +1,97 @@
+{
+  "slug": "lavanderia-para-residencias-de-estudiantes",
+  "category": "Por tipo de negocio",
+  "title": "¿Cómo montar la lavandería de una residencia de estudiantes?",
+  "seo_title": "Lavandería para residencias de estudiantes",
+  "description": "En una residencia de estudiantes funcionan las reservas por app, con columnas o con lavadoras de 13 kg y secadoras dobles. Pago sin efectivo.",
+  "answer": "En una residencia de estudiantes funciona bien una sala con reservas por app, para que nadie haga cola. Puedes montar columnas de lavadora y secadora o lavadoras de 13 kg con secadoras dobles. El estudiante ve qué máquina está libre, la reserva y paga desde el móvil.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "35.000",
+      "l": "ciclos de vida útil de diseño"
+    },
+    {
+      "v": "48",
+      "u": "h",
+      "l": "de prueba de carga por máquina"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Reservas por app para evitar colas",
+      "p": [
+        "Con la app, el estudiante ve desde su habitación qué máquina está libre, la reserva y paga. Recibe avisos y puede ganar recompensas.",
+        "La residencia recibe informes de ingresos y de ocupación. Así sabe si faltan máquinas."
+      ],
+      "figure": "journey"
+    },
+    {
+      "h2": "Columnas o secadoras dobles",
+      "p": [
+        "Si la sala es pequeña, las columnas LX13-WD o LX16-WD ponen lavadora y secadora en el suelo de una sola máquina.",
+        "Si hay más demanda, combina lavadoras LX13-W con secadoras dobles LX13-DD: dos tambores de 13 kg apilados e independientes, cada uno con su pago y su programa."
+      ],
+      "tool": "plans",
+      "tool_cfg": {
+        "k0": "alojamiento"
+      }
+    },
+    {
+      "h2": "Pago y control",
+      "p": [
+        "Además de la app, puedes aceptar QR, tarjeta, monedas o fichas. Las fichas sirven si la residencia incluye lavados en la cuota.",
+        "Con el control a distancia ves el estado de cada máquina, recibes alertas y cambias precios o programas sin ir a la sala."
+      ]
+    },
+    {
+      "h2": "Cuántas máquinas poner",
+      "p": [
+        "Depende del número de plazas y de los horarios de uso. Cuéntanos los datos de tu residencia por WhatsApp al +34 613 856 675 y te proponemos una configuración."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué una secadora doble?",
+      "a": "Tiene dos tambores apilados e independientes, cada uno con su pago y programa. Dos estudiantes secan a la vez en el suelo de una máquina."
+    },
+    {
+      "q": "¿Pueden pagar sin la app?",
+      "a": "Sí, si instalas también QR, tarjeta, monedas o fichas."
+    },
+    {
+      "q": "¿Puedo cambiar precios a distancia?",
+      "a": "Sí, y también programas y duración de los ciclos, desde el control a distancia."
+    },
+    {
+      "q": "¿Aguantan un uso intensivo?",
+      "a": "Están diseñadas para 35.000 ciclos y cada una pasa 48 horas de prueba de carga después del montaje."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX13-DD",
+    "LX13-WD",
+    "LX16-WD"
+  ],
+  "related": [
+    "app-de-reservas-para-lavanderias",
+    "secadora-doble-cuando-conviene",
+    "columna-lavadora-secadora-cuando-conviene",
+    "cuantas-lavadoras-y-secadoras-necesita-una-lavanderia"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir precio para mi residencia",
+    "biz": "Residencia de estudiantes",
+    "msg": "He leído la guía de lavandería para residencias de estudiantes.",
+    "title": "¿Lavandería sin colas para tu residencia?",
+    "text": "El botón lleva el conjunto que has elegido arriba. Dinos tus plazas y te enviamos precio."
+  },
+  "stats_src": [
+    "Datos del catálogo LamaLux",
+    "/catalogo/LamaLux-catalogo-ES.pdf"
+  ]
+}

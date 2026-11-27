@@ -1,0 +1,7573 @@
+[
+{
+"name": "Madrid",
+"pop": 3506730,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q2807",
+"capital": true,
+"slug": "madrid",
+"lat": 40.416944444,
+"lon": -3.703333333,
+"area": 604.4551,
+"elev": 663.0,
+"web": "https://www.madrid.es/",
+"dens": 5801.473095354808,
+"sea": null,
+"unis": [
+"CUNEF Universidad",
+"ESIC Universidad",
+"IE Universidad",
+"Universidad Alfonso X el Sabio",
+"Universidad Autónoma de Madrid",
+"Universidad CEU San Pablo",
+"Universidad Camilo José Cela",
+"Universidad Carlos III de Madrid",
+"Universidad Complutense de Madrid",
+"Universidad Europea",
+"Universidad Internacional de la Empresa",
+"Universidad Nebrija",
+"Universidad Politécnica de Madrid",
+"Universidad Rey Juan Carlos",
+"Universidad Villanueva",
+"Universidad de Diseño y Tecnología",
+"Universidad de Navarra"
+],
+"d_madrid": 0,
+"d_sede": 301,
+"near": [
+[
+10,
+"Pozuelo de Alarcón"
+],
+[
+11,
+"Leganés"
+],
+[
+12,
+"Coslada"
+],
+[
+13,
+"Alcorcón"
+],
+[
+13,
+"Getafe"
+],
+[
+14,
+"Alcobendas"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Barcelona",
+"pop": 1731649,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q1492",
+"capital": true,
+"slug": "barcelona",
+"lat": 41.3825,
+"lon": 2.176944444,
+"area": 101.3,
+"elev": 9.0,
+"web": "https://barcelona.cat",
+"dens": 17094.26456071076,
+"sea": "el Mediterráneo",
+"unis": [
+"Universidad Internacional de Cataluña",
+"Universidad Pompeu Fabra",
+"Universidad de Barcelona",
+"Universidad de Navarra"
+],
+"d_madrid": 506,
+"d_sede": 302,
+"near": [
+[
+7,
+"Badalona"
+],
+[
+7,
+"L'Hospitalet de Llobregat"
+],
+[
+8,
+"Santa Coloma de Gramenet"
+],
+[
+9,
+"Cornellà de Llobregat"
+],
+[
+9,
+"El Prat de Llobregat"
+],
+[
+12,
+"Sant Boi de Llobregat"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Valencia",
+"pop": 840792,
+"year": "2025",
+"prov": "Valencia",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q8818",
+"capital": true,
+"slug": "valencia",
+"lat": 39.47,
+"lon": -0.376388888,
+"area": 134.65,
+"elev": 15.0,
+"web": "https://www.valencia.es/",
+"dens": 6244.277757148162,
+"sea": "el Mediterráneo",
+"unis": [
+"Universidad Europea de Valencia",
+"Universidad Politécnica de Valencia",
+"Universidad de Valencia"
+],
+"d_madrid": 303,
+"d_sede": 2,
+"near": [
+[
+7,
+"Paterna"
+],
+[
+9,
+"Torrente"
+],
+[
+25,
+"Sagunto"
+],
+[
+57,
+"Villarreal"
+],
+[
+58,
+"Gandía"
+],
+[
+64,
+"Castellón de la Plana"
+]
+],
+"alias": "València",
+"alias_lang": "valenciano"
+},
+{
+"name": "Zaragoza",
+"pop": 693091,
+"year": "2025",
+"prov": "Zaragoza",
+"ccaa": "Aragón",
+"wd": "Q10305",
+"capital": true,
+"slug": "zaragoza",
+"lat": 41.65,
+"lon": -0.883333333,
+"area": 973.78,
+"elev": 211.0,
+"web": "https://www.zaragoza.es/",
+"dens": 711.7531680667091,
+"sea": null,
+"unis": [
+"Universidad de Zaragoza"
+],
+"d_madrid": 273,
+"d_sede": 244,
+"near": [
+[
+67,
+"Huesca"
+],
+[
+126,
+"Lleida"
+],
+[
+132,
+"Soria"
+],
+[
+144,
+"Pamplona"
+],
+[
+146,
+"Teruel"
+],
+[
+158,
+"Logroño"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Sevilla",
+"pop": 689423,
+"year": "2025",
+"prov": "Sevilla",
+"ccaa": "Andalucía",
+"wd": "Q8717",
+"capital": true,
+"slug": "sevilla",
+"lat": 37.388611111,
+"lon": -5.995,
+"area": 140.8,
+"elev": 18.0,
+"web": "https://www.sevilla.org/",
+"dens": 4896.470170454545,
+"sea": null,
+"unis": [
+"Universidad Pablo de Olavide",
+"Universidad de Sevilla"
+],
+"d_madrid": 391,
+"d_sede": 541,
+"near": [
+[
+13,
+"Dos Hermanas"
+],
+[
+14,
+"Alcalá de Guadaíra"
+],
+[
+30,
+"Utrera"
+],
+[
+75,
+"Sanlúcar de Barrameda"
+],
+[
+77,
+"Jerez de la Frontera"
+],
+[
+86,
+"Huelva"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Málaga",
+"pop": 599063,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"wd": "Q8851",
+"capital": true,
+"slug": "malaga",
+"lat": 36.716666666,
+"lon": -4.416666666,
+"area": 394.98,
+"elev": 18.0,
+"web": "http://www.malaga.eu/",
+"dens": 1516.6919844042736,
+"sea": "el Mediterráneo",
+"unis": [
+"Universidad Europea de Andalucía",
+"Universidad Tecnológica Atlántico-Mediterráneo",
+"Universidad de Málaga"
+],
+"d_madrid": 416,
+"d_sede": 468,
+"near": [
+[
+12,
+"Rincón de la Victoria"
+],
+[
+13,
+"Torremolinos"
+],
+[
+18,
+"Benalmádena"
+],
+[
+24,
+"Mijas"
+],
+[
+27,
+"Fuengirola"
+],
+[
+29,
+"Vélez-Málaga"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Murcia",
+"pop": 479405,
+"year": "2025",
+"prov": "Murcia",
+"ccaa": "Región de Murcia",
+"wd": "Q12225",
+"capital": true,
+"slug": "murcia",
+"lat": 37.983333333,
+"lon": -1.130277777,
+"area": 881.86,
+"elev": 43.0,
+"web": "https://www.murcia.es/",
+"dens": 543.6293742770961,
+"sea": null,
+"unis": [
+"Universidad de Murcia"
+],
+"d_madrid": 350,
+"d_sede": 179,
+"near": [
+[
+11,
+"Molina de Segura"
+],
+[
+20,
+"Orihuela"
+],
+[
+39,
+"Torrevieja"
+],
+[
+44,
+"Cartagena"
+],
+[
+49,
+"Q10509"
+],
+[
+60,
+"Lorca"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Palma",
+"pop": 434786,
+"year": "2025",
+"prov": "Islas Baleares",
+"ccaa": "Islas Baleares",
+"wd": "Q8826",
+"capital": true,
+"slug": "palma",
+"lat": 39.566666666,
+"lon": 2.649722222,
+"area": 208.63,
+"elev": 13.0,
+"web": "https://www.palma.es/",
+"dens": 2084.005176628481,
+"sea": "el Mediterráneo",
+"unis": [
+"Universidad de las Islas Baleares"
+],
+"d_madrid": 549,
+"d_sede": 261,
+"near": [
+[
+11,
+"Calvià"
+],
+[
+128,
+"Eivissa"
+],
+[
+199,
+"Castelldefels"
+],
+[
+200,
+"Vilanova i la Geltrú"
+],
+[
+201,
+"El Prat de Llobregat"
+],
+[
+202,
+"Viladecans"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Las Palmas de Gran Canaria",
+"pop": 381868,
+"year": "2025",
+"prov": "Las Palmas",
+"ccaa": "Canarias",
+"wd": "Q11974",
+"capital": true,
+"slug": "las-palmas-de-gran-canaria",
+"lat": 28.127222222,
+"lon": -15.431388888,
+"area": 100.55,
+"elev": 8.0,
+"web": "http://www.laspalmasgc.es",
+"dens": 3797.792143212332,
+"sea": "el Atlántico",
+"unis": [
+"Universidad Politécnica de Canarias",
+"Universidad de Las Palmas de Gran Canaria",
+"Universidad del Atlántico Medio"
+],
+"d_madrid": 1737,
+"d_sede": 1873,
+"near": [
+[
+14,
+"Telde"
+],
+[
+26,
+"San Bartolomé de Tirajana"
+],
+[
+26,
+"Santa Lucía de Tirajana"
+],
+[
+89,
+"Santa Cruz de Tenerife"
+],
+[
+95,
+"San Cristóbal de La Laguna"
+],
+[
+113,
+"Granadilla de Abona"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Alicante",
+"pop": 366221,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q11959",
+"capital": true,
+"slug": "alicante",
+"lat": 38.345277777,
+"lon": -0.483055555,
+"area": 201.27,
+"elev": 3.0,
+"web": "https://www.alicante.es/",
+"dens": 1819.5508520892333,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 360,
+"d_sede": 127,
+"near": [
+[
+7,
+"San Vicente del Raspeig"
+],
+[
+21,
+"Q10509"
+],
+[
+31,
+"Elda"
+],
+[
+37,
+"Benidorm"
+],
+[
+39,
+"Alcoy"
+],
+[
+44,
+"Torrevieja"
+]
+],
+"alias": "Alacant",
+"alias_lang": "valenciano"
+},
+{
+"name": "Bilbao",
+"pop": 351124,
+"year": "2025",
+"prov": "Bizkaia",
+"ccaa": "País Vasco",
+"wd": "Q8692",
+"capital": true,
+"slug": "bilbao",
+"lat": 43.263055555,
+"lon": -2.935,
+"area": 41.6,
+"elev": 19.0,
+"web": "https://www.bilbaoturismo.net/BilbaoTurismo/es/turistas",
+"dens": 8440.48076923077,
+"sea": null,
+"unis": [
+"Universidad de Deusto"
+],
+"d_madrid": 323,
+"d_sede": 470,
+"near": [
+[
+6,
+"Barakaldo"
+],
+[
+11,
+"Getxo"
+],
+[
+51,
+"Vitoria-Gasteiz"
+],
+[
+73,
+"Santander"
+],
+[
+78,
+"Donostia / San Sebastián"
+],
+[
+91,
+"Torrelavega"
+]
+],
+"alias": "Bilbo",
+"alias_lang": "euskera"
+},
+{
+"name": "Córdoba",
+"pop": 323262,
+"year": "2025",
+"prov": "Córdoba",
+"ccaa": "Andalucía",
+"wd": "Q5818",
+"capital": true,
+"slug": "cordoba",
+"lat": 37.89,
+"lon": -4.78,
+"area": 1253.0,
+"elev": 120.0,
+"web": "https://www.cordoba.es/",
+"dens": 257.9904229848364,
+"sea": null,
+"unis": [
+"Universidad Loyola",
+"Universidad de Córdoba"
+],
+"d_madrid": 296,
+"d_sede": 420,
+"near": [
+[
+88,
+"Jaén"
+],
+[
+103,
+"Linares"
+],
+[
+113,
+"Alcalá de Guadaíra"
+],
+[
+118,
+"Utrera"
+],
+[
+121,
+"Dos Hermanas"
+],
+[
+121,
+"Sevilla"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Valladolid",
+"pop": 302614,
+"year": "2025",
+"prov": "Valladolid",
+"ccaa": "Castilla y León",
+"wd": "Q8356",
+"capital": true,
+"slug": "valladolid",
+"lat": 41.651980555,
+"lon": -4.728561111,
+"area": 197.91,
+"elev": 701.0,
+"web": "https://www.valladolid.es/",
+"dens": 1529.0485574250922,
+"sea": null,
+"unis": [
+"Universidad Europea Miguel de Cervantes",
+"Universidad de Valladolid"
+],
+"d_madrid": 162,
+"d_sede": 438,
+"near": [
+[
+44,
+"Palencia"
+],
+[
+87,
+"Zamora"
+],
+[
+93,
+"Segovia"
+],
+[
+109,
+"Salamanca"
+],
+[
+111,
+"Ávila"
+],
+[
+114,
+"Burgos"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Vigo",
+"pop": 294489,
+"year": "2025",
+"prov": "Pontevedra",
+"ccaa": "Galicia",
+"wd": "Q8745",
+"capital": false,
+"slug": "vigo",
+"lat": 42.235833333,
+"lon": -8.726666666,
+"area": 109.06,
+"elev": 28.0,
+"web": "http://vigo.gal",
+"dens": 2700.2475701448743,
+"sea": "el Atlántico",
+"unis": [
+"Universidad Intercontinental de la Empresa",
+"Universidad de Vigo"
+],
+"d_madrid": 466,
+"d_sede": 764,
+"near": [
+[
+23,
+"Pontevedra"
+],
+[
+72,
+"Ourense"
+],
+[
+74,
+"Santiago de Compostela"
+],
+[
+129,
+"A Coruña"
+],
+[
+129,
+"Lugo"
+],
+[
+145,
+"Ferrol"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "L'Hospitalet de Llobregat",
+"pop": 289510,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q15470",
+"capital": false,
+"slug": "l-hospitalet-de-llobregat",
+"lat": 41.358888888,
+"lon": 2.099166666,
+"area": 12.4,
+"elev": 8.0,
+"web": "http://l-h.cat",
+"dens": 23347.580645161288,
+"sea": null,
+"unis": [],
+"d_madrid": 499,
+"d_sede": 296,
+"near": [
+[
+2,
+"Cornellà de Llobregat"
+],
+[
+4,
+"El Prat de Llobregat"
+],
+[
+5,
+"Sant Boi de Llobregat"
+],
+[
+7,
+"Barcelona"
+],
+[
+8,
+"Viladecans"
+],
+[
+13,
+"Castelldefels"
+]
+],
+"alias": "L'Hospitalet de Llobregat",
+"alias_lang": "catalán"
+},
+{
+"name": "Gijón",
+"pop": 269894,
+"year": "2025",
+"prov": "Asturias",
+"ccaa": "Asturias",
+"wd": "Q12273",
+"capital": false,
+"slug": "gijon",
+"lat": 43.52931,
+"lon": -5.67732,
+"area": 183.95,
+"elev": 10.0,
+"web": "http://www.gijon.es",
+"dens": 1467.2139168252243,
+"sea": "el Cantábrico",
+"unis": [],
+"d_madrid": 383,
+"d_sede": 629,
+"near": [
+[
+15,
+"Siero"
+],
+[
+20,
+"Avilés"
+],
+[
+23,
+"Oviedo"
+],
+[
+104,
+"León"
+],
+[
+132,
+"Ponferrada"
+],
+[
+133,
+"Torrelavega"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Vitoria-Gasteiz",
+"pop": 260699,
+"year": "2025",
+"prov": "Álava",
+"ccaa": "País Vasco",
+"wd": "Q14318",
+"capital": true,
+"slug": "vitoria-gasteiz",
+"lat": 42.846666666,
+"lon": -2.673055555,
+"area": 276.81,
+"elev": 525.0,
+"web": "https://www.vitoria-gasteiz.org/",
+"dens": 941.7976229182472,
+"sea": null,
+"unis": [
+"Universidad EUNEIZ"
+],
+"d_madrid": 283,
+"d_sede": 419,
+"near": [
+[
+46,
+"Logroño"
+],
+[
+51,
+"Bilbao"
+],
+[
+56,
+"Barakaldo"
+],
+[
+62,
+"Getxo"
+],
+[
+77,
+"Donostia / San Sebastián"
+],
+[
+83,
+"Pamplona"
+]
+],
+"alias": "Gasteiz",
+"alias_lang": "euskera"
+},
+{
+"name": "A Coruña",
+"pop": 251543,
+"year": "2025",
+"prov": "A Coruña",
+"ccaa": "Galicia",
+"wd": "Q8757",
+"capital": true,
+"slug": "a-coruna",
+"lat": 43.371111111,
+"lon": -8.396111111,
+"area": 37.83,
+"elev": 21.0,
+"web": "https://www.coruna.gal/",
+"dens": 6649.299497753106,
+"sea": "el Atlántico",
+"unis": [
+"Universidad Intercontinental de la Empresa",
+"Universidad de La Coruña"
+],
+"d_madrid": 509,
+"d_sede": 794,
+"near": [
+[
+18,
+"Ferrol"
+],
+[
+55,
+"Santiago de Compostela"
+],
+[
+79,
+"Lugo"
+],
+[
+106,
+"Pontevedra"
+],
+[
+123,
+"Ourense"
+],
+[
+129,
+"Vigo"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Elche",
+"pop": 245557,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q10509",
+"capital": false,
+"slug": "elche",
+"lat": 38.266944444,
+"lon": -0.698333333,
+"area": 326.1,
+"elev": 86.0,
+"web": "http://www.elche.es",
+"dens": 753.0113462128181,
+"sea": "el Mediterráneo",
+"unis": [
+"Universidad Miguel Hernández"
+],
+"d_madrid": 352,
+"d_sede": 138,
+"near": [
+[
+21,
+"Alicante"
+],
+[
+21,
+"San Vicente del Raspeig"
+],
+[
+25,
+"Elda"
+],
+[
+30,
+"Orihuela"
+],
+[
+32,
+"Torrevieja"
+],
+[
+49,
+"Murcia"
+]
+],
+"alias": "Elx",
+"alias_lang": "valenciano"
+},
+{
+"name": "Granada",
+"pop": 233975,
+"year": "2025",
+"prov": "Granada",
+"ccaa": "Andalucía",
+"wd": "Q8810",
+"capital": true,
+"slug": "granada",
+"lat": 37.175,
+"lon": -3.6,
+"area": 88.02,
+"elev": 693.0,
+"web": "https://www.granada.org/",
+"dens": 2658.202681208816,
+"sea": null,
+"unis": [
+"Universidad Loyola",
+"Universidad de Granada"
+],
+"d_madrid": 361,
+"d_sede": 380,
+"near": [
+[
+48,
+"Motril"
+],
+[
+62,
+"Vélez-Málaga"
+],
+[
+68,
+"Jaén"
+],
+[
+79,
+"Rincón de la Victoria"
+],
+[
+82,
+"El Ejido"
+],
+[
+89,
+"Málaga"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Terrassa",
+"pop": 233270,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q13939",
+"capital": false,
+"slug": "terrassa",
+"lat": 41.561111111,
+"lon": 2.008055555,
+"area": 70.2,
+"elev": 277.0,
+"web": "http://www.terrassa.cat/",
+"dens": 3322.934472934473,
+"sea": null,
+"unis": [],
+"d_madrid": 496,
+"d_sede": 307,
+"near": [
+[
+8,
+"Rubí"
+],
+[
+8,
+"Sabadell"
+],
+[
+12,
+"Sant Cugat del Vallès"
+],
+[
+13,
+"Cerdanyola del Vallès"
+],
+[
+17,
+"Mollet del Vallès"
+],
+[
+21,
+"Santa Coloma de Gramenet"
+]
+],
+"alias": "Tarrasa",
+"alias_lang": "catalán"
+},
+{
+"name": "Badalona",
+"pop": 231542,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q15468",
+"capital": false,
+"slug": "badalona",
+"lat": 41.433333333,
+"lon": 2.233333333,
+"area": 21.2,
+"elev": 6.0,
+"web": "https://www.badalona.cat/",
+"dens": 10921.792452830188,
+"sea": null,
+"unis": [],
+"d_madrid": 511,
+"d_sede": 310,
+"near": [
+[
+3,
+"Santa Coloma de Gramenet"
+],
+[
+7,
+"Barcelona"
+],
+[
+10,
+"Cerdanyola del Vallès"
+],
+[
+12,
+"Mollet del Vallès"
+],
+[
+13,
+"Sant Cugat del Vallès"
+],
+[
+14,
+"L'Hospitalet de Llobregat"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Sabadell",
+"pop": 225368,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q12258",
+"capital": false,
+"slug": "sabadell",
+"lat": 41.548333333,
+"lon": 2.1075,
+"area": 37.8,
+"elev": 190.0,
+"web": "http://www.sabadell.cat",
+"dens": 5962.116402116402,
+"sea": null,
+"unis": [],
+"d_madrid": 504,
+"d_sede": 311,
+"near": [
+[
+7,
+"Cerdanyola del Vallès"
+],
+[
+8,
+"Terrassa"
+],
+[
+9,
+"Mollet del Vallès"
+],
+[
+9,
+"Rubí"
+],
+[
+9,
+"Sant Cugat del Vallès"
+],
+[
+14,
+"Santa Coloma de Gramenet"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Oviedo",
+"pop": 223968,
+"year": "2025",
+"prov": "Asturias",
+"ccaa": "Asturias",
+"wd": "Q14317",
+"capital": true,
+"slug": "oviedo",
+"lat": 43.3625,
+"lon": -5.850277777,
+"area": 186.65,
+"elev": 241.0,
+"web": "https://www.oviedo.es/",
+"dens": 1199.9357085454058,
+"sea": null,
+"unis": [
+"Universidad de Oviedo"
+],
+"d_madrid": 373,
+"d_sede": 627,
+"near": [
+[
+16,
+"Siero"
+],
+[
+22,
+"Avilés"
+],
+[
+23,
+"Gijón"
+],
+[
+88,
+"León"
+],
+[
+109,
+"Ponferrada"
+],
+[
+144,
+"Lugo"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Cartagena",
+"pop": 220704,
+"year": "2025",
+"prov": "Murcia",
+"ccaa": "Región de Murcia",
+"wd": "Q162615",
+"capital": false,
+"slug": "cartagena",
+"lat": 37.601944444,
+"lon": -0.984166666,
+"area": 558.08,
+"elev": 10.0,
+"web": "http://www.cartagena.es",
+"dens": 395.4701834862385,
+"sea": "el Mediterráneo",
+"unis": [
+"Universidad Politécnica de Cartagena"
+],
+"d_madrid": 391,
+"d_sede": 216,
+"near": [
+[
+44,
+"Murcia"
+],
+[
+49,
+"Torrevieja"
+],
+[
+54,
+"Molina de Segura"
+],
+[
+54,
+"Orihuela"
+],
+[
+64,
+"Lorca"
+],
+[
+78,
+"Q10509"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Móstoles",
+"pop": 214817,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q187826",
+"capital": false,
+"slug": "mostoles",
+"lat": 40.333333333,
+"lon": -3.866666666,
+"area": 45.36,
+"elev": 620.0,
+"web": "http://www.mostoles.es",
+"dens": 4735.824514991182,
+"sea": null,
+"unis": [],
+"d_madrid": 17,
+"d_sede": 311,
+"near": [
+[
+4,
+"Alcorcón"
+],
+[
+8,
+"Boadilla del Monte"
+],
+[
+8,
+"Fuenlabrada"
+],
+[
+9,
+"Leganés"
+],
+[
+13,
+"Getafe"
+],
+[
+13,
+"Parla"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Jerez de la Frontera",
+"pop": 213634,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"wd": "Q12303",
+"capital": false,
+"slug": "jerez-de-la-frontera",
+"lat": 36.7,
+"lon": -6.116666666,
+"area": 1188.23,
+"elev": 58.0,
+"web": "https://www.jerez.es/",
+"dens": 179.79179115154474,
+"sea": null,
+"unis": [],
+"d_madrid": 463,
+"d_sede": 589,
+"near": [
+[
+15,
+"El Puerto de Santa María"
+],
+[
+23,
+"Sanlúcar de Barrameda"
+],
+[
+24,
+"Cádiz"
+],
+[
+27,
+"San Fernando"
+],
+[
+32,
+"Chiclana de la Frontera"
+],
+[
+61,
+"Utrera"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Santa Cruz de Tenerife",
+"pop": 211957,
+"year": "2025",
+"prov": "Santa Cruz de Tenerife",
+"ccaa": "Canarias",
+"wd": "Q14328",
+"capital": true,
+"slug": "santa-cruz-de-tenerife",
+"lat": 28.466666666,
+"lon": -16.25,
+"area": 150.56,
+"elev": 4.0,
+"web": "https://www.santacruzdetenerife.es/",
+"dens": 1407.7909139213602,
+"sea": "el Atlántico",
+"unis": [],
+"d_madrid": 1754,
+"d_sede": 1903,
+"near": [
+[
+7,
+"San Cristóbal de La Laguna"
+],
+[
+51,
+"Granadilla de Abona"
+],
+[
+59,
+"Arona"
+],
+[
+60,
+"Adeje"
+],
+[
+89,
+"Las Palmas de Gran Canaria"
+],
+[
+90,
+"San Bartolomé de Tirajana"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Pamplona",
+"pop": 209094,
+"year": "2025",
+"prov": "Navarra",
+"ccaa": "Comunidad Foral de Navarra",
+"wd": "Q10282",
+"capital": true,
+"slug": "pamplona",
+"lat": 42.816666666,
+"lon": -1.65,
+"area": 25.1,
+"elev": 450.0,
+"web": "http://www.pamplona.es/",
+"dens": 8330.438247011953,
+"sea": null,
+"unis": [
+"Universidad Pública de Navarra",
+"Universidad de Navarra"
+],
+"d_madrid": 317,
+"d_sede": 385,
+"near": [
+[
+59,
+"Irun"
+],
+[
+62,
+"Donostia / San Sebastián"
+],
+[
+76,
+"Logroño"
+],
+[
+83,
+"Vitoria-Gasteiz"
+],
+[
+116,
+"Bilbao"
+],
+[
+121,
+"Barakaldo"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Almería",
+"pop": 205468,
+"year": "2025",
+"prov": "Almería",
+"ccaa": "Andalucía",
+"wd": "Q10400",
+"capital": true,
+"slug": "almeria",
+"lat": 36.841666666,
+"lon": -2.463888888,
+"area": 296.21694,
+"elev": 20.0,
+"web": "https://almeriaciudad.es/",
+"dens": 693.6402759410046,
+"sea": "el Mediterráneo",
+"unis": [
+"Universidad de Almería"
+],
+"d_madrid": 412,
+"d_sede": 346,
+"near": [
+[
+15,
+"Roquetas de Mar"
+],
+[
+32,
+"El Ejido"
+],
+[
+95,
+"Motril"
+],
+[
+107,
+"Granada"
+],
+[
+115,
+"Lorca"
+],
+[
+146,
+"Vélez-Málaga"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Alcalá de Henares",
+"pop": 203208,
+"year": "2025",
+"prov": "Provincia de Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q46940",
+"capital": false,
+"slug": "alcala-de-henares",
+"lat": 40.481815,
+"lon": -3.364305,
+"area": 88.0,
+"elev": 588.0,
+"web": "http://www.ayto-alcaladehenares.es",
+"dens": 2309.181818181818,
+"sea": null,
+"unis": [
+"Universidad de Alcalá"
+],
+"d_madrid": 30,
+"d_sede": 276,
+"near": [
+[
+11,
+"Torrejón de Ardoz"
+],
+[
+18,
+"Coslada"
+],
+[
+20,
+"Rivas-Vaciamadrid"
+],
+[
+21,
+"Arganda del Rey"
+],
+[
+23,
+"Alcobendas"
+],
+[
+23,
+"San Sebastián de los Reyes"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Leganés",
+"pop": 195734,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q77433",
+"capital": false,
+"slug": "leganes",
+"lat": 40.32825,
+"lon": -3.765402777,
+"area": 16.6,
+"elev": 666.0,
+"web": "http://www.leganes.org/",
+"dens": 11791.204819277107,
+"sea": null,
+"unis": [],
+"d_madrid": 11,
+"d_sede": 303,
+"near": [
+[
+5,
+"Getafe"
+],
+[
+6,
+"Alcorcón"
+],
+[
+6,
+"Fuenlabrada"
+],
+[
+9,
+"Móstoles"
+],
+[
+10,
+"Parla"
+],
+[
+11,
+"Madrid"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Getafe",
+"pop": 193238,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q8802",
+"capital": false,
+"slug": "getafe",
+"lat": 40.3,
+"lon": -3.716666666,
+"area": 78.74,
+"elev": 622.0,
+"web": "http://www.getafe.es/",
+"dens": 2454.127508255017,
+"sea": null,
+"unis": [],
+"d_madrid": 13,
+"d_sede": 298,
+"near": [
+[
+5,
+"Leganés"
+],
+[
+7,
+"Fuenlabrada"
+],
+[
+7,
+"Pinto"
+],
+[
+9,
+"Parla"
+],
+[
+11,
+"Alcorcón"
+],
+[
+13,
+"Madrid"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Fuenlabrada",
+"pop": 190076,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q54902",
+"capital": false,
+"slug": "fuenlabrada",
+"lat": 40.283333333,
+"lon": -3.8,
+"area": 39.41,
+"elev": 664.0,
+"web": "http://www.ayto-fuenlabrada.es",
+"dens": 4823.03983760467,
+"sea": null,
+"unis": [],
+"d_madrid": 17,
+"d_sede": 304,
+"near": [
+[
+6,
+"Leganés"
+],
+[
+6,
+"Parla"
+],
+[
+7,
+"Getafe"
+],
+[
+8,
+"Alcorcón"
+],
+[
+8,
+"Móstoles"
+],
+[
+10,
+"Pinto"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Donostia / San Sebastián",
+"pop": 189866,
+"year": "2025",
+"prov": "Gipuzkoa",
+"ccaa": "País Vasco",
+"wd": "Q10313",
+"capital": true,
+"slug": "donostia",
+"lat": 43.32,
+"lon": -1.98,
+"area": 60.89,
+"elev": 6.0,
+"web": "https://www.donostia.eus/",
+"dens": 3118.1803251765477,
+"sea": "el Cantábrico",
+"unis": [
+"Universidad del País Vasco"
+],
+"d_madrid": 353,
+"d_sede": 446,
+"near": [
+[
+16,
+"Irun"
+],
+[
+62,
+"Pamplona"
+],
+[
+77,
+"Vitoria-Gasteiz"
+],
+[
+78,
+"Bilbao"
+],
+[
+82,
+"Barakaldo"
+],
+[
+83,
+"Getxo"
+]
+],
+"alias": "San Sebastián",
+"alias_lang": "euskera"
+},
+{
+"name": "Castellón de la Plana",
+"pop": 183711,
+"year": "2025",
+"prov": "Castellón",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q15092",
+"capital": true,
+"slug": "castellon-de-la-plana",
+"lat": 39.985980555,
+"lon": -0.037438888,
+"area": 111.33,
+"elev": 27.0,
+"web": "http://www.castello.es/",
+"dens": 1650.1482080301805,
+"sea": "el Mediterráneo",
+"unis": [
+"Universitat Jaume I"
+],
+"d_madrid": 315,
+"d_sede": 63,
+"near": [
+[
+8,
+"Villarreal"
+],
+[
+40,
+"Sagunto"
+],
+[
+64,
+"Paterna"
+],
+[
+64,
+"Valencia"
+],
+[
+71,
+"Torrente"
+],
+[
+99,
+"Teruel"
+]
+],
+"alias": "Castelló de la Plana",
+"alias_lang": "valenciano"
+},
+{
+"name": "Burgos",
+"pop": 177402,
+"year": "2025",
+"prov": "Burgos",
+"ccaa": "Castilla y León",
+"wd": "Q9580",
+"capital": true,
+"slug": "burgos",
+"lat": 42.340833333,
+"lon": -3.699722222,
+"area": 107.08,
+"elev": 859.0,
+"web": "https://www.aytoburgos.es/",
+"dens": 1656.7239447142324,
+"sea": null,
+"unis": [
+"Universidad de Burgos"
+],
+"d_madrid": 214,
+"d_sede": 422,
+"near": [
+[
+78,
+"Palencia"
+],
+[
+101,
+"Vitoria-Gasteiz"
+],
+[
+104,
+"Logroño"
+],
+[
+114,
+"Valladolid"
+],
+[
+116,
+"Torrelavega"
+],
+[
+120,
+"Bilbao"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Alcorcón",
+"pop": 175719,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q10372",
+"capital": false,
+"slug": "alcorcon",
+"lat": 40.3493217,
+"lon": -3.8284487,
+"area": 38.46,
+"elev": 711.0,
+"web": "http://www.ayto-alcorcon.es",
+"dens": 4568.876755070202,
+"sea": null,
+"unis": [],
+"d_madrid": 13,
+"d_sede": 308,
+"near": [
+[
+4,
+"Móstoles"
+],
+[
+6,
+"Leganés"
+],
+[
+8,
+"Boadilla del Monte"
+],
+[
+8,
+"Fuenlabrada"
+],
+[
+10,
+"Pozuelo de Alarcón"
+],
+[
+11,
+"Getafe"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Santander",
+"pop": 175425,
+"year": "2025",
+"prov": "Cantabria",
+"ccaa": "Cantabria",
+"wd": "Q12233",
+"capital": true,
+"slug": "santander",
+"lat": 43.466666666,
+"lon": -3.8,
+"area": 36.08,
+"elev": 15.0,
+"web": "https://www.santander.es/",
+"dens": 4862.111973392462,
+"sea": "el Cantábrico",
+"unis": [
+"Universidad Europea del Atlántico",
+"Universidad Internacional Menéndez Pelayo",
+"Universidad de Cantabria"
+],
+"d_madrid": 339,
+"d_sede": 526,
+"near": [
+[
+24,
+"Torrelavega"
+],
+[
+66,
+"Getxo"
+],
+[
+68,
+"Barakaldo"
+],
+[
+73,
+"Bilbao"
+],
+[
+114,
+"Vitoria-Gasteiz"
+],
+[
+125,
+"Burgos"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Albacete",
+"pop": 175400,
+"year": "2025",
+"prov": "Albacete",
+"ccaa": "Castilla-La Mancha",
+"wd": "Q15095",
+"capital": true,
+"slug": "albacete",
+"lat": 38.995555555,
+"lon": -1.855833333,
+"area": 1125.91,
+"elev": 686.0,
+"web": "http://www.albacete.es/",
+"dens": 155.78509827606112,
+"sea": null,
+"unis": [],
+"d_madrid": 224,
+"d_sede": 138,
+"near": [
+[
+109,
+"Elda"
+],
+[
+119,
+"Molina de Segura"
+],
+[
+122,
+"Cuenca"
+],
+[
+124,
+"Alcoy"
+],
+[
+128,
+"Orihuela"
+],
+[
+129,
+"Murcia"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "San Cristóbal de La Laguna",
+"pop": 161108,
+"year": "2025",
+"prov": "Santa Cruz de Tenerife",
+"ccaa": "Canarias",
+"wd": "Q54898",
+"capital": false,
+"slug": "san-cristobal-de-la-laguna",
+"lat": 28.485277777,
+"lon": -16.316666666,
+"area": 102.06,
+"elev": 553.0,
+"web": "https://www.aytolalaguna.es/",
+"dens": 1578.5616304134821,
+"sea": "el Atlántico",
+"unis": [
+"Universidad de La Laguna"
+],
+"d_madrid": 1756,
+"d_sede": 1906,
+"near": [
+[
+7,
+"Santa Cruz de Tenerife"
+],
+[
+49,
+"Granadilla de Abona"
+],
+[
+56,
+"Arona"
+],
+[
+57,
+"Adeje"
+],
+[
+95,
+"Las Palmas de Gran Canaria"
+],
+[
+96,
+"San Bartolomé de Tirajana"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Marbella",
+"pop": 159786,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"wd": "Q484799",
+"capital": false,
+"slug": "marbella",
+"lat": 36.511363888,
+"lon": -4.883441666,
+"area": 114.3,
+"elev": 22.0,
+"web": "https://www.marbella.es/",
+"dens": 1397.9527559055118,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 446,
+"d_sede": 514,
+"near": [
+[
+23,
+"Fuengirola"
+],
+[
+24,
+"Mijas"
+],
+[
+26,
+"Estepona"
+],
+[
+31,
+"Benalmádena"
+],
+[
+37,
+"Torremolinos"
+],
+[
+48,
+"Málaga"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Logroño",
+"pop": 152150,
+"year": "2025",
+"prov": "La Rioja",
+"ccaa": "La Rioja",
+"wd": "Q14325",
+"capital": true,
+"slug": "logrono",
+"lat": 42.47,
+"lon": -2.445555555,
+"area": 79.57,
+"elev": 384.0,
+"web": "http://www.logro-o.org",
+"dens": 1912.1528214151065,
+"sea": null,
+"unis": [
+"Universidad de La Rioja"
+],
+"d_madrid": 251,
+"d_sede": 374,
+"near": [
+[
+46,
+"Vitoria-Gasteiz"
+],
+[
+76,
+"Pamplona"
+],
+[
+78,
+"Soria"
+],
+[
+97,
+"Bilbao"
+],
+[
+102,
+"Barakaldo"
+],
+[
+102,
+"Donostia / San Sebastián"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Badajoz",
+"pop": 150209,
+"year": "2025",
+"prov": "Badajoz",
+"ccaa": "Extremadura",
+"wd": "Q15679",
+"capital": true,
+"slug": "badajoz",
+"lat": 38.87789,
+"lon": -6.970609,
+"area": 1470.0,
+"elev": 185.0,
+"web": "https://www.aytobadajoz.es/",
+"dens": 102.18299319727892,
+"sea": null,
+"unis": [
+"Universidad de Extremadura"
+],
+"d_madrid": 328,
+"d_sede": 571,
+"near": [
+[
+55,
+"Mérida"
+],
+[
+84,
+"Cáceres"
+],
+[
+181,
+"Huelva"
+],
+[
+186,
+"Sevilla"
+],
+[
+198,
+"Alcalá de Guadaíra"
+],
+[
+200,
+"Dos Hermanas"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Lleida",
+"pop": 146266,
+"year": "2025",
+"prov": "Lleida",
+"ccaa": "Cataluña",
+"wd": "Q15090",
+"capital": true,
+"slug": "lleida",
+"lat": 41.616666666,
+"lon": 0.633333333,
+"area": 212.3,
+"elev": 155.0,
+"web": "https://www.paeria.cat/",
+"dens": 688.959020254357,
+"sea": null,
+"unis": [
+"Universidad de Lérida"
+],
+"d_madrid": 387,
+"d_sede": 252,
+"near": [
+[
+65,
+"Reus"
+],
+[
+76,
+"Tarragona"
+],
+[
+100,
+"Manresa"
+],
+[
+101,
+"Vilanova i la Geltrú"
+],
+[
+104,
+"Huesca"
+],
+[
+114,
+"Terrassa"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Salamanca",
+"pop": 146110,
+"year": "2025",
+"prov": "Salamanca",
+"ccaa": "Castilla y León",
+"wd": "Q15695",
+"capital": true,
+"slug": "salamanca",
+"lat": 40.965,
+"lon": -5.664166666,
+"area": 39.56,
+"elev": 798.0,
+"web": "https://www.aytosalamanca.es",
+"dens": 3693.3771486349847,
+"sea": null,
+"unis": [
+"Universidad Pontificia de Salamanca",
+"Universidad de Salamanca"
+],
+"d_madrid": 176,
+"d_sede": 477,
+"near": [
+[
+60,
+"Zamora"
+],
+[
+88,
+"Ávila"
+],
+[
+109,
+"Valladolid"
+],
+[
+130,
+"Segovia"
+],
+[
+131,
+"Talavera de la Reina"
+],
+[
+145,
+"Collado Villalba"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Tarragona",
+"pop": 143649,
+"year": "2025",
+"prov": "Tarragona",
+"ccaa": "Cataluña",
+"wd": "Q15088",
+"capital": true,
+"slug": "tarragona",
+"lat": 41.1175,
+"lon": 1.252777777,
+"area": 57.9,
+"elev": 68.0,
+"web": "https://tarragona.cat",
+"dens": 2480.9844559585495,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 425,
+"d_sede": 228,
+"near": [
+[
+13,
+"Reus"
+],
+[
+41,
+"Vilanova i la Geltrú"
+],
+[
+63,
+"Castelldefels"
+],
+[
+68,
+"Viladecans"
+],
+[
+71,
+"Sant Boi de Llobregat"
+],
+[
+73,
+"Cornellà de Llobregat"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Torrejón de Ardoz",
+"pop": 143526,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q489839",
+"capital": false,
+"slug": "torrejon-de-ardoz",
+"lat": 40.45,
+"lon": -3.483055555,
+"area": 32.49,
+"elev": 568.0,
+"web": "https://www.ayto-torrejon.es/",
+"dens": 4417.543859649122,
+"sea": null,
+"unis": [],
+"d_madrid": 19,
+"d_sede": 284,
+"near": [
+[
+7,
+"Coslada"
+],
+[
+11,
+"Alcalá de Henares"
+],
+[
+13,
+"Rivas-Vaciamadrid"
+],
+[
+16,
+"Alcobendas"
+],
+[
+16,
+"San Sebastián de los Reyes"
+],
+[
+17,
+"Arganda del Rey"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Huelva",
+"pop": 143215,
+"year": "2025",
+"prov": "Huelva",
+"ccaa": "Andalucía",
+"wd": "Q12246",
+"capital": true,
+"slug": "huelva",
+"lat": 37.25,
+"lon": -6.95,
+"area": 149.0,
+"elev": 54.0,
+"web": "http://www.huelva.es/",
+"dens": 961.1744966442953,
+"sea": "el Atlántico",
+"unis": [
+"Universidad de Huelva"
+],
+"d_madrid": 451,
+"d_sede": 624,
+"near": [
+[
+74,
+"Sanlúcar de Barrameda"
+],
+[
+86,
+"Sevilla"
+],
+[
+91,
+"Dos Hermanas"
+],
+[
+96,
+"El Puerto de Santa María"
+],
+[
+96,
+"Jerez de la Frontera"
+],
+[
+98,
+"Alcalá de Guadaíra"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Dos Hermanas",
+"pop": 142519,
+"year": "2025",
+"prov": "Sevilla",
+"ccaa": "Andalucía",
+"wd": "Q489205",
+"capital": false,
+"slug": "dos-hermanas",
+"lat": 37.283611111,
+"lon": -5.922222222,
+"area": 160.52,
+"elev": 42.0,
+"web": "http://www.doshermanas.es",
+"dens": 887.8582108148516,
+"sea": null,
+"unis": [
+"Universidad Loyola"
+],
+"d_madrid": 398,
+"d_sede": 541,
+"near": [
+[
+8,
+"Alcalá de Guadaíra"
+],
+[
+13,
+"Sevilla"
+],
+[
+17,
+"Utrera"
+],
+[
+67,
+"Jerez de la Frontera"
+],
+[
+68,
+"Sanlúcar de Barrameda"
+],
+[
+81,
+"El Puerto de Santa María"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Parla",
+"pop": 137471,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q824651",
+"capital": false,
+"slug": "parla",
+"lat": 40.237222222,
+"lon": -3.774166666,
+"area": 24.43,
+"elev": 648.5,
+"web": "http://www.ayuntamientoparla.es",
+"dens": 5627.138763814982,
+"sea": null,
+"unis": [],
+"d_madrid": 21,
+"d_sede": 301,
+"near": [
+[
+6,
+"Fuenlabrada"
+],
+[
+6,
+"Pinto"
+],
+[
+9,
+"Getafe"
+],
+[
+10,
+"Leganés"
+],
+[
+10,
+"Valdemoro"
+],
+[
+13,
+"Alcorcón"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Mataró",
+"pop": 131683,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q11492",
+"capital": false,
+"slug": "mataro",
+"lat": 41.533333333,
+"lon": 2.45,
+"area": 22.5,
+"elev": 28.0,
+"web": "http://www.mataro.cat",
+"dens": 5852.577777777778,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 531,
+"d_sede": 331,
+"near": [
+[
+16,
+"Granollers"
+],
+[
+20,
+"Mollet del Vallès"
+],
+[
+21,
+"Badalona"
+],
+[
+22,
+"Santa Coloma de Gramenet"
+],
+[
+26,
+"Cerdanyola del Vallès"
+],
+[
+28,
+"Barcelona"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Algeciras",
+"pop": 126589,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"wd": "Q484552",
+"capital": false,
+"slug": "algeciras",
+"lat": 36.1275,
+"lon": -5.453888888,
+"area": 86.0,
+"elev": 20.0,
+"web": "http://www.algeciras.es/",
+"dens": 1471.9651162790697,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 501,
+"d_sede": 581,
+"near": [
+[
+10,
+"La Línea de la Concepción"
+],
+[
+30,
+"Ceuta"
+],
+[
+43,
+"Estepona"
+],
+[
+67,
+"Marbella"
+],
+[
+70,
+"Chiclana de la Frontera"
+],
+[
+77,
+"San Fernando"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Santa Coloma de Gramenet",
+"pop": 123981,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q15473",
+"capital": false,
+"slug": "santa-coloma-de-gramenet",
+"lat": 41.453888888,
+"lon": 2.211111111,
+"area": 7.0,
+"elev": 56.0,
+"web": "http://www.gramenet.cat",
+"dens": 17711.571428571428,
+"sea": null,
+"unis": [],
+"d_madrid": 510,
+"d_sede": 310,
+"near": [
+[
+3,
+"Badalona"
+],
+[
+7,
+"Cerdanyola del Vallès"
+],
+[
+8,
+"Barcelona"
+],
+[
+9,
+"Mollet del Vallès"
+],
+[
+11,
+"Sant Cugat del Vallès"
+],
+[
+14,
+"L'Hospitalet de Llobregat"
+]
+],
+"alias": "Santa Coloma de Gramanet",
+"alias_lang": "catalán"
+},
+{
+"name": "León",
+"pop": 123446,
+"year": "2025",
+"prov": "León",
+"ccaa": "Castilla y León",
+"wd": "Q15699",
+"capital": true,
+"slug": "leon",
+"lat": 42.598888888,
+"lon": -5.566944444,
+"area": 39.03,
+"elev": 837.0,
+"web": "https://www.aytoleon.es/",
+"dens": 3162.8490904432488,
+"sea": null,
+"unis": [
+"Universidad de León"
+],
+"d_madrid": 288,
+"d_sede": 555,
+"near": [
+[
+84,
+"Ponferrada"
+],
+[
+88,
+"Oviedo"
+],
+[
+88,
+"Siero"
+],
+[
+104,
+"Gijón"
+],
+[
+107,
+"Palencia"
+],
+[
+110,
+"Avilés"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Alcobendas",
+"pop": 123342,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q487679",
+"capital": false,
+"slug": "alcobendas",
+"lat": 40.533333333,
+"lon": -3.633333333,
+"area": 44.98,
+"elev": 700.0,
+"web": "http://www.alcobendas.org",
+"dens": 2742.1520675855936,
+"sea": null,
+"unis": [],
+"d_madrid": 14,
+"d_sede": 300,
+"near": [
+[
+2,
+"San Sebastián de los Reyes"
+],
+[
+10,
+"Tres Cantos"
+],
+[
+13,
+"Coslada"
+],
+[
+14,
+"Madrid"
+],
+[
+16,
+"Torrejón de Ardoz"
+],
+[
+18,
+"Colmenar Viejo"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Jaén",
+"pop": 112235,
+"year": "2025",
+"prov": "Jaén",
+"ccaa": "Andalucía",
+"wd": "Q15681",
+"capital": true,
+"slug": "jaen",
+"lat": 37.769722222,
+"lon": -3.788888888,
+"area": 424.3,
+"elev": 573.0,
+"web": "http://www.aytojaen.es/",
+"dens": 264.5180296959698,
+"sea": null,
+"unis": [
+"Universidad de Jaén"
+],
+"d_madrid": 294,
+"d_sede": 352,
+"near": [
+[
+39,
+"Linares"
+],
+[
+68,
+"Granada"
+],
+[
+88,
+"Córdoba"
+],
+[
+113,
+"Vélez-Málaga"
+],
+[
+116,
+"Motril"
+],
+[
+125,
+"Rincón de la Victoria"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Reus",
+"pop": 111601,
+"year": "2025",
+"prov": "Tarragona",
+"ccaa": "Cataluña",
+"wd": "Q487096",
+"capital": false,
+"slug": "reus",
+"lat": 41.15487,
+"lon": 1.10871,
+"area": 52.8,
+"elev": 117.0,
+"web": "https://www.reus.cat/",
+"dens": 2113.655303030303,
+"sea": null,
+"unis": [],
+"d_madrid": 413,
+"d_sede": 225,
+"near": [
+[
+13,
+"Tarragona"
+],
+[
+52,
+"Vilanova i la Geltrú"
+],
+[
+65,
+"Lleida"
+],
+[
+74,
+"Castelldefels"
+],
+[
+78,
+"Viladecans"
+],
+[
+81,
+"Sant Boi de Llobregat"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Roquetas de Mar",
+"pop": 111240,
+"year": "2025",
+"prov": "Almería",
+"ccaa": "Andalucía",
+"wd": "Q499184",
+"capital": false,
+"slug": "roquetas-de-mar",
+"lat": 36.781388888,
+"lon": -2.614722222,
+"area": 60.0,
+"elev": 10.0,
+"web": "http://www.aytoroquetas.org/",
+"dens": 1854.0,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 415,
+"d_sede": 358,
+"near": [
+[
+15,
+"Almería"
+],
+[
+18,
+"El Ejido"
+],
+[
+81,
+"Motril"
+],
+[
+98,
+"Granada"
+],
+[
+129,
+"Lorca"
+],
+[
+132,
+"Vélez-Málaga"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Cádiz",
+"pop": 109950,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"wd": "Q15682",
+"capital": true,
+"slug": "cadiz",
+"lat": 36.535,
+"lon": -6.2975,
+"area": 12.1,
+"elev": 11.0,
+"web": "https://institucional.cadiz.es/",
+"dens": 9086.776859504133,
+"sea": "el Atlántico",
+"unis": [
+"Universidad de Cádiz"
+],
+"d_madrid": 487,
+"d_sede": 613,
+"near": [
+[
+9,
+"El Puerto de Santa María"
+],
+[
+12,
+"San Fernando"
+],
+[
+19,
+"Chiclana de la Frontera"
+],
+[
+24,
+"Jerez de la Frontera"
+],
+[
+28,
+"Sanlúcar de Barrameda"
+],
+[
+85,
+"Utrera"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Girona",
+"pop": 108666,
+"year": "2025",
+"prov": "Girona",
+"ccaa": "Cataluña",
+"wd": "Q7038",
+"capital": true,
+"slug": "girona",
+"lat": 41.983333333,
+"lon": 2.816666666,
+"area": 39.1,
+"elev": 70.0,
+"web": "http://www.girona.cat/",
+"dens": 2779.1815856777494,
+"sea": null,
+"unis": [
+"Universidad de Gerona"
+],
+"d_madrid": 572,
+"d_sede": 387,
+"near": [
+[
+47,
+"Vic"
+],
+[
+59,
+"Mataró"
+],
+[
+60,
+"Granollers"
+],
+[
+71,
+"Mollet del Vallès"
+],
+[
+76,
+"Sabadell"
+],
+[
+77,
+"Santa Coloma de Gramenet"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Ourense",
+"pop": 105769,
+"year": "2025",
+"prov": "Ourense",
+"ccaa": "Galicia",
+"wd": "Q99151",
+"capital": true,
+"slug": "ourense",
+"lat": 42.33556,
+"lon": -7.86406,
+"area": 85.2,
+"elev": 145.0,
+"web": "http://www.ourense.gal/gl/",
+"dens": 1241.4201877934272,
+"sea": null,
+"unis": [
+"Universidad de Vigo"
+],
+"d_madrid": 407,
+"d_sede": 703,
+"near": [
+[
+65,
+"Pontevedra"
+],
+[
+72,
+"Vigo"
+],
+[
+79,
+"Lugo"
+],
+[
+82,
+"Santiago de Compostela"
+],
+[
+107,
+"Ponferrada"
+],
+[
+123,
+"A Coruña"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Telde",
+"pop": 104168,
+"year": "2025",
+"prov": "Las Palmas",
+"ccaa": "Canarias",
+"wd": "Q55845",
+"capital": false,
+"slug": "telde",
+"lat": 27.9984538,
+"lon": -15.4166761,
+"area": 102.43,
+"elev": 130.0,
+"web": "https://www.telde.es/",
+"dens": 1016.9676852484623,
+"sea": "el Atlántico",
+"unis": [],
+"d_madrid": 1748,
+"d_sede": 1883,
+"near": [
+[
+14,
+"Las Palmas de Gran Canaria"
+],
+[
+16,
+"Santa Lucía de Tirajana"
+],
+[
+17,
+"San Bartolomé de Tirajana"
+],
+[
+97,
+"Santa Cruz de Tenerife"
+],
+[
+103,
+"San Cristóbal de La Laguna"
+],
+[
+115,
+"Granadilla de Abona"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Rivas-Vaciamadrid",
+"pop": 103148,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q644481",
+"capital": false,
+"slug": "rivas-vaciamadrid",
+"lat": 40.339444444,
+"lon": -3.518055555,
+"area": 67.0,
+"elev": 590.0,
+"web": "https://www.rivasciudad.es/",
+"dens": 1539.5223880597016,
+"sea": null,
+"unis": [],
+"d_madrid": 18,
+"d_sede": 283,
+"near": [
+[
+8,
+"Arganda del Rey"
+],
+[
+10,
+"Coslada"
+],
+[
+13,
+"Torrejón de Ardoz"
+],
+[
+17,
+"Getafe"
+],
+[
+18,
+"Madrid"
+],
+[
+19,
+"Pinto"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Barakaldo",
+"pop": 102986,
+"year": "2025",
+"prov": "Bizkaia",
+"ccaa": "País Vasco",
+"wd": "Q487801",
+"capital": false,
+"slug": "barakaldo",
+"lat": 43.297222222,
+"lon": -2.991666666,
+"area": 29.39,
+"elev": 39.0,
+"web": "http://www.barakaldo.org/portal/web/barakaldo",
+"dens": 3504.1170466144945,
+"sea": null,
+"unis": [],
+"d_madrid": 326,
+"d_sede": 476,
+"near": [
+[
+5,
+"Getxo"
+],
+[
+6,
+"Bilbao"
+],
+[
+56,
+"Vitoria-Gasteiz"
+],
+[
+68,
+"Santander"
+],
+[
+82,
+"Donostia / San Sebastián"
+],
+[
+86,
+"Torrelavega"
+]
+],
+"alias": "Baracaldo",
+"alias_lang": "euskera"
+},
+{
+"name": "Santiago de Compostela",
+"pop": 100965,
+"year": "2025",
+"prov": "A Coruña",
+"ccaa": "Galicia",
+"wd": "Q14314",
+"capital": false,
+"slug": "santiago-de-compostela",
+"lat": 42.883333333,
+"lon": -8.533333333,
+"area": 220.01,
+"elev": 260.0,
+"web": "https://santiagodecompostela.gal/",
+"dens": 458.91095859279125,
+"sea": null,
+"unis": [
+"Universidad de Santiago de Compostela"
+],
+"d_madrid": 486,
+"d_sede": 779,
+"near": [
+[
+51,
+"Pontevedra"
+],
+[
+55,
+"A Coruña"
+],
+[
+71,
+"Ferrol"
+],
+[
+74,
+"Vigo"
+],
+[
+81,
+"Lugo"
+],
+[
+82,
+"Ourense"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Lugo",
+"pop": 100143,
+"year": "2025",
+"prov": "Lugo",
+"ccaa": "Galicia",
+"wd": "Q11125",
+"capital": true,
+"slug": "lugo",
+"lat": 43.011666666,
+"lon": -7.557222222,
+"area": 332.0,
+"elev": 465.0,
+"web": "http://concellodelugo.gal/",
+"dens": 301.6355421686747,
+"sea": null,
+"unis": [],
+"d_madrid": 431,
+"d_sede": 716,
+"near": [
+[
+76,
+"Ferrol"
+],
+[
+79,
+"A Coruña"
+],
+[
+79,
+"Ourense"
+],
+[
+81,
+"Santiago de Compostela"
+],
+[
+94,
+"Ponferrada"
+],
+[
+110,
+"Pontevedra"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Las Rozas de Madrid",
+"pop": 99037,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q592747",
+"capital": false,
+"slug": "las-rozas-de-madrid",
+"lat": 40.491666666,
+"lon": -3.873333333,
+"area": 59.14,
+"elev": 718.0,
+"web": "http://www.lasrozas.es/",
+"dens": 1674.6195468380115,
+"sea": null,
+"unis": [],
+"d_madrid": 17,
+"d_sede": 317,
+"near": [
+[
+2,
+"Majadahonda"
+],
+[
+8,
+"Pozuelo de Alarcón"
+],
+[
+9,
+"Boadilla del Monte"
+],
+[
+16,
+"Alcorcón"
+],
+[
+17,
+"Madrid"
+],
+[
+18,
+"Móstoles"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Lorca",
+"pop": 98969,
+"year": "2025",
+"prov": "Murcia",
+"ccaa": "Región de Murcia",
+"wd": "Q47571",
+"capital": false,
+"slug": "lorca",
+"lat": 37.683333333,
+"lon": -1.7,
+"area": 1676.0,
+"elev": 353.0,
+"web": "http://www.lorca.es/",
+"dens": 59.05071599045346,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 350,
+"d_sede": 231,
+"near": [
+[
+59,
+"Molina de Segura"
+],
+[
+60,
+"Murcia"
+],
+[
+64,
+"Cartagena"
+],
+[
+80,
+"Orihuela"
+],
+[
+95,
+"Torrevieja"
+],
+[
+109,
+"Q10509"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Torrevieja",
+"pop": 98533,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q221749",
+"capital": false,
+"slug": "torrevieja",
+"lat": 37.977777777,
+"lon": -0.683333333,
+"area": 71.76,
+"elev": 7.0,
+"web": "https://torrevieja.es",
+"dens": 1373.0908584169454,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 376,
+"d_sede": 170,
+"near": [
+[
+26,
+"Orihuela"
+],
+[
+32,
+"Q10509"
+],
+[
+39,
+"Murcia"
+],
+[
+44,
+"Alicante"
+],
+[
+47,
+"Molina de Segura"
+],
+[
+49,
+"Cartagena"
+]
+],
+"alias": "Torrevella",
+"alias_lang": "valenciano"
+},
+{
+"name": "Sant Cugat del Vallès",
+"pop": 97983,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q13936",
+"capital": false,
+"slug": "sant-cugat-del-valles",
+"lat": 41.473538,
+"lon": 2.085244,
+"area": 48.2,
+"elev": 124.0,
+"web": "https://www.santcugat.cat/",
+"dens": 2032.8423236514523,
+"sea": null,
+"unis": [],
+"d_madrid": 500,
+"d_sede": 304,
+"near": [
+[
+5,
+"Rubí"
+],
+[
+5,
+"Cerdanyola del Vallès"
+],
+[
+9,
+"Sabadell"
+],
+[
+11,
+"Santa Coloma de Gramenet"
+],
+[
+12,
+"Terrassa"
+],
+[
+13,
+"Badalona"
+]
+],
+"alias": "San Cugat del Vallés",
+"alias_lang": "catalán"
+},
+{
+"name": "San Sebastián de los Reyes",
+"pop": 96992,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q484717",
+"capital": false,
+"slug": "san-sebastian-de-los-reyes",
+"lat": 40.546944444,
+"lon": -3.625833333,
+"area": 59.26,
+"elev": 705.0,
+"web": "http://www.ssreyes.org/",
+"dens": 1636.7195410057375,
+"sea": null,
+"unis": [],
+"d_madrid": 16,
+"d_sede": 300,
+"near": [
+[
+2,
+"Alcobendas"
+],
+[
+10,
+"Tres Cantos"
+],
+[
+14,
+"Coslada"
+],
+[
+16,
+"Madrid"
+],
+[
+16,
+"Torrejón de Ardoz"
+],
+[
+17,
+"Colmenar Viejo"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Cáceres",
+"pop": 96651,
+"year": "2025",
+"prov": "Cáceres",
+"ccaa": "Extremadura",
+"wd": "Q15678",
+"capital": true,
+"slug": "caceres",
+"lat": 39.473055555,
+"lon": -6.371111111,
+"area": 1750.33,
+"elev": 459.0,
+"web": "https://www.ayto-caceres.es",
+"dens": 55.218730182308484,
+"sea": null,
+"unis": [],
+"d_madrid": 250,
+"d_sede": 513,
+"near": [
+[
+62,
+"Mérida"
+],
+[
+84,
+"Badajoz"
+],
+[
+143,
+"Talavera de la Reina"
+],
+[
+176,
+"Salamanca"
+],
+[
+194,
+"Ávila"
+],
+[
+205,
+"Toledo"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Mijas",
+"pop": 95104,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"wd": "Q492744",
+"capital": false,
+"slug": "mijas",
+"lat": 36.595555555,
+"lon": -4.637222222,
+"area": 148.8,
+"elev": 428.0,
+"web": "http://www.mijas.es",
+"dens": 639.1397849462365,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 433,
+"d_sede": 492,
+"near": [
+[
+6,
+"Fuengirola"
+],
+[
+7,
+"Benalmádena"
+],
+[
+13,
+"Torremolinos"
+],
+[
+24,
+"Marbella"
+],
+[
+24,
+"Málaga"
+],
+[
+35,
+"Rincón de la Victoria"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "San Fernando",
+"pop": 93338,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"wd": "Q741765",
+"capital": false,
+"slug": "san-fernando",
+"lat": 36.4666072,
+"lon": -6.2009666,
+"area": 30.65,
+"elev": 8.0,
+"web": "http://www.sanfernando.es/",
+"dens": 3045.2854812398045,
+"sea": "el Atlántico",
+"unis": [],
+"d_madrid": 490,
+"d_sede": 610,
+"near": [
+[
+7,
+"Chiclana de la Frontera"
+],
+[
+12,
+"Cádiz"
+],
+[
+15,
+"El Puerto de Santa María"
+],
+[
+27,
+"Jerez de la Frontera"
+],
+[
+37,
+"Sanlúcar de Barrameda"
+],
+[
+77,
+"Algeciras"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Guadalajara",
+"pop": 92834,
+"year": "2025",
+"prov": "Guadalajara",
+"ccaa": "Castilla-La Mancha",
+"wd": "Q11953",
+"capital": true,
+"slug": "guadalajara",
+"lat": 40.633333333,
+"lon": -3.166666666,
+"area": 235.51,
+"elev": 708.0,
+"web": "http://www.guadalajara.es/",
+"dens": 394.18283724682607,
+"sea": null,
+"unis": [],
+"d_madrid": 51,
+"d_sede": 268,
+"near": [
+[
+24,
+"Alcalá de Henares"
+],
+[
+34,
+"Torrejón de Ardoz"
+],
+[
+40,
+"San Sebastián de los Reyes"
+],
+[
+41,
+"Alcobendas"
+],
+[
+41,
+"Coslada"
+],
+[
+44,
+"Arganda del Rey"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Cornellà de Llobregat",
+"pop": 92237,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q15602",
+"capital": false,
+"slug": "cornella-de-llobregat",
+"lat": 41.355,
+"lon": 2.071111111,
+"area": 6.99,
+"elev": 27.0,
+"web": "https://www.cornella.cat/",
+"dens": 13195.565092989986,
+"sea": null,
+"unis": [],
+"d_madrid": 496,
+"d_sede": 294,
+"near": [
+[
+2,
+"L'Hospitalet de Llobregat"
+],
+[
+3,
+"Sant Boi de Llobregat"
+],
+[
+4,
+"El Prat de Llobregat"
+],
+[
+6,
+"Viladecans"
+],
+[
+9,
+"Barcelona"
+],
+[
+11,
+"Castelldefels"
+]
+],
+"alias": "Cornellá de Llobregat",
+"alias_lang": "catalán"
+},
+{
+"name": "El Ejido",
+"pop": 91440,
+"year": "2025",
+"prov": "Almería",
+"ccaa": "Andalucía",
+"wd": "Q493933",
+"capital": false,
+"slug": "el-ejido",
+"lat": 36.783055555,
+"lon": -2.816666666,
+"area": 227.0,
+"elev": 80.0,
+"web": "http://www.elejido.es",
+"dens": 402.8193832599119,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 411,
+"d_sede": 368,
+"near": [
+[
+18,
+"Roquetas de Mar"
+],
+[
+32,
+"Almería"
+],
+[
+63,
+"Motril"
+],
+[
+82,
+"Granada"
+],
+[
+114,
+"Vélez-Málaga"
+],
+[
+131,
+"Rincón de la Victoria"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Torrente",
+"pop": 90928,
+"year": "2025",
+"prov": "Valencia",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q161945",
+"capital": false,
+"slug": "torrente",
+"lat": 39.4365348,
+"lon": -0.4679001,
+"area": 69.26,
+"elev": 66.0,
+"web": "https://torrent.es/",
+"dens": 1312.850129945134,
+"sea": null,
+"unis": [],
+"d_madrid": 297,
+"d_sede": 9,
+"near": [
+[
+8,
+"Paterna"
+],
+[
+9,
+"Valencia"
+],
+[
+32,
+"Sagunto"
+],
+[
+58,
+"Gandía"
+],
+[
+64,
+"Villarreal"
+],
+[
+71,
+"Castellón de la Plana"
+]
+],
+"alias": "Torrent",
+"alias_lang": "valenciano"
+},
+{
+"name": "Chiclana de la Frontera",
+"pop": 90864,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"wd": "Q277302",
+"capital": false,
+"slug": "chiclana-de-la-frontera",
+"lat": 36.416666666,
+"lon": -6.15,
+"area": 205.45,
+"elev": 11.0,
+"web": "http://www.chiclana.es/",
+"dens": 442.26819177415433,
+"sea": "el Atlántico",
+"unis": [],
+"d_madrid": 493,
+"d_sede": 610,
+"near": [
+[
+7,
+"San Fernando"
+],
+[
+19,
+"Cádiz"
+],
+[
+22,
+"El Puerto de Santa María"
+],
+[
+32,
+"Jerez de la Frontera"
+],
+[
+44,
+"Sanlúcar de Barrameda"
+],
+[
+70,
+"Algeciras"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "El Puerto de Santa María",
+"pop": 89983,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"wd": "Q203040",
+"capital": false,
+"slug": "el-puerto-de-santa-maria",
+"lat": 36.601468,
+"lon": -6.2381494,
+"area": 159.0,
+"elev": 0.0,
+"web": "http://www.elpuertodesantamaria.es",
+"dens": 565.930817610063,
+"sea": null,
+"unis": [],
+"d_madrid": 478,
+"d_sede": 604,
+"near": [
+[
+9,
+"Cádiz"
+],
+[
+15,
+"Jerez de la Frontera"
+],
+[
+15,
+"San Fernando"
+],
+[
+22,
+"Chiclana de la Frontera"
+],
+[
+22,
+"Sanlúcar de Barrameda"
+],
+[
+76,
+"Utrera"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Pozuelo de Alarcón",
+"pop": 89770,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q639422",
+"capital": false,
+"slug": "pozuelo-de-alarcon",
+"lat": 40.440833333,
+"lon": -3.814722222,
+"area": 43.2,
+"elev": 690.0,
+"web": "http://www.pozuelodealarcon.org/",
+"dens": 2078.009259259259,
+"sea": null,
+"unis": [
+"Universidad Francisco de Vitoria"
+],
+"d_madrid": 10,
+"d_sede": 311,
+"near": [
+[
+6,
+"Boadilla del Monte"
+],
+[
+6,
+"Majadahonda"
+],
+[
+8,
+"Las Rozas de Madrid"
+],
+[
+10,
+"Alcorcón"
+],
+[
+10,
+"Madrid"
+],
+[
+13,
+"Leganés"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Arona",
+"pop": 87793,
+"year": "2025",
+"prov": "Santa Cruz de Tenerife",
+"ccaa": "Canarias",
+"wd": "Q698246",
+"capital": false,
+"slug": "arona",
+"lat": 28.0996248,
+"lon": -16.6809103,
+"area": 81.79,
+"elev": 630.0,
+"web": "http://www.arona.org",
+"dens": 1073.3952805966499,
+"sea": "el Atlántico",
+"unis": [],
+"d_madrid": 1812,
+"d_sede": 1962,
+"near": [
+[
+4,
+"Adeje"
+],
+[
+10,
+"Granadilla de Abona"
+],
+[
+56,
+"San Cristóbal de La Laguna"
+],
+[
+59,
+"Santa Cruz de Tenerife"
+],
+[
+111,
+"San Bartolomé de Tirajana"
+],
+[
+114,
+"Santa Lucía de Tirajana"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Toledo",
+"pop": 87216,
+"year": "2025",
+"prov": "Toledo",
+"ccaa": "Castilla-La Mancha",
+"wd": "Q5836",
+"capital": true,
+"slug": "toledo",
+"lat": 39.866666666,
+"lon": -4.033333333,
+"area": 232.1,
+"elev": 523.0,
+"web": "https://www.toledo.es",
+"dens": 375.7690650581646,
+"sea": null,
+"unis": [],
+"d_madrid": 67,
+"d_sede": 315,
+"near": [
+[
+41,
+"Aranjuez"
+],
+[
+47,
+"Parla"
+],
+[
+47,
+"Valdemoro"
+],
+[
+50,
+"Fuenlabrada"
+],
+[
+50,
+"Pinto"
+],
+[
+54,
+"Móstoles"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Melilla",
+"pop": 86780,
+"year": "2025",
+"prov": "Melilla",
+"ccaa": "Melilla",
+"wd": "Q5831",
+"capital": true,
+"slug": "melilla",
+"lat": 35.2825,
+"lon": -2.9475,
+"area": 12.338,
+"elev": 30.0,
+"web": "https://www.melilla.es/",
+"dens": 7033.554871129843,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 575,
+"d_sede": 519,
+"near": [
+[
+167,
+"El Ejido"
+],
+[
+169,
+"Roquetas de Mar"
+],
+[
+171,
+"Motril"
+],
+[
+179,
+"Almería"
+],
+[
+196,
+"Vélez-Málaga"
+],
+[
+199,
+"Rincón de la Victoria"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Vélez-Málaga",
+"pop": 86048,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"wd": "Q492741",
+"capital": false,
+"slug": "velez-malaga",
+"lat": 36.7821366,
+"lon": -4.0992542,
+"area": 158.0,
+"elev": 60.0,
+"web": "https://www.velezmalaga.es",
+"dens": 544.6075949367089,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 406,
+"d_sede": 442,
+"near": [
+[
+18,
+"Rincón de la Victoria"
+],
+[
+29,
+"Málaga"
+],
+[
+40,
+"Torremolinos"
+],
+[
+45,
+"Benalmádena"
+],
+[
+52,
+"Mijas"
+],
+[
+52,
+"Motril"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Valdemoro",
+"pop": 85972,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q840373",
+"capital": false,
+"slug": "valdemoro",
+"lat": 40.190833333,
+"lon": -3.674166666,
+"area": 64.2,
+"elev": 615.0,
+"web": "https://www.valdemoro.es/",
+"dens": 1339.1277258566977,
+"sea": null,
+"unis": [],
+"d_madrid": 25,
+"d_sede": 291,
+"near": [
+[
+6,
+"Pinto"
+],
+[
+10,
+"Parla"
+],
+[
+13,
+"Getafe"
+],
+[
+15,
+"Fuenlabrada"
+],
+[
+17,
+"Leganés"
+],
+[
+19,
+"Aranjuez"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Sant Boi de Llobregat",
+"pop": 85610,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q15635",
+"capital": false,
+"slug": "sant-boi-de-llobregat",
+"lat": 41.345833333,
+"lon": 2.041666666,
+"area": 21.5,
+"elev": 30.0,
+"web": "https://www.santboi.cat/",
+"dens": 3981.860465116279,
+"sea": null,
+"unis": [],
+"d_madrid": 494,
+"d_sede": 292,
+"near": [
+[
+3,
+"Cornellà de Llobregat"
+],
+[
+4,
+"Viladecans"
+],
+[
+5,
+"El Prat de Llobregat"
+],
+[
+5,
+"L'Hospitalet de Llobregat"
+],
+[
+9,
+"Castelldefels"
+],
+[
+12,
+"Barcelona"
+]
+],
+"alias": "San Baudilio de Llobregat",
+"alias_lang": "catalán"
+},
+{
+"name": "Fuengirola",
+"pop": 85211,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"wd": "Q492735",
+"capital": false,
+"slug": "fuengirola",
+"lat": 36.541666666,
+"lon": -4.625,
+"area": 10.37,
+"elev": 6.0,
+"web": "http://www.fuengirola.es",
+"dens": 8217.068466730956,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 438,
+"d_sede": 495,
+"near": [
+[
+6,
+"Mijas"
+],
+[
+9,
+"Benalmádena"
+],
+[
+14,
+"Torremolinos"
+],
+[
+23,
+"Marbella"
+],
+[
+27,
+"Málaga"
+],
+[
+36,
+"Rincón de la Victoria"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Orihuela",
+"pop": 84560,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q487786",
+"capital": false,
+"slug": "orihuela",
+"lat": 38.085555555,
+"lon": -0.946944444,
+"area": 365.44,
+"elev": 23.0,
+"web": "http://www.orihuela.es",
+"dens": 231.3922942206655,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 351,
+"d_sede": 163,
+"near": [
+[
+20,
+"Murcia"
+],
+[
+24,
+"Molina de Segura"
+],
+[
+26,
+"Torrevieja"
+],
+[
+30,
+"Q10509"
+],
+[
+46,
+"Elda"
+],
+[
+50,
+"Alicante"
+]
+],
+"alias": "Oriola",
+"alias_lang": "valenciano"
+},
+{
+"name": "Talavera de la Reina",
+"pop": 83803,
+"year": "2025",
+"prov": "Toledo",
+"ccaa": "Castilla-La Mancha",
+"wd": "Q181359",
+"capital": false,
+"slug": "talavera-de-la-reina",
+"lat": 39.966666666,
+"lon": -4.833333333,
+"area": 157.0,
+"elev": 373.0,
+"web": "https://talavera.es/",
+"dens": 533.7770700636943,
+"sea": null,
+"unis": [],
+"d_madrid": 108,
+"d_sede": 384,
+"near": [
+[
+69,
+"Toledo"
+],
+[
+77,
+"Ávila"
+],
+[
+92,
+"Móstoles"
+],
+[
+95,
+"Alcorcón"
+],
+[
+95,
+"Boadilla del Monte"
+],
+[
+95,
+"Fuenlabrada"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Ceuta",
+"pop": 83595,
+"year": "2025",
+"prov": "Ceuta",
+"ccaa": "Ceuta",
+"wd": "Q5823",
+"capital": true,
+"slug": "ceuta",
+"lat": 35.886667,
+"lon": -5.3,
+"area": 18.5,
+"elev": 10.0,
+"web": "https://www.ceuta.es/",
+"dens": 4518.648648648648,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 523,
+"d_sede": 589,
+"near": [
+[
+30,
+"Algeciras"
+],
+[
+31,
+"La Línea de la Concepción"
+],
+[
+61,
+"Estepona"
+],
+[
+79,
+"Marbella"
+],
+[
+95,
+"Fuengirola"
+],
+[
+96,
+"Chiclana de la Frontera"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Pontevedra",
+"pop": 83316,
+"year": "2025",
+"prov": "Pontevedra",
+"ccaa": "Galicia",
+"wd": "Q12411",
+"capital": true,
+"slug": "pontevedra",
+"lat": 42.433611111,
+"lon": -8.6475,
+"area": 118.0,
+"elev": 24.0,
+"web": "https://pontevedra.gal/",
+"dens": 706.0677966101695,
+"sea": "el Atlántico",
+"unis": [
+"Universidad de Vigo"
+],
+"d_madrid": 469,
+"d_sede": 766,
+"near": [
+[
+23,
+"Vigo"
+],
+[
+51,
+"Santiago de Compostela"
+],
+[
+65,
+"Ourense"
+],
+[
+106,
+"A Coruña"
+],
+[
+110,
+"Lugo"
+],
+[
+122,
+"Ferrol"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Gandía",
+"pop": 83135,
+"year": "2025",
+"prov": "Valencia",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q33532",
+"capital": false,
+"slug": "gandia",
+"lat": 38.966666666,
+"lon": -0.182222222,
+"area": 60.8,
+"elev": 22.0,
+"web": "http://www.gandia.es",
+"dens": 1367.3519736842106,
+"sea": null,
+"unis": [],
+"d_madrid": 342,
+"d_sede": 61,
+"near": [
+[
+39,
+"Alcoy"
+],
+[
+48,
+"Benidorm"
+],
+[
+58,
+"Torrente"
+],
+[
+58,
+"Valencia"
+],
+[
+64,
+"Paterna"
+],
+[
+70,
+"San Vicente del Raspeig"
+]
+],
+"alias": "Gandia",
+"alias_lang": "valenciano"
+},
+{
+"name": "Rubí",
+"pop": 82823,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q13934",
+"capital": false,
+"slug": "rubi",
+"lat": 41.493333333,
+"lon": 2.0325,
+"area": 32.3,
+"elev": 123.0,
+"web": "https://rubi.cat",
+"dens": 2564.1795665634677,
+"sea": null,
+"unis": [],
+"d_madrid": 496,
+"d_sede": 303,
+"near": [
+[
+5,
+"Sant Cugat del Vallès"
+],
+[
+8,
+"Terrassa"
+],
+[
+9,
+"Sabadell"
+],
+[
+9,
+"Cerdanyola del Vallès"
+],
+[
+16,
+"Cornellà de Llobregat"
+],
+[
+16,
+"L'Hospitalet de Llobregat"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Manresa",
+"pop": 80974,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q16697",
+"capital": false,
+"slug": "manresa",
+"lat": 41.726388888,
+"lon": 1.829166666,
+"area": 41.6,
+"elev": 238.0,
+"web": "https://manresa.cat",
+"dens": 1946.4903846153845,
+"sea": null,
+"unis": [],
+"d_madrid": 486,
+"d_sede": 311,
+"near": [
+[
+24,
+"Terrassa"
+],
+[
+30,
+"Sabadell"
+],
+[
+31,
+"Rubí"
+],
+[
+35,
+"Sant Cugat del Vallès"
+],
+[
+37,
+"Cerdanyola del Vallès"
+],
+[
+38,
+"Mollet del Vallès"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Coslada",
+"pop": 80512,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q164197",
+"capital": false,
+"slug": "coslada",
+"lat": 40.426111111,
+"lon": -3.565,
+"area": 12.1,
+"elev": 621.0,
+"web": "https://coslada.es/",
+"dens": 6653.884297520662,
+"sea": null,
+"unis": [],
+"d_madrid": 12,
+"d_sede": 290,
+"near": [
+[
+7,
+"Torrejón de Ardoz"
+],
+[
+10,
+"Rivas-Vaciamadrid"
+],
+[
+12,
+"Madrid"
+],
+[
+13,
+"Alcobendas"
+],
+[
+14,
+"San Sebastián de los Reyes"
+],
+[
+18,
+"Alcalá de Henares"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Estepona",
+"pop": 79621,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"wd": "Q492748",
+"capital": false,
+"slug": "estepona",
+"lat": 36.424444444,
+"lon": -5.149444444,
+"area": 137.0,
+"elev": 69.0,
+"web": "http://www.estepona.es/",
+"dens": 581.1751824817518,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 461,
+"d_sede": 539,
+"near": [
+[
+26,
+"Marbella"
+],
+[
+34,
+"La Línea de la Concepción"
+],
+[
+43,
+"Algeciras"
+],
+[
+49,
+"Fuengirola"
+],
+[
+50,
+"Mijas"
+],
+[
+57,
+"Benalmádena"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Santa Lucía de Tirajana",
+"pop": 78584,
+"year": "2025",
+"prov": "Las Palmas",
+"ccaa": "Canarias",
+"wd": "Q738674",
+"capital": false,
+"slug": "santa-lucia-de-tirajana",
+"lat": 27.9120932,
+"lon": -15.5406889,
+"area": 61.56,
+"elev": 680.0,
+"web": "http://www.santaluciagc.com/",
+"dens": 1276.5432098765432,
+"sea": "el Atlántico",
+"unis": [],
+"d_madrid": 1763,
+"d_sede": 1898,
+"near": [
+[
+3,
+"San Bartolomé de Tirajana"
+],
+[
+16,
+"Telde"
+],
+[
+26,
+"Las Palmas de Gran Canaria"
+],
+[
+93,
+"Santa Cruz de Tenerife"
+],
+[
+99,
+"San Cristóbal de La Laguna"
+],
+[
+105,
+"Granadilla de Abona"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Molina de Segura",
+"pop": 78458,
+"year": "2025",
+"prov": "Murcia",
+"ccaa": "Región de Murcia",
+"wd": "Q917883",
+"capital": false,
+"slug": "molina-de-segura",
+"lat": 38.054766666,
+"lon": -1.213111111,
+"area": 169.5,
+"elev": 125.0,
+"web": "http://www.molinadesegura.es/",
+"dens": 462.87905604719765,
+"sea": null,
+"unis": [],
+"d_madrid": 339,
+"d_sede": 175,
+"near": [
+[
+11,
+"Murcia"
+],
+[
+24,
+"Orihuela"
+],
+[
+47,
+"Torrevieja"
+],
+[
+51,
+"Q10509"
+],
+[
+54,
+"Cartagena"
+],
+[
+59,
+"Lorca"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Benalmádena",
+"pop": 78338,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"wd": "Q488869",
+"capital": false,
+"slug": "benalmadena",
+"lat": 36.5968975,
+"lon": -4.553502311,
+"area": 27.2,
+"elev": 280.0,
+"web": "http://www.benalmadena.es",
+"dens": 2880.073529411765,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 431,
+"d_sede": 486,
+"near": [
+[
+6,
+"Torremolinos"
+],
+[
+7,
+"Mijas"
+],
+[
+9,
+"Fuengirola"
+],
+[
+18,
+"Málaga"
+],
+[
+28,
+"Rincón de la Victoria"
+],
+[
+31,
+"Marbella"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Alcalá de Guadaíra",
+"pop": 77474,
+"year": "2025",
+"prov": "Sevilla",
+"ccaa": "Andalucía",
+"wd": "Q494781",
+"capital": false,
+"slug": "alcala-de-guadaira",
+"lat": 37.333333333,
+"lon": -5.85,
+"area": 284.61,
+"elev": 46.0,
+"web": "http://www.alcaladeguadaira.es/",
+"dens": 272.21109588559784,
+"sea": null,
+"unis": [],
+"d_madrid": 390,
+"d_sede": 533,
+"near": [
+[
+8,
+"Dos Hermanas"
+],
+[
+14,
+"Sevilla"
+],
+[
+18,
+"Utrera"
+],
+[
+74,
+"Jerez de la Frontera"
+],
+[
+76,
+"Sanlúcar de Barrameda"
+],
+[
+88,
+"El Puerto de Santa María"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Palencia",
+"pop": 77466,
+"year": "2025",
+"prov": "Palencia",
+"ccaa": "Castilla y León",
+"wd": "Q8378",
+"capital": true,
+"slug": "palencia",
+"lat": 42.016666666,
+"lon": -4.533333333,
+"area": 94.71,
+"elev": 749.0,
+"web": "http://www.aytopalencia.es",
+"dens": 817.9284130503643,
+"sea": null,
+"unis": [],
+"d_madrid": 191,
+"d_sede": 448,
+"near": [
+[
+44,
+"Valladolid"
+],
+[
+78,
+"Burgos"
+],
+[
+107,
+"León"
+],
+[
+116,
+"Zamora"
+],
+[
+124,
+"Segovia"
+],
+[
+150,
+"Salamanca"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Benidorm",
+"pop": 77327,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q487981",
+"capital": false,
+"slug": "benidorm",
+"lat": 38.534166666,
+"lon": -0.131388888,
+"area": 38.51,
+"elev": 15.0,
+"web": "https://benidorm.org/",
+"dens": 2007.9719553362763,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 371,
+"d_sede": 108,
+"near": [
+[
+35,
+"Alcoy"
+],
+[
+37,
+"Alicante"
+],
+[
+38,
+"San Vicente del Raspeig"
+],
+[
+48,
+"Gandía"
+],
+[
+58,
+"Elda"
+],
+[
+58,
+"Q10509"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Ciudad Real",
+"pop": 76217,
+"year": "2025",
+"prov": "Ciudad Real",
+"ccaa": "Castilla-La Mancha",
+"wd": "Q15093",
+"capital": true,
+"slug": "ciudad-real",
+"lat": 38.983333333,
+"lon": -3.916666666,
+"area": 285.0,
+"elev": 628.0,
+"web": "https://ciudadreal.es",
+"dens": 267.4280701754386,
+"sea": null,
+"unis": [
+"Universidad de Castilla-La Mancha"
+],
+"d_madrid": 160,
+"d_sede": 309,
+"near": [
+[
+99,
+"Toledo"
+],
+[
+101,
+"Linares"
+],
+[
+120,
+"Aranjuez"
+],
+[
+135,
+"Jaén"
+],
+[
+135,
+"Talavera de la Reina"
+],
+[
+136,
+"Valdemoro"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Paterna",
+"pop": 76019,
+"year": "2025",
+"prov": "Valencia",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q23042",
+"capital": false,
+"slug": "paterna",
+"lat": 39.502777777,
+"lon": -0.440555555,
+"area": 44.0,
+"elev": 70.0,
+"web": "http://www.paterna.es/ca/",
+"dens": 1727.7045454545455,
+"sea": null,
+"unis": [],
+"d_madrid": 296,
+"d_sede": 5,
+"near": [
+[
+7,
+"Valencia"
+],
+[
+8,
+"Torrente"
+],
+[
+24,
+"Sagunto"
+],
+[
+56,
+"Villarreal"
+],
+[
+64,
+"Castellón de la Plana"
+],
+[
+64,
+"Gandía"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Getxo",
+"pop": 75752,
+"year": "2025",
+"prov": "Bizkaia",
+"ccaa": "País Vasco",
+"wd": "Q492420",
+"capital": false,
+"slug": "getxo",
+"lat": 43.344166666,
+"lon": -3.006388888,
+"area": 11.89,
+"elev": 50.0,
+"web": "http://www.getxo.net",
+"dens": 6371.068124474348,
+"sea": "el Cantábrico",
+"unis": [],
+"d_madrid": 331,
+"d_sede": 481,
+"near": [
+[
+5,
+"Barakaldo"
+],
+[
+11,
+"Bilbao"
+],
+[
+62,
+"Vitoria-Gasteiz"
+],
+[
+66,
+"Santander"
+],
+[
+83,
+"Donostia / San Sebastián"
+],
+[
+84,
+"Torrelavega"
+]
+],
+"alias": "Guecho",
+"alias_lang": "euskera"
+},
+{
+"name": "Avilés",
+"pop": 75517,
+"year": "2025",
+"prov": "Asturias",
+"ccaa": "Asturias",
+"wd": "Q14649",
+"capital": false,
+"slug": "aviles",
+"lat": 43.556111111,
+"lon": -5.922222222,
+"area": 26.72,
+"elev": 139.0,
+"web": "http://www.aviles.es/",
+"dens": 2826.23502994012,
+"sea": "el Cantábrico",
+"unis": [],
+"d_madrid": 394,
+"d_sede": 645,
+"near": [
+[
+20,
+"Gijón"
+],
+[
+22,
+"Oviedo"
+],
+[
+28,
+"Siero"
+],
+[
+110,
+"León"
+],
+[
+125,
+"Ponferrada"
+],
+[
+146,
+"Lugo"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Majadahonda",
+"pop": 73625,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q427505",
+"capital": false,
+"slug": "majadahonda",
+"lat": 40.472777777,
+"lon": -3.872222222,
+"area": 38.48,
+"elev": 743.0,
+"web": "https://www.majadahonda.org/",
+"dens": 1913.331600831601,
+"sea": null,
+"unis": [],
+"d_madrid": 16,
+"d_sede": 316,
+"near": [
+[
+2,
+"Las Rozas de Madrid"
+],
+[
+6,
+"Pozuelo de Alarcón"
+],
+[
+7,
+"Boadilla del Monte"
+],
+[
+14,
+"Alcorcón"
+],
+[
+16,
+"Madrid"
+],
+[
+16,
+"Móstoles"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Sagunto",
+"pop": 73031,
+"year": "2025",
+"prov": "Valencia",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q47483",
+"capital": false,
+"slug": "sagunto",
+"lat": 39.68,
+"lon": -0.278333333,
+"area": 132.0,
+"elev": 49.0,
+"web": "https://www.sagunt.es",
+"dens": 553.2651515151515,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 303,
+"d_sede": 23,
+"near": [
+[
+24,
+"Paterna"
+],
+[
+25,
+"Valencia"
+],
+[
+32,
+"Torrente"
+],
+[
+32,
+"Villarreal"
+],
+[
+40,
+"Castellón de la Plana"
+],
+[
+80,
+"Gandía"
+]
+],
+"alias": "Sagunt",
+"alias_lang": "valenciano"
+},
+{
+"name": "Vilanova i la Geltrú",
+"pop": 71641,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q15553",
+"capital": false,
+"slug": "vilanova-i-la-geltru",
+"lat": 41.224277,
+"lon": 1.725905,
+"area": 34.0,
+"elev": 22.0,
+"web": "http://www.vilanova.cat/",
+"dens": 2107.0882352941176,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 466,
+"d_sede": 263,
+"near": [
+[
+22,
+"Castelldefels"
+],
+[
+27,
+"Viladecans"
+],
+[
+30,
+"Sant Boi de Llobregat"
+],
+[
+32,
+"Cornellà de Llobregat"
+],
+[
+33,
+"El Prat de Llobregat"
+],
+[
+35,
+"L'Hospitalet de Llobregat"
+]
+],
+"alias": "Villanueva y Geltrú",
+"alias_lang": "catalán"
+},
+{
+"name": "Torremolinos",
+"pop": 71329,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"wd": "Q492737",
+"capital": false,
+"slug": "torremolinos",
+"lat": 36.624537,
+"lon": -4.4996349,
+"area": 20.0,
+"elev": 49.0,
+"web": "http://www.torremolinos.es",
+"dens": 3566.45,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 427,
+"d_sede": 480,
+"near": [
+[
+6,
+"Benalmádena"
+],
+[
+13,
+"Mijas"
+],
+[
+13,
+"Málaga"
+],
+[
+14,
+"Fuengirola"
+],
+[
+22,
+"Rincón de la Victoria"
+],
+[
+37,
+"Marbella"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Arrecife",
+"pop": 70811,
+"year": "2025",
+"prov": "Las Palmas",
+"ccaa": "Canarias",
+"wd": "Q647543",
+"capital": false,
+"slug": "arrecife",
+"lat": 28.9625,
+"lon": -13.550555555,
+"area": 22.72,
+"elev": 20.0,
+"web": "http://www.arrecife.es/",
+"dens": 3116.681338028169,
+"sea": "el Atlántico",
+"unis": [],
+"d_madrid": 1557,
+"d_sede": 1680,
+"near": [
+[
+206,
+"Las Palmas de Gran Canaria"
+],
+[
+212,
+"Telde"
+],
+[
+227,
+"Santa Lucía de Tirajana"
+],
+[
+229,
+"San Bartolomé de Tirajana"
+],
+[
+269,
+"Santa Cruz de Tenerife"
+],
+[
+275,
+"San Cristóbal de La Laguna"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Castelldefels",
+"pop": 70057,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q15597",
+"capital": false,
+"slug": "castelldefels",
+"lat": 41.28,
+"lon": 1.976666666,
+"area": 12.9,
+"elev": 3.0,
+"web": "http://www.castelldefels.cat/",
+"dens": 5430.775193798449,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 487,
+"d_sede": 283,
+"near": [
+[
+5,
+"Viladecans"
+],
+[
+9,
+"Sant Boi de Llobregat"
+],
+[
+11,
+"Cornellà de Llobregat"
+],
+[
+11,
+"El Prat de Llobregat"
+],
+[
+13,
+"L'Hospitalet de Llobregat"
+],
+[
+20,
+"Barcelona"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Sanlúcar de Barrameda",
+"pop": 70012,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"wd": "Q210887",
+"capital": false,
+"slug": "sanlucar-de-barrameda",
+"lat": 36.778888888,
+"lon": -6.353888888,
+"area": 170.93,
+"elev": 30.0,
+"web": "http://www.aytosanlucar.org/",
+"dens": 409.59457087696717,
+"sea": "el Atlántico",
+"unis": [],
+"d_madrid": 465,
+"d_sede": 602,
+"near": [
+[
+22,
+"El Puerto de Santa María"
+],
+[
+23,
+"Jerez de la Frontera"
+],
+[
+28,
+"Cádiz"
+],
+[
+37,
+"San Fernando"
+],
+[
+44,
+"Chiclana de la Frontera"
+],
+[
+68,
+"Dos Hermanas"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Viladecans",
+"pop": 67587,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q15652",
+"capital": false,
+"slug": "viladecans",
+"lat": 41.315833333,
+"lon": 2.019444444,
+"area": 20.4,
+"elev": 18.0,
+"web": "http://www.viladecans.cat",
+"dens": 3313.088235294118,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 491,
+"d_sede": 288,
+"near": [
+[
+4,
+"Sant Boi de Llobregat"
+],
+[
+5,
+"Castelldefels"
+],
+[
+6,
+"Cornellà de Llobregat"
+],
+[
+6,
+"El Prat de Llobregat"
+],
+[
+8,
+"L'Hospitalet de Llobregat"
+],
+[
+15,
+"Barcelona"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Collado Villalba",
+"pop": 67274,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q735759",
+"capital": false,
+"slug": "collado-villalba",
+"lat": 40.645277777,
+"lon": -3.991388888,
+"area": 26.5,
+"elev": 903.0,
+"web": "http://www.ayto-colladovillalba.org",
+"dens": 2538.6415094339623,
+"sea": null,
+"unis": [],
+"d_madrid": 35,
+"d_sede": 332,
+"near": [
+[
+19,
+"Colmenar Viejo"
+],
+[
+20,
+"Las Rozas de Madrid"
+],
+[
+22,
+"Majadahonda"
+],
+[
+24,
+"Tres Cantos"
+],
+[
+27,
+"Pozuelo de Alarcón"
+],
+[
+28,
+"Boadilla del Monte"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Boadilla del Monte",
+"pop": 66349,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q1641013",
+"capital": false,
+"slug": "boadilla-del-monte",
+"lat": 40.406944444,
+"lon": -3.875,
+"area": 47.24,
+"elev": 689.0,
+"web": "https://www.ayuntamientoboadilladelmonte.org/",
+"dens": 1404.5088907705333,
+"sea": null,
+"unis": [],
+"d_madrid": 15,
+"d_sede": 314,
+"near": [
+[
+6,
+"Pozuelo de Alarcón"
+],
+[
+7,
+"Majadahonda"
+],
+[
+8,
+"Alcorcón"
+],
+[
+8,
+"Móstoles"
+],
+[
+9,
+"Las Rozas de Madrid"
+],
+[
+13,
+"Leganés"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "El Prat de Llobregat",
+"pop": 66338,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q15619",
+"capital": false,
+"slug": "el-prat-de-llobregat",
+"lat": 41.3246333,
+"lon": 2.0952568,
+"area": 32.23,
+"elev": 8.0,
+"web": "http://www.elprat.cat",
+"dens": 2058.2686937635744,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 498,
+"d_sede": 293,
+"near": [
+[
+4,
+"Cornellà de Llobregat"
+],
+[
+4,
+"L'Hospitalet de Llobregat"
+],
+[
+5,
+"Sant Boi de Llobregat"
+],
+[
+6,
+"Viladecans"
+],
+[
+9,
+"Barcelona"
+],
+[
+11,
+"Castelldefels"
+]
+],
+"alias": "El Prat de Llobregat",
+"alias_lang": "catalán"
+},
+{
+"name": "Granollers",
+"pop": 65341,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q15420",
+"capital": false,
+"slug": "granollers",
+"lat": 41.608333,
+"lon": 2.288889,
+"area": 14.9,
+"elev": 145.0,
+"web": "http://www.granollers.cat",
+"dens": 4385.302013422819,
+"sea": null,
+"unis": [],
+"d_madrid": 520,
+"d_sede": 327,
+"near": [
+[
+10,
+"Mollet del Vallès"
+],
+[
+16,
+"Mataró"
+],
+[
+16,
+"Sabadell"
+],
+[
+18,
+"Santa Coloma de Gramenet"
+],
+[
+18,
+"Cerdanyola del Vallès"
+],
+[
+20,
+"Badalona"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "La Línea de la Concepción",
+"pop": 64499,
+"year": "2025",
+"prov": "Cádiz",
+"ccaa": "Andalucía",
+"wd": "Q13148",
+"capital": false,
+"slug": "la-linea-de-la-concepcion",
+"lat": 36.161111111,
+"lon": -5.348611111,
+"area": 26.1,
+"elev": 5.0,
+"web": "http://www.lalinea.es/",
+"dens": 2471.2260536398467,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 495,
+"d_sede": 571,
+"near": [
+[
+10,
+"Algeciras"
+],
+[
+31,
+"Ceuta"
+],
+[
+34,
+"Estepona"
+],
+[
+57,
+"Marbella"
+],
+[
+77,
+"Chiclana de la Frontera"
+],
+[
+77,
+"Fuengirola"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Ferrol",
+"pop": 64367,
+"year": "2025",
+"prov": "A Coruña",
+"ccaa": "Galicia",
+"wd": "Q485329",
+"capital": false,
+"slug": "ferrol",
+"lat": 43.484444444,
+"lon": -8.232777777,
+"area": 82.7,
+"elev": 0.0,
+"web": "https://www.ferrol.gal/",
+"dens": 778.3192261185005,
+"sea": "el Atlántico",
+"unis": [
+"Universidad de La Coruña"
+],
+"d_madrid": 506,
+"d_sede": 790,
+"near": [
+[
+18,
+"A Coruña"
+],
+[
+71,
+"Santiago de Compostela"
+],
+[
+76,
+"Lugo"
+],
+[
+122,
+"Pontevedra"
+],
+[
+131,
+"Ourense"
+],
+[
+145,
+"Vigo"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Irun",
+"pop": 63835,
+"year": "2025",
+"prov": "Gipuzkoa",
+"ccaa": "País Vasco",
+"wd": "Q200201",
+"capital": false,
+"slug": "irun",
+"lat": 43.337806,
+"lon": -1.788806,
+"area": 42.8,
+"elev": 20.0,
+"web": "http://www.irun.org/",
+"dens": 1491.4719626168226,
+"sea": null,
+"unis": [],
+"d_madrid": 361,
+"d_sede": 444,
+"near": [
+[
+16,
+"Donostia / San Sebastián"
+],
+[
+59,
+"Pamplona"
+],
+[
+90,
+"Vitoria-Gasteiz"
+],
+[
+93,
+"Bilbao"
+],
+[
+97,
+"Barakaldo"
+],
+[
+98,
+"Getxo"
+]
+],
+"alias": "Irún",
+"alias_lang": "euskera"
+},
+{
+"name": "Ponferrada",
+"pop": 63186,
+"year": "2025",
+"prov": "León",
+"ccaa": "Castilla y León",
+"wd": "Q12164",
+"capital": false,
+"slug": "ponferrada",
+"lat": 42.546111111,
+"lon": -6.590833333,
+"area": 283.17,
+"elev": 512.0,
+"web": "http://www.ponferrada.org/",
+"dens": 223.13804428435213,
+"sea": null,
+"unis": [],
+"d_madrid": 337,
+"d_sede": 621,
+"near": [
+[
+84,
+"León"
+],
+[
+94,
+"Lugo"
+],
+[
+107,
+"Ourense"
+],
+[
+109,
+"Oviedo"
+],
+[
+121,
+"Siero"
+],
+[
+125,
+"Avilés"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Aranjuez",
+"pop": 63040,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q486792",
+"capital": false,
+"slug": "aranjuez",
+"lat": 40.033333333,
+"lon": -3.602777777,
+"area": 201.11,
+"elev": 494.0,
+"web": "http://www.aranjuez.es",
+"dens": 313.4602953607478,
+"sea": null,
+"unis": [],
+"d_madrid": 44,
+"d_sede": 281,
+"near": [
+[
+19,
+"Valdemoro"
+],
+[
+25,
+"Pinto"
+],
+[
+27,
+"Parla"
+],
+[
+31,
+"Getafe"
+],
+[
+32,
+"Fuenlabrada"
+],
+[
+33,
+"Arganda del Rey"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Alcoy",
+"pop": 61468,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q494777",
+"capital": false,
+"slug": "alcoy",
+"lat": 38.698333333,
+"lon": -0.473611111,
+"area": 129.86,
+"elev": 561.0,
+"web": "http://www.alcoi.org",
+"dens": 473.3405205606037,
+"sea": null,
+"unis": [],
+"d_madrid": 336,
+"d_sede": 88,
+"near": [
+[
+34,
+"San Vicente del Raspeig"
+],
+[
+35,
+"Benidorm"
+],
+[
+37,
+"Elda"
+],
+[
+39,
+"Alicante"
+],
+[
+39,
+"Gandía"
+],
+[
+52,
+"Q10509"
+]
+],
+"alias": "Alcoi",
+"alias_lang": "valenciano"
+},
+{
+"name": "Arganda del Rey",
+"pop": 60419,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q497692",
+"capital": false,
+"slug": "arganda-del-rey",
+"lat": 40.299444444,
+"lon": -3.440833333,
+"area": 79.65,
+"elev": 618.0,
+"web": "http://www.ayto-arganda.es/",
+"dens": 758.5561833019459,
+"sea": null,
+"unis": [],
+"d_madrid": 26,
+"d_sede": 275,
+"near": [
+[
+8,
+"Rivas-Vaciamadrid"
+],
+[
+17,
+"Torrejón de Ardoz"
+],
+[
+18,
+"Coslada"
+],
+[
+21,
+"Alcalá de Henares"
+],
+[
+23,
+"Getafe"
+],
+[
+23,
+"Pinto"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "San Vicente del Raspeig",
+"pop": 60247,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q491667",
+"capital": false,
+"slug": "san-vicente-del-raspeig",
+"lat": 38.396388888,
+"lon": -0.525277777,
+"area": 40.55,
+"elev": 109.0,
+"web": "http://www.raspeig.es",
+"dens": 1485.7459926017264,
+"sea": null,
+"unis": [
+"Universidad de Alicante"
+],
+"d_madrid": 354,
+"d_sede": 122,
+"near": [
+[
+7,
+"Alicante"
+],
+[
+21,
+"Q10509"
+],
+[
+25,
+"Elda"
+],
+[
+34,
+"Alcoy"
+],
+[
+38,
+"Benidorm"
+],
+[
+49,
+"Torrevieja"
+]
+],
+"alias": "Sant Vicent del Raspeig",
+"alias_lang": "valenciano"
+},
+{
+"name": "Mérida",
+"pop": 60225,
+"year": "2025",
+"prov": "Badajoz",
+"ccaa": "Extremadura",
+"wd": "Q14323",
+"capital": false,
+"slug": "merida",
+"lat": 38.915833333,
+"lon": -6.333333333,
+"area": 865.6,
+"elev": 217.0,
+"web": "http://www.merida.es",
+"dens": 69.57601663585952,
+"sea": null,
+"unis": [],
+"d_madrid": 280,
+"d_sede": 516,
+"near": [
+[
+55,
+"Badajoz"
+],
+[
+62,
+"Cáceres"
+],
+[
+172,
+"Sevilla"
+],
+[
+174,
+"Talavera de la Reina"
+],
+[
+177,
+"Córdoba"
+],
+[
+181,
+"Alcalá de Guadaíra"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Motril",
+"pop": 59862,
+"year": "2025",
+"prov": "Granada",
+"ccaa": "Andalucía",
+"wd": "Q210093",
+"capital": false,
+"slug": "motril",
+"lat": 36.745277777,
+"lon": -3.520555555,
+"area": 109.77,
+"elev": 45.0,
+"web": "http://www.motril.es/",
+"dens": 545.3402569007926,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 409,
+"d_sede": 410,
+"near": [
+[
+48,
+"Granada"
+],
+[
+52,
+"Vélez-Málaga"
+],
+[
+63,
+"El Ejido"
+],
+[
+68,
+"Rincón de la Victoria"
+],
+[
+80,
+"Málaga"
+],
+[
+81,
+"Roquetas de Mar"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Zamora",
+"pop": 59815,
+"year": "2025",
+"prov": "Zamora",
+"ccaa": "Castilla y León",
+"wd": "Q15696",
+"capital": true,
+"slug": "zamora",
+"lat": 41.503333333,
+"lon": -5.755555555,
+"area": 149.28,
+"elev": 649.0,
+"web": "https://zamora.es/",
+"dens": 400.6899785637728,
+"sea": null,
+"unis": [],
+"d_madrid": 210,
+"d_sede": 506,
+"near": [
+[
+60,
+"Salamanca"
+],
+[
+87,
+"Valladolid"
+],
+[
+116,
+"Palencia"
+],
+[
+123,
+"León"
+],
+[
+130,
+"Ávila"
+],
+[
+135,
+"Ponferrada"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Ávila",
+"pop": 59107,
+"year": "2025",
+"prov": "Ávila",
+"ccaa": "Castilla y León",
+"wd": "Q15688",
+"capital": true,
+"slug": "avila",
+"lat": 40.654347222,
+"lon": -4.696222222,
+"area": 231.9,
+"elev": 1132.0,
+"web": "https://www.avila.es/",
+"dens": 254.88141440275982,
+"sea": null,
+"unis": [
+"Universidad Católica de Ávila"
+],
+"d_madrid": 88,
+"d_sede": 389,
+"near": [
+[
+59,
+"Collado Villalba"
+],
+[
+59,
+"Segovia"
+],
+[
+72,
+"Las Rozas de Madrid"
+],
+[
+72,
+"Majadahonda"
+],
+[
+75,
+"Boadilla del Monte"
+],
+[
+77,
+"Talavera de la Reina"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Granadilla de Abona",
+"pop": 58752,
+"year": "2025",
+"prov": "Santa Cruz de Tenerife",
+"ccaa": "Canarias",
+"wd": "Q943431",
+"capital": false,
+"slug": "granadilla-de-abona",
+"lat": 28.116667,
+"lon": -16.583333,
+"area": 162.4,
+"elev": 650.0,
+"web": "http://www.granadilladeabona.org",
+"dens": 361.7733990147783,
+"sea": "el Atlántico",
+"unis": [],
+"d_madrid": 1805,
+"d_sede": 1953,
+"near": [
+[
+10,
+"Arona"
+],
+[
+13,
+"Adeje"
+],
+[
+49,
+"San Cristóbal de La Laguna"
+],
+[
+51,
+"Santa Cruz de Tenerife"
+],
+[
+101,
+"San Bartolomé de Tirajana"
+],
+[
+105,
+"Santa Lucía de Tirajana"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Colmenar Viejo",
+"pop": 58730,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q55480",
+"capital": false,
+"slug": "colmenar-viejo",
+"lat": 40.6587901,
+"lon": -3.7663207,
+"area": 182.6,
+"elev": 800.0,
+"web": "http://www.colmenarviejo.com/",
+"dens": 321.631982475356,
+"sea": null,
+"unis": [],
+"d_madrid": 27,
+"d_sede": 315,
+"near": [
+[
+8,
+"Tres Cantos"
+],
+[
+17,
+"San Sebastián de los Reyes"
+],
+[
+18,
+"Alcobendas"
+],
+[
+19,
+"Collado Villalba"
+],
+[
+21,
+"Las Rozas de Madrid"
+],
+[
+23,
+"Majadahonda"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Cerdanyola del Vallès",
+"pop": 58528,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q13922",
+"capital": false,
+"slug": "cerdanyola-del-valles",
+"lat": 41.491944444,
+"lon": 2.138888888,
+"area": 30.6,
+"elev": 82.0,
+"web": "http://www.cerdanyola.cat",
+"dens": 1912.6797385620914,
+"sea": null,
+"unis": [
+"Universidad Autónoma de Barcelona"
+],
+"d_madrid": 505,
+"d_sede": 309,
+"near": [
+[
+5,
+"Sant Cugat del Vallès"
+],
+[
+7,
+"Sabadell"
+],
+[
+7,
+"Santa Coloma de Gramenet"
+],
+[
+8,
+"Mollet del Vallès"
+],
+[
+9,
+"Rubí"
+],
+[
+10,
+"Badalona"
+]
+],
+"alias": "Sardañola del Vallés",
+"alias_lang": "catalán"
+},
+{
+"name": "Pinto",
+"pop": 56651,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q909718",
+"capital": false,
+"slug": "pinto",
+"lat": 40.241111111,
+"lon": -3.699444444,
+"area": 62.7,
+"elev": 604.0,
+"web": "http://www.ayto-pinto.es/",
+"dens": 903.5247208931419,
+"sea": null,
+"unis": [],
+"d_madrid": 20,
+"d_sede": 295,
+"near": [
+[
+6,
+"Parla"
+],
+[
+6,
+"Valdemoro"
+],
+[
+7,
+"Getafe"
+],
+[
+10,
+"Fuenlabrada"
+],
+[
+11,
+"Leganés"
+],
+[
+16,
+"Alcorcón"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Linares",
+"pop": 55633,
+"year": "2025",
+"prov": "Jaén",
+"ccaa": "Andalucía",
+"wd": "Q281272",
+"capital": false,
+"slug": "linares",
+"lat": 38.1,
+"lon": -3.633333,
+"area": 197.5,
+"elev": 419.0,
+"web": "http://www.ciudaddelinares.es/",
+"dens": 281.6860759493671,
+"sea": null,
+"unis": [],
+"d_madrid": 258,
+"d_sede": 321,
+"near": [
+[
+39,
+"Jaén"
+],
+[
+101,
+"Ciudad Real"
+],
+[
+103,
+"Córdoba"
+],
+[
+103,
+"Granada"
+],
+[
+151,
+"Motril"
+],
+[
+152,
+"Vélez-Málaga"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Huesca",
+"pop": 55454,
+"year": "2025",
+"prov": "Huesca",
+"ccaa": "Aragón",
+"wd": "Q11967",
+"capital": true,
+"slug": "huesca",
+"lat": 42.1401,
+"lon": -0.408897222,
+"area": 161.043005,
+"elev": 488.0,
+"web": "http://www.huesca.es/",
+"dens": 344.342804581919,
+"sea": null,
+"unis": [],
+"d_madrid": 335,
+"d_sede": 295,
+"near": [
+[
+67,
+"Zaragoza"
+],
+[
+104,
+"Lleida"
+],
+[
+127,
+"Pamplona"
+],
+[
+167,
+"Reus"
+],
+[
+171,
+"Logroño"
+],
+[
+174,
+"Irun"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Eivissa",
+"pop": 55337,
+"year": "2025",
+"prov": "Islas Baleares",
+"ccaa": "Islas Baleares",
+"wd": "Q473914",
+"capital": false,
+"slug": "eivissa",
+"lat": 38.908888888,
+"lon": 1.432777777,
+"area": 11.14,
+"elev": 99.0,
+"web": "https://www.eivissa.es/",
+"dens": 4967.414721723519,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 470,
+"d_sede": 170,
+"near": [
+[
+119,
+"Calvià"
+],
+[
+128,
+"Palma"
+],
+[
+140,
+"Gandía"
+],
+[
+142,
+"Benidorm"
+],
+[
+167,
+"Alcoy"
+],
+[
+168,
+"Valencia"
+]
+],
+"alias": "Ibiza",
+"alias_lang": "catalán"
+},
+{
+"name": "Elda",
+"pop": 55222,
+"year": "2025",
+"prov": "Alicante",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q608985",
+"capital": false,
+"slug": "elda",
+"lat": 38.481276111,
+"lon": -0.790328888,
+"area": 44.86,
+"elev": 395.0,
+"web": "http://www.elda.es/",
+"dens": 1230.985287561302,
+"sea": null,
+"unis": [],
+"d_madrid": 330,
+"d_sede": 117,
+"near": [
+[
+25,
+"Q10509"
+],
+[
+25,
+"San Vicente del Raspeig"
+],
+[
+31,
+"Alicante"
+],
+[
+37,
+"Alcoy"
+],
+[
+46,
+"Orihuela"
+],
+[
+57,
+"Torrevieja"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Tres Cantos",
+"pop": 54592,
+"year": "2025",
+"prov": "Madrid",
+"ccaa": "Comunidad de Madrid",
+"wd": "Q910410",
+"capital": false,
+"slug": "tres-cantos",
+"lat": 40.6065832,
+"lon": -3.7065364,
+"area": 38.0,
+"elev": 710.0,
+"web": "http://www.trescantos.es/",
+"dens": 1436.6315789473683,
+"sea": null,
+"unis": [],
+"d_madrid": 21,
+"d_sede": 308,
+"near": [
+[
+8,
+"Colmenar Viejo"
+],
+[
+10,
+"Alcobendas"
+],
+[
+10,
+"San Sebastián de los Reyes"
+],
+[
+19,
+"Las Rozas de Madrid"
+],
+[
+20,
+"Majadahonda"
+],
+[
+21,
+"Madrid"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "San Bartolomé de Tirajana",
+"pop": 54291,
+"year": "2025",
+"prov": "Las Palmas",
+"ccaa": "Canarias",
+"wd": "Q693258",
+"capital": false,
+"slug": "san-bartolome-de-tirajana",
+"lat": 27.9254273,
+"lon": -15.5725797,
+"area": 333.0,
+"elev": 1900.0,
+"web": "https://www.maspalomas.com/",
+"dens": 163.03603603603602,
+"sea": "el Atlántico",
+"unis": [],
+"d_madrid": 1763,
+"d_sede": 1899,
+"near": [
+[
+3,
+"Santa Lucía de Tirajana"
+],
+[
+17,
+"Telde"
+],
+[
+26,
+"Las Palmas de Gran Canaria"
+],
+[
+90,
+"Santa Cruz de Tenerife"
+],
+[
+96,
+"San Cristóbal de La Laguna"
+],
+[
+101,
+"Granadilla de Abona"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Calvià",
+"pop": 53793,
+"year": "2025",
+"prov": "Islas Baleares",
+"ccaa": "Islas Baleares",
+"wd": "Q491786",
+"capital": false,
+"slug": "calvia",
+"lat": 39.566667,
+"lon": 2.516667,
+"area": 145.02,
+"elev": 154.0,
+"web": "http://www.calvia.com",
+"dens": 370.9350434422838,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 538,
+"d_sede": 249,
+"near": [
+[
+11,
+"Palma"
+],
+[
+119,
+"Eivissa"
+],
+[
+196,
+"Castelldefels"
+],
+[
+196,
+"Vilanova i la Geltrú"
+],
+[
+199,
+"El Prat de Llobregat"
+],
+[
+199,
+"Viladecans"
+]
+],
+"alias": "Calviá",
+"alias_lang": "catalán"
+},
+{
+"name": "Villarreal",
+"pop": 53623,
+"year": "2025",
+"prov": "Castellón",
+"ccaa": "Comunidad Valenciana",
+"wd": "Q12292",
+"capital": false,
+"slug": "villarreal",
+"lat": 39.937777777,
+"lon": -0.101388888,
+"area": 55.12,
+"elev": 42.0,
+"web": "https://www.vila-real.es",
+"dens": 972.8410740203193,
+"sea": null,
+"unis": [],
+"d_madrid": 311,
+"d_sede": 56,
+"near": [
+[
+8,
+"Castellón de la Plana"
+],
+[
+32,
+"Sagunto"
+],
+[
+56,
+"Paterna"
+],
+[
+57,
+"Valencia"
+],
+[
+64,
+"Torrente"
+],
+[
+97,
+"Teruel"
+]
+],
+"alias": "Vila-real",
+"alias_lang": "valenciano"
+},
+{
+"name": "Cuenca",
+"pop": 53600,
+"year": "2025",
+"prov": "Cuenca",
+"ccaa": "Castilla-La Mancha",
+"wd": "Q15098",
+"capital": true,
+"slug": "cuenca",
+"lat": 40.071666666,
+"lon": -2.134444444,
+"area": 911.06,
+"elev": 946.0,
+"web": "https://www.cuenca.es/",
+"dens": 58.832568656290476,
+"sea": null,
+"unis": [],
+"d_madrid": 139,
+"d_sede": 163,
+"near": [
+[
+92,
+"Teruel"
+],
+[
+107,
+"Guadalajara"
+],
+[
+114,
+"Alcalá de Henares"
+],
+[
+114,
+"Arganda del Rey"
+],
+[
+121,
+"Rivas-Vaciamadrid"
+],
+[
+122,
+"Albacete"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Siero",
+"pop": 53049,
+"year": "2025",
+"prov": "Asturias",
+"ccaa": "Asturias",
+"wd": "Q744130",
+"capital": false,
+"slug": "siero",
+"lat": 43.391469,
+"lon": -5.660866,
+"area": 211.24,
+"elev": 0.0,
+"web": "http://www.ayto-siero.es/",
+"dens": 251.13141450482863,
+"sea": null,
+"unis": [],
+"d_madrid": 368,
+"d_sede": 617,
+"near": [
+[
+15,
+"Gijón"
+],
+[
+16,
+"Oviedo"
+],
+[
+28,
+"Avilés"
+],
+[
+88,
+"León"
+],
+[
+121,
+"Ponferrada"
+],
+[
+130,
+"Torrelavega"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Mollet del Vallès",
+"pop": 52990,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q15430",
+"capital": false,
+"slug": "mollet-del-valles",
+"lat": 41.535572,
+"lon": 2.210705,
+"area": 10.8,
+"elev": 65.0,
+"web": "https://www.molletvalles.cat/",
+"dens": 4906.481481481481,
+"sea": null,
+"unis": [],
+"d_madrid": 512,
+"d_sede": 316,
+"near": [
+[
+8,
+"Cerdanyola del Vallès"
+],
+[
+9,
+"Sabadell"
+],
+[
+9,
+"Santa Coloma de Gramenet"
+],
+[
+10,
+"Granollers"
+],
+[
+12,
+"Badalona"
+],
+[
+13,
+"Sant Cugat del Vallès"
+]
+],
+"alias": "Mollet del Vallés",
+"alias_lang": "catalán"
+},
+{
+"name": "Rincón de la Victoria",
+"pop": 52454,
+"year": "2025",
+"prov": "Málaga",
+"ccaa": "Andalucía",
+"wd": "Q1248474",
+"capital": false,
+"slug": "rincon-de-la-victoria",
+"lat": 36.7162109,
+"lon": -4.2793767,
+"area": 27.51,
+"elev": 8.0,
+"web": "https://www.rincondelavictoria.es/",
+"dens": 1906.7248273355142,
+"sea": "el Mediterráneo",
+"unis": [],
+"d_madrid": 415,
+"d_sede": 459,
+"near": [
+[
+12,
+"Málaga"
+],
+[
+18,
+"Vélez-Málaga"
+],
+[
+22,
+"Torremolinos"
+],
+[
+28,
+"Benalmádena"
+],
+[
+35,
+"Mijas"
+],
+[
+36,
+"Fuengirola"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Utrera",
+"pop": 52403,
+"year": "2025",
+"prov": "Sevilla",
+"ccaa": "Andalucía",
+"wd": "Q753825",
+"capital": false,
+"slug": "utrera",
+"lat": 37.1824646,
+"lon": -5.7817506,
+"area": 684.26,
+"elev": 49.0,
+"web": "http://www.utrera.org/",
+"dens": 76.583462426563,
+"sea": null,
+"unis": [],
+"d_madrid": 402,
+"d_sede": 536,
+"near": [
+[
+17,
+"Dos Hermanas"
+],
+[
+18,
+"Alcalá de Guadaíra"
+],
+[
+30,
+"Sevilla"
+],
+[
+61,
+"Jerez de la Frontera"
+],
+[
+68,
+"Sanlúcar de Barrameda"
+],
+[
+76,
+"El Puerto de Santa María"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Segovia",
+"pop": 52375,
+"year": "2025",
+"prov": "Segovia",
+"ccaa": "Castilla y León",
+"wd": "Q15684",
+"capital": true,
+"slug": "segovia",
+"lat": 40.948055555,
+"lon": -4.118333333,
+"area": 163.59,
+"elev": 1002.0,
+"web": "http://www.segovia.es/",
+"dens": 320.16015648878295,
+"sea": null,
+"unis": [
+"IE Universidad"
+],
+"d_madrid": 69,
+"d_sede": 356,
+"near": [
+[
+35,
+"Collado Villalba"
+],
+[
+44,
+"Colmenar Viejo"
+],
+[
+51,
+"Tres Cantos"
+],
+[
+55,
+"Las Rozas de Madrid"
+],
+[
+57,
+"Majadahonda"
+],
+[
+59,
+"Ávila"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Torrelavega",
+"pop": 51796,
+"year": "2025",
+"prov": "Cantabria",
+"ccaa": "Cantabria",
+"wd": "Q494693",
+"capital": false,
+"slug": "torrelavega",
+"lat": 43.350555555,
+"lon": -4.049166666,
+"area": 35.54,
+"elev": 25.0,
+"web": "http://www.torrelavega.es/",
+"dens": 1457.4001125492402,
+"sea": null,
+"unis": [],
+"d_madrid": 327,
+"d_sede": 527,
+"near": [
+[
+24,
+"Santander"
+],
+[
+84,
+"Getxo"
+],
+[
+86,
+"Barakaldo"
+],
+[
+91,
+"Bilbao"
+],
+[
+116,
+"Burgos"
+],
+[
+125,
+"Vitoria-Gasteiz"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Vic",
+"pop": 50796,
+"year": "2025",
+"prov": "Barcelona",
+"ccaa": "Cataluña",
+"wd": "Q13855",
+"capital": false,
+"slug": "vic",
+"lat": 41.930379,
+"lon": 2.254575,
+"area": 30.6,
+"elev": 498.0,
+"web": "https://www.vic.cat/",
+"dens": 1660.0,
+"sea": null,
+"unis": [
+"Universidad de Vic - Universidad Central de Cataluña"
+],
+"d_madrid": 526,
+"d_sede": 351,
+"near": [
+[
+36,
+"Granollers"
+],
+[
+42,
+"Manresa"
+],
+[
+44,
+"Mollet del Vallès"
+],
+[
+44,
+"Sabadell"
+],
+[
+46,
+"Terrassa"
+],
+[
+47,
+"Girona"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Adeje",
+"pop": 50021,
+"year": "2025",
+"prov": "Santa Cruz de Tenerife",
+"ccaa": "Canarias",
+"wd": "Q353618",
+"capital": false,
+"slug": "adeje",
+"lat": 28.116666666,
+"lon": -16.716666666,
+"area": 106.0,
+"elev": 280.0,
+"web": "http://www.adeje.es",
+"dens": 471.89622641509436,
+"sea": "el Atlántico",
+"unis": [],
+"d_madrid": 1813,
+"d_sede": 1963,
+"near": [
+[
+4,
+"Arona"
+],
+[
+13,
+"Granadilla de Abona"
+],
+[
+57,
+"San Cristóbal de La Laguna"
+],
+[
+60,
+"Santa Cruz de Tenerife"
+],
+[
+114,
+"San Bartolomé de Tirajana"
+],
+[
+118,
+"Santa Lucía de Tirajana"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Soria",
+"pop": 41025,
+"year": "2025",
+"prov": "Soria",
+"ccaa": "Castilla y León",
+"wd": "Q12155",
+"capital": true,
+"slug": "soria",
+"lat": 41.766666666,
+"lon": -2.466666666,
+"area": 271.8,
+"elev": 1063.0,
+"web": null,
+"dens": 150.9381898454746,
+"sea": null,
+"unis": [],
+"d_madrid": 182,
+"d_sede": 308,
+"near": [
+[
+78,
+"Logroño"
+],
+[
+120,
+"Burgos"
+],
+[
+121,
+"Vitoria-Gasteiz"
+],
+[
+132,
+"Zaragoza"
+],
+[
+135,
+"Pamplona"
+],
+[
+139,
+"Guadalajara"
+]
+],
+"alias": null,
+"alias_lang": null
+},
+{
+"name": "Teruel",
+"pop": 36655,
+"year": "2025",
+"prov": "Teruel",
+"ccaa": "Aragón",
+"wd": "Q14336",
+"capital": true,
+"slug": "teruel",
+"lat": 40.343611111,
+"lon": -1.107222222,
+"area": 440.414455,
+"elev": 915.0,
+"web": "https://www.teruel.es",
+"dens": 83.22842173742913,
+"sea": null,
+"unis": [],
+"d_madrid": 220,
+"d_sede": 113,
+"near": [
+[
+92,
+"Cuenca"
+],
+[
+97,
+"Villarreal"
+],
+[
+99,
+"Castellón de la Plana"
+],
+[
+102,
+"Sagunto"
+],
+[
+109,
+"Paterna"
+],
+[
+115,
+"Torrente"
+]
+],
+"alias": null,
+"alias_lang": null
+}
+]

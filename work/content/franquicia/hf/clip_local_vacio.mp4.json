@@ -1,0 +1,10 @@
+{
+ "model": "kling-video/v3.0/pro/image-to-video",
+ "payload": {
+  "prompt": "Very slow, steady camera push-in toward the shopfront. Dust particles float in the sunbeams, the leaves of the trees outside move slightly. Nothing else changes: no people appear, no objects move, no morphing. Realistic, natural light.",
+  "image_url": "https://d3snorpfx4xhv8.cloudfront.net/65b96044-d89d-4267-b3ba-caafc55304b3/71ddad97-1533-41bc-a235-ef4f21caa8c6.jpeg",
+  "duration": 5
+ },
+ "request_id": "01a1d798-423c-71a7-ad9e-094e09045eac",
+ "usd": 0.0
+}

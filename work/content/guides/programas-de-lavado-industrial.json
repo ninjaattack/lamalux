@@ -1,0 +1,112 @@
+{
+  "slug": "programas-de-lavado-industrial",
+  "category": "Instalación y uso",
+  "title": "¿Cómo funcionan los programas de una lavadora industrial?",
+  "seo_title": "Programas de lavado industrial: cómo funcionan",
+  "description": "Las lavadoras LamaLux lavan a 32 rpm, centrifugan a 420 rpm en medio y hasta 1000 rpm en alto. Creas, editas y guardas programas en una pantalla táctil en 16 idiomas.",
+  "answer": "Un programa de lavado industrial combina tiempos, temperatura, giro del tambor y centrifugado. En las lavadoras LamaLux el lavado gira a 32 rpm, el centrifugado medio a 420 rpm y el alto llega hasta 1000 rpm según el modelo. Puedes crear, editar y guardar tus programas en una pantalla táctil en 16 idiomas.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "32",
+      "u": "rpm",
+      "l": "giro de lavado"
+    },
+    {
+      "v": "420",
+      "u": "rpm",
+      "l": "centrifugado medio"
+    },
+    {
+      "v": "16",
+      "l": "idiomas en la pantalla táctil"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Las velocidades",
+      "p": [
+        "El centrifugado medio sirve para prendas delicadas. El alto saca el máximo de agua antes de secar."
+      ],
+      "figure": "cycle",
+      "spec": {
+        "cat": "w",
+        "keys": [
+          "load",
+          "spin",
+          "g"
+        ],
+        "cap": "Centrifugado alto y factor G por modelo"
+      }
+    },
+    {
+      "h2": "Crea y edita tus programas",
+      "p": [
+        "Los programas se crean, editan y guardan en la máquina. Ajusta cada uno a tu ropa: ropa de cama, toallas, mantelería o prendas delicadas. También tienes lavado en húmedo ([wet cleaning](/guias/lavado-en-humedo-wet-cleaning-tintorerias/))."
+      ]
+    },
+    {
+      "h2": "Cómo calienta el agua",
+      "p": [
+        "Según la versión que elijas, con electricidad, con agua caliente o con vapor. Los programas en frío o a baja temperatura gastan menos energía."
+      ]
+    },
+    {
+      "h2": "Pantalla en 16 idiomas",
+      "p": [
+        "Ayuda en zonas con turistas y estudiantes extranjeros: cada cliente elige su idioma."
+      ],
+      "big": {
+        "v": "16",
+        "u": "idiomas",
+        "l": "en la pantalla táctil, entre ellos español, inglés y francés"
+      }
+    },
+    {
+      "h2": "Cambios a distancia",
+      "p": [
+        "Con el control a distancia cambias precios, programas y duración de los ciclos sin ir a la tienda. Con la dosificación de detergente, cada programa recibe su dosis exacta."
+      ],
+      "figure": "states"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo cambiar la duración de un ciclo?",
+      "a": "Sí. Puedes editar el programa en la máquina o cambiar la duración desde el control a distancia."
+    },
+    {
+      "q": "¿Cuántos programas puedo guardar?",
+      "a": "No tenemos esa cifra publicada. Pregúntanos por WhatsApp al +34 613 856 675."
+    },
+    {
+      "q": "¿Cómo calienta el agua la lavadora?",
+      "a": "Según la versión que elijas, con electricidad, con agua caliente o con vapor."
+    },
+    {
+      "q": "¿Las columnas centrifugan igual?",
+      "a": "La lavadora de la columna centrifuga a 1000 rpm en LX13-WD y LX16-WD, y a 900 rpm en LX22-WD y LX27-WD."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX22-W",
+    "LX35-W",
+    "LX13-WD"
+  ],
+  "related": [
+    "que-es-el-factor-g",
+    "control-remoto-de-lavanderias",
+    "dosificacion-automatica-de-detergente",
+    "lavado-en-humedo-wet-cleaning-tintorerias"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir precio de lavadoras",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de programas de lavado. Quiero precio de lavadoras.",
+    "title": "¿Programas a tu medida?",
+    "text": "Te proponemos lavadoras para tu negocio y te enviamos el precio."
+  }
+}

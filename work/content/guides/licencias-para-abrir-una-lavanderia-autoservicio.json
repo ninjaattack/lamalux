@@ -1,0 +1,153 @@
+{
+  "slug": "licencias-para-abrir-una-lavanderia-autoservicio",
+  "category": "Montar tu lavandería",
+  "title": "¿Qué licencias necesitas para abrir una lavandería autoservicio?",
+  "seo_title": "Licencias para abrir una lavandería autoservicio",
+  "description": "Licencia de actividad o declaración responsable, qué dice la Ley 12/2012, alta del negocio e instaladores habilitados. Qué preguntar antes de alquilar.",
+  "answer": "Para abrir una lavandería autoservicio necesitas el permiso de actividad de tu ayuntamiento, que según el municipio será una licencia de actividad o una declaración responsable. También tienes que darte de alta como autónomo o crear una sociedad. Las instalaciones eléctrica y de gas las hacen empresas instaladoras habilitadas.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "750",
+      "u": "m²",
+      "l": "límite de superficie de la Ley 12/2012"
+    },
+    {
+      "v": "971",
+      "l": "grupo del IAE de lavanderías en su anexo"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Permiso de actividad municipal",
+      "p": [
+        "Cada ayuntamiento decide si pide licencia de actividad o si basta una declaración responsable. Los requisitos y los documentos cambian de un municipio a otro.",
+        "Consulta antes de firmar el alquiler. Así sabes si el local admite la actividad."
+      ],
+      "photos": [
+        "entrada-tamarit"
+      ]
+    },
+    {
+      "h2": "Qué dice la Ley 12/2012",
+      "p": [
+        "La Ley 12/2012, de liberalización del comercio, quita la licencia previa a las actividades de su anexo en locales de hasta 750 m² de superficie útil de exposición y venta. En su lugar se presenta una declaración responsable o una comunicación previa.",
+        "Su anexo incluye el grupo 971 del IAE: «Lavanderías, tintorerías y servicios similares»."
+      ],
+      "note_t": "Ojo con el autoservicio",
+      "note": "Hacienda ha clasificado la lavandería autoservicio sin personal en otro epígrafe, el 969.7 de máquinas automáticas (consulta V2379-20), que no aparece en ese anexo. Por eso cada ayuntamiento puede tratarla distinto: pregunta qué régimen aplica a tu local. Más en [epígrafe del IAE](/guias/epigrafe-iae-de-una-lavanderia-autoservicio/)."
+    },
+    {
+      "h2": "Qué preguntar en el ayuntamiento",
+      "p": [
+        "Lleva estas preguntas a tu primera consulta:"
+      ],
+      "list": [
+        "Si el uso del local permite una lavandería.",
+        "Si piden licencia de actividad o declaración responsable.",
+        "Qué proyecto o memoria técnica hay que presentar.",
+        "Qué condiciones ponen a la salida de aire de las secadoras.",
+        "Si tu comunidad autónoma pide algún trámite ambiental propio."
+      ]
+    },
+    {
+      "h2": "Alta del negocio",
+      "p": [
+        "Puedes abrir como autónomo o con una sociedad. En los dos casos te das de alta en Hacienda y en la Seguridad Social. Un gestor te ayuda a elegir la fórmula y el epígrafe.",
+        "Si abres con la franquicia Flander, te contamos qué haces tú y qué hace Flander en [cómo funciona la franquicia](/franquicia/como-funciona/)."
+      ]
+    },
+    {
+      "h2": "Instalaciones con empresa habilitada",
+      "p": [
+        "Para el proyecto necesitarás las fichas técnicas de las máquinas: medidas, peso, potencias, entradas de agua y gas, desagüe y salida de aire. Las tienes en la [ficha técnica](/ficha-tecnica/)."
+      ],
+      "table": {
+        "cap": "Quién hace cada parte",
+        "head": [
+          "Qué",
+          "Quién"
+        ],
+        "rows": [
+          [
+            "Instalación eléctrica",
+            "Una empresa instaladora, como pide el Reglamento electrotécnico para baja tensión"
+          ],
+          [
+            "Instalación de gas",
+            "Una empresa instaladora de gas habilitada, según el reglamento de combustibles gaseosos"
+          ],
+          [
+            "Proyecto o memoria técnica",
+            "Un técnico, si tu ayuntamiento lo pide"
+          ],
+          [
+            "Fichas de las máquinas",
+            "LamaLux: medidas, peso, potencias y conexiones"
+          ],
+          [
+            "Instalación y puesta en marcha de las máquinas",
+            "Te acompaña LamaLux"
+          ]
+        ],
+        "src": "Fuentes: REBT y RD 919/2006 (BOE)"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto tarda en salir el permiso?",
+      "a": "Depende del ayuntamiento y de si basta una declaración responsable. Consúltalo en tu municipio antes de fijar la fecha de apertura."
+    },
+    {
+      "q": "¿Necesito un proyecto técnico?",
+      "a": "Depende del municipio y del local. Pregúntalo en el ayuntamiento o a un técnico de tu zona."
+    },
+    {
+      "q": "¿La Ley 12/2012 me libra de la licencia?",
+      "a": "Su anexo incluye las lavanderías (grupo 971 del IAE) en locales de hasta 750 m². Pero el autoservicio sin personal se ha clasificado en el epígrafe 969.7, así que confirma con tu ayuntamiento qué régimen aplica."
+    },
+    {
+      "q": "¿Puedo pedir las máquinas antes de tener el permiso?",
+      "a": "Puedes, pero cuadra los plazos con el permiso. Una máquina en almacén sale en 24 horas tras recibir el pago y, bajo pedido, tarda de 3 a 4 meses."
+    }
+  ],
+  "models": [],
+  "related": [
+    "epigrafe-iae-de-una-lavanderia-autoservicio",
+    "como-montar-una-lavanderia-autoservicio",
+    "montar-lavanderia-autoservicio-con-o-sin-franquicia",
+    "como-elegir-local-para-una-lavanderia-autoservicio",
+    "plazos-de-entrega-de-maquinaria-de-lavanderia"
+  ],
+  "sources": [
+    {
+      "t": "Ley 12/2012, de medidas urgentes de liberalización del comercio y de determinados servicios (BOE, texto consolidado)",
+      "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-15595"
+    },
+    {
+      "t": "Consulta vinculante V2379-20 de la Dirección General de Tributos, 13 de julio de 2020 (texto en conversoriaecnae.es)",
+      "u": "https://www.conversoriaecnae.es/consultas-dgt/v2379-20-especificacion-de-las-actividades-que-pueden"
+    },
+    {
+      "t": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión (BOE)",
+      "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099"
+    },
+    {
+      "t": "Real Decreto 919/2006, Reglamento técnico de distribución y utilización de combustibles gaseosos (BOE)",
+      "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-15345"
+    }
+  ],
+  "quiz": {
+    "label": "Pedir las fichas para mi proyecto",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de licencias. Necesito las fichas técnicas y precio para mi proyecto.",
+    "title": "¿Necesitas las fichas para el proyecto?",
+    "text": "Te enviamos el equipo, las fichas técnicas y el precio para que tu técnico prepare la documentación."
+  },
+  "stats_src": [
+    "Fuente: Ley 12/2012 (BOE)",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2012-15595"
+  ]
+}

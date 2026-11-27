@@ -1,0 +1,132 @@
+{
+  "slug": "requisitos-de-instalacion-secadora-industrial",
+  "category": "Instalación y uso",
+  "title": "¿Qué necesitas para instalar una secadora industrial?",
+  "seo_title": "Requisitos para instalar una secadora industrial",
+  "description": "Una secadora LamaLux necesita salida de aire de 200 mm y, según la versión, entrada de gas de 1/2\", potencia eléctrica o vapor. Caudal de aire, medidas y peso por modelo.",
+  "answer": "Una secadora industrial LamaLux necesita una salida de aire de 200 mm y, según la calefacción, una entrada de gas de 1/2\", potencia eléctrica o vapor. El caudal de aire va de 800 a 1.100 m³/h según el modelo. La instalación de gas debe hacerla un instalador autorizado.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "200",
+      "u": "mm",
+      "l": "salida de aire en todos los modelos"
+    },
+    {
+      "v": "800 a 1100",
+      "u": "m³/h",
+      "l": "caudal de aire, de LX13-DS a LX33-DS"
+    },
+    {
+      "v": "1/2\"",
+      "l": "entrada de gas"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Cómo circula el aire",
+      "figure": "gaselec"
+    },
+    {
+      "h2": "Salida de aire y caudal",
+      "p": [
+        "Las secadoras LamaLux llevan salida de aire de 200 mm. El conducto saca al exterior el aire caliente y húmedo, y el local necesita entrada de aire para reponerlo:"
+      ],
+      "spec": {
+        "cat": "ds",
+        "keys": [
+          "load",
+          "air",
+          "exh"
+        ],
+        "cap": "Secadoras: caudal y salida de aire"
+      }
+    },
+    {
+      "h2": "Gas: entrada de 1/2\"",
+      "p": [
+        "La entrada de gas es de 1/2\" en todos los modelos, con válvulas y controladores White-Rodgers y Fenwal. La instalación de gas la hace una empresa instaladora de gas habilitada.",
+        "El consumo de gas va de 0,6 kg/h en la LX13-DS a 1,5 kg/h en la LX33-DS."
+      ]
+    },
+    {
+      "h2": "Versión eléctrica o de vapor",
+      "p": [
+        "Si eliges calefacción eléctrica, esta es la potencia de cada modelo. La tensión y las fases, confírmalas con LamaLux:"
+      ],
+      "spec": {
+        "cat": "ds",
+        "keys": [
+          "load",
+          "heat",
+          "motor",
+          "fan"
+        ],
+        "cap": "Secadoras eléctricas: potencia"
+      }
+    },
+    {
+      "h2": "Medidas",
+      "p": [
+        "Medidas en ancho × fondo × alto. Deja espacio delante, porque la puerta abre 180°."
+      ],
+      "spec": {
+        "cat": "ds",
+        "keys": [
+          "size",
+          "net"
+        ],
+        "cap": "Secadoras: medidas y peso neto"
+      },
+      "tool": "fit"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Quién hace la instalación de gas?",
+      "a": "Una empresa instaladora de gas habilitada. LamaLux te acompaña en la instalación de las máquinas y la puesta en marcha."
+    },
+    {
+      "q": "¿Es mejor una secadora de gas o eléctrica?",
+      "a": "Depende de las tomas de tu local y del coste de la energía. Lo comparamos en [secadora de gas o eléctrica](/guias/secadora-industrial-de-gas-o-electrica/)."
+    },
+    {
+      "q": "¿Qué seguridad lleva la secadora?",
+      "a": "Sensores con corte de emergencia, filtro de pelusa y controladores de gas White-Rodgers y Fenwal."
+    },
+    {
+      "q": "¿Las secadoras dobles tienen una salida de aire?",
+      "a": "Dos: cada tambor tiene su salida de 200 mm."
+    }
+  ],
+  "models": [
+    "LX13-DS",
+    "LX19-DS",
+    "LX27-DS",
+    "LX33-DS"
+  ],
+  "related": [
+    "secadora-industrial-de-gas-o-electrica",
+    "requisitos-de-instalacion-lavadora-industrial",
+    "potencia-electrica-para-una-lavanderia",
+    "distribucion-de-una-lavanderia-autoservicio"
+  ],
+  "sources": [
+    {
+      "t": "Real Decreto 919/2006, Reglamento técnico de distribución y utilización de combustibles gaseosos (BOE)",
+      "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-15345"
+    },
+    {
+      "t": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión (BOE)",
+      "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099"
+    }
+  ],
+  "quiz": {
+    "label": "Pedir fichas de secadoras",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de instalación de secadoras. Necesito fichas y precio.",
+    "title": "¿Preparas la salida de aire?",
+    "text": "Te enviamos las fichas de las secadoras que te encajan y el precio."
+  }
+}

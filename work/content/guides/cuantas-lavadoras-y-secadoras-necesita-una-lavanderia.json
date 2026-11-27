@@ -1,0 +1,137 @@
+{
+  "slug": "cuantas-lavadoras-y-secadoras-necesita-una-lavanderia",
+  "category": "Montar tu lavandería",
+  "title": "¿Cuántas lavadoras y secadoras necesita una lavandería?",
+  "seo_title": "Cuántas lavadoras y secadoras necesita una lavandería",
+  "description": "Depende de los metros, las tomas y tu clientela. Conjuntos orientativos de lavadoras y secadoras de menos de 40 a más de 150 m², con plano de ejemplo y selector.",
+  "answer": "Depende de los metros del local, de las tomas disponibles y del tipo de cliente. Como punto de partida, un local de menos de 40 m² puede empezar con 3 lavadoras LX13-W y 2 secadoras dobles LX13-DD. Con más metros se añaden máquinas y alguna lavadora grande para nórdicos.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "5",
+      "l": "máquinas en el conjunto de menos de 40 m²"
+    },
+    {
+      "v": "18",
+      "l": "en el de más de 150 m²"
+    },
+    {
+      "v": "2",
+      "l": "tambores de secado por cada secadora doble"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Qué marca el número de máquinas",
+      "p": [
+        "Mira tres cosas: el espacio útil, las tomas de agua, luz y gas, y quién va a lavar. Los estudiantes lavan cargas pequeñas. Las familias traen también nórdicos y mantas."
+      ],
+      "photos": [
+        "pasillo-portugal",
+        "interior-portugal-secadoras"
+      ]
+    },
+    {
+      "h2": "Conjuntos orientativos por superficie",
+      "p": [
+        "Son puntos de partida. Los ajustamos a cada local. Elige tu negocio y tus metros:"
+      ],
+      "tool": "plans"
+    },
+    {
+      "h2": "Los cuatro conjuntos para autoservicio",
+      "p": [
+        "Los conjuntos de partida para lavandería autoservicio, de un vistazo:"
+      ],
+      "table": {
+        "cap": "Lavandería autoservicio: conjuntos de partida",
+        "head": [
+          "Superficie",
+          "Lavadoras",
+          "Secadoras dobles"
+        ],
+        "rows": [
+          [
+            "Menos de 40 m²",
+            "3 × LX13-W",
+            "2 × LX13-DD"
+          ],
+          [
+            "De 40 a 80 m²",
+            "4 × LX13-W, 1 × LX22-W",
+            "3 × LX16-DD"
+          ],
+          [
+            "De 80 a 150 m²",
+            "6 × LX13-W, 2 × LX22-W",
+            "4 × LX16-DD"
+          ],
+          [
+            "Más de 150 m²",
+            "8 × LX13-W, 2 × LX22-W, 2 × LX35-W",
+            "6 × LX16-DD"
+          ]
+        ],
+        "src": "Conjuntos orientativos LamaLux"
+      }
+    },
+    {
+      "h2": "Así cabe en un local",
+      "p": [
+        "El conjunto de 40 a 80 m², a escala, en un local de 60 m²:"
+      ],
+      "figure": "plan"
+    },
+    {
+      "h2": "Por qué secadoras dobles",
+      "p": [
+        "Una secadora doble tiene dos tambores apilados e independientes, cada uno con su pago y su programa. Te da dos puntos de secado en el hueco de una sola máquina."
+      ]
+    },
+    {
+      "h2": "Por qué una lavadora grande",
+      "p": [
+        "A partir de 40 m², los conjuntos incluyen una lavadora de 22 kg para edredones, nórdicos y mantas. En locales de más de 150 m², la LX35-W de 35 kg cubre las cargas que no caben en las demás."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántas secadoras pongo por cada lavadora?",
+      "a": "En nuestros conjuntos orientativos hay al menos un tambor de secado por lavadora, porque cada secadora doble aporta dos. Lo ajustamos a tu clientela."
+    },
+    {
+      "q": "¿Y si mi local es estrecho?",
+      "a": "Las secadoras dobles y las columnas lavadora y secadora aprovechan la altura y ocupan el hueco de una sola máquina."
+    },
+    {
+      "q": "¿Y para un hostel o una residencia?",
+      "a": "Ahí partimos de columnas: 2 × LX13-WD en menos de 40 m² y 3 × LX13-WD de 40 a 80 m². Lo ves en el selector de esta guía."
+    },
+    {
+      "q": "¿Me ayudáis a calcularlo?",
+      "a": "Sí. Mándanos por WhatsApp al +34 613 856 675 los metros, las tomas de agua, luz y gas y el tipo de cliente, y te proponemos máquinas y presupuesto."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX22-W",
+    "LX35-W",
+    "LX16-DD"
+  ],
+  "related": [
+    "como-montar-una-lavanderia-autoservicio",
+    "distribucion-de-una-lavanderia-autoservicio",
+    "que-capacidad-de-lavadora-industrial-elegir",
+    "secadora-doble-cuando-conviene"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir precio de este conjunto",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de cuántas lavadoras y secadoras necesito.",
+    "title": "¿Te enviamos el precio de este conjunto?",
+    "text": "El botón lleva el conjunto que has elegido arriba. Tres preguntas y te respondemos."
+  }
+}

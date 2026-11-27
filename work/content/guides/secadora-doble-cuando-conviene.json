@@ -1,0 +1,109 @@
+{
+  "slug": "secadora-doble-cuando-conviene",
+  "category": "Elegir máquinas",
+  "title": "¿Cuándo conviene una secadora doble?",
+  "seo_title": "Secadora doble industrial: cuándo conviene",
+  "description": "Una secadora doble pone dos tambores independientes, cada uno con su pago, en el hueco de una máquina. Cuándo conviene, medidas a escala y si cabe en tu techo.",
+  "answer": "Una secadora doble conviene cuando te falta espacio y quieres más puntos de secado. Tiene dos tambores apilados e independientes, cada uno con su pago y su programa, en el hueco de una sola máquina. LamaLux la tiene de 2 × 13 a 2 × 27 kg, de 2005 a 2225 mm de alto.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "2",
+      "l": "tambores independientes, cada uno con su pago"
+    },
+    {
+      "v": "800",
+      "u": "mm",
+      "l": "de ancho la LX13-DD, igual que la LX13-DS"
+    },
+    {
+      "v": "2005",
+      "u": "mm",
+      "l": "de alto la LX13-DD"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Cómo funciona",
+      "p": [
+        "Son dos secadoras en un mismo cuerpo, una encima de otra. Cada tambor tiene su pago y su programa. Dos clientes secan a la vez sin esperarse."
+      ]
+    },
+    {
+      "h2": "Cuándo conviene",
+      "p": [
+        "Encaja sobre todo en estos casos:"
+      ],
+      "list": [
+        "Locales estrechos donde no caben más máquinas en fila.",
+        "Autoservicio con muchas cargas pequeñas o medianas.",
+        "Cuando quieres más tambores de secado que lavadoras sin ampliar el local.",
+        "Hostels y residencias con ropa de muchos usuarios."
+      ]
+    },
+    {
+      "h2": "Cuánto ocupa",
+      "p": [
+        "En planta ocupa casi lo mismo que una secadora de un tambor y gana en altura. Compara las alturas a escala:"
+      ],
+      "figure": "stack",
+      "spec": {
+        "cat": "dd",
+        "keys": [
+          "load",
+          "vol",
+          "size",
+          "net"
+        ],
+        "cap": "Secadoras dobles: capacidad, medidas y peso"
+      },
+      "tool": "fit"
+    },
+    {
+      "h2": "Cuándo combinarla",
+      "p": [
+        "Si secas muchas piezas voluminosas, combina las dobles con alguna secadora individual grande, como la LX33-DS de 33 kg.",
+        "En nuestros conjuntos para autoservicio, cada secadora doble aporta dos tambores. Así hay al menos un tambor de secado por lavadora. Lo ves en [cuántas lavadoras y secadoras necesita una lavandería](/guias/cuantas-lavadoras-y-secadoras-necesita-una-lavanderia/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cada tambor se paga por separado?",
+      "a": "Sí. Cada tambor tiene su propio pago y su propio programa."
+    },
+    {
+      "q": "¿Ocupa más que una secadora normal?",
+      "a": "En planta ocupa casi lo mismo y gana en altura. La LX13-DD mide 800 mm de ancho, igual que la LX13-DS, y 2005 mm de alto frente a 1675 mm."
+    },
+    {
+      "q": "¿Puede ser de gas?",
+      "a": "Sí. Las secadoras dobles se fabrican a gas, eléctricas o de vapor, como las de un tambor."
+    },
+    {
+      "q": "¿Qué instalación necesita?",
+      "a": "Cada tambor lleva su salida de aire de 200 mm. La entrada de gas es de 1/2\". Pídenos la ficha completa por WhatsApp al +34 613 856 675."
+    }
+  ],
+  "models": [
+    "LX13-DD",
+    "LX16-DD",
+    "LX22-DD",
+    "LX27-DD"
+  ],
+  "related": [
+    "cuantas-lavadoras-y-secadoras-necesita-una-lavanderia",
+    "columna-lavadora-secadora-cuando-conviene",
+    "secadora-industrial-de-gas-o-electrica",
+    "como-elegir-local-para-una-lavanderia-autoservicio"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir precio de secadoras dobles",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de secadoras dobles. Quiero precio.",
+    "title": "¿Más secado en el mismo suelo?",
+    "text": "Dinos la altura de tu techo y los metros, y te proponemos secadoras dobles con precio."
+  }
+}

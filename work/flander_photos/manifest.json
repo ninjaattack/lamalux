@@ -1,0 +1,145 @@
+[
+ {
+  "file": "/assets/img/flander/fachada-amado-granell",
+  "sizes": [
+   800,
+   1600
+  ],
+  "w": 1600,
+  "h": 1200,
+  "caption": "Lavandería Flander, Av. d'Amado Granell Mesado, 7",
+  "orient": "h"
+ },
+ {
+  "file": "/assets/img/flander/fachada-valladolid",
+  "sizes": [
+   600,
+   1200
+  ],
+  "w": 960,
+  "h": 1280,
+  "caption": "Lavandería Flander, Av. de Valladolid, 38",
+  "orient": "v"
+ },
+ {
+  "file": "/assets/img/flander/escaparate-valladolid",
+  "sizes": [
+   600,
+   1200
+  ],
+  "w": 960,
+  "h": 1280,
+  "caption": "Lavandería Flander, Av. de Valladolid, 38",
+  "orient": "v"
+ },
+ {
+  "file": "/assets/img/flander/interior-valladolid",
+  "sizes": [
+   600,
+   1200
+  ],
+  "w": 960,
+  "h": 1280,
+  "caption": "Lavandería Flander, Av. de Valladolid, 38",
+  "orient": "v"
+ },
+ {
+  "file": "/assets/img/flander/interior-portugal-secadoras",
+  "sizes": [
+   600,
+   1200
+  ],
+  "w": 960,
+  "h": 1280,
+  "caption": "Lavandería Flander, Avinguda de Portugal, 7",
+  "orient": "v"
+ },
+ {
+  "file": "/assets/img/flander/fachada-portugal",
+  "sizes": [
+   800,
+   1600
+  ],
+  "w": 1280,
+  "h": 960,
+  "caption": "Lavandería Flander, Avinguda de Portugal, 7",
+  "orient": "h"
+ },
+ {
+  "file": "/assets/img/flander/escaparate-portugal",
+  "sizes": [
+   600,
+   1200
+  ],
+  "w": 960,
+  "h": 1280,
+  "caption": "Lavandería Flander, Avinguda de Portugal, 7",
+  "orient": "v"
+ },
+ {
+  "file": "/assets/img/flander/interior-portugal",
+  "sizes": [
+   600,
+   1200
+  ],
+  "w": 960,
+  "h": 1280,
+  "caption": "Lavandería Flander, Avinguda de Portugal, 7",
+  "orient": "v"
+ },
+ {
+  "file": "/assets/img/flander/pasillo-portugal",
+  "sizes": [
+   600,
+   1200
+  ],
+  "w": 960,
+  "h": 1280,
+  "caption": "Lavandería Flander, Avinguda de Portugal, 7",
+  "orient": "v"
+ },
+ {
+  "file": "/assets/img/flander/interior-tamarit",
+  "sizes": [
+   800,
+   1600
+  ],
+  "w": 1600,
+  "h": 1200,
+  "caption": "Lavandería Flander, Pl. Prof. Tamarit Olmos, 20",
+  "orient": "h"
+ },
+ {
+  "file": "/assets/img/flander/entrada-tamarit",
+  "sizes": [
+   800,
+   1600
+  ],
+  "w": 1280,
+  "h": 960,
+  "caption": "Lavandería Flander, Pl. Prof. Tamarit Olmos, 20",
+  "orient": "h"
+ },
+ {
+  "file": "/assets/img/flander/cristalera-tamarit",
+  "sizes": [
+   600,
+   1200
+  ],
+  "w": 960,
+  "h": 1280,
+  "caption": "Lavandería Flander, Pl. Prof. Tamarit Olmos, 20",
+  "orient": "v"
+ },
+ {
+  "file": "/assets/img/flander/pago-tamarit",
+  "sizes": [
+   600,
+   1200
+  ],
+  "w": 1200,
+  "h": 1600,
+  "caption": "Pago con tarjeta y monedas, Lavandería Flander Tamarit Olmos",
+  "orient": "v"
+ }
+]

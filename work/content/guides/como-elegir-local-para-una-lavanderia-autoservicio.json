@@ -1,0 +1,126 @@
+{
+  "slug": "como-elegir-local-para-una-lavanderia-autoservicio",
+  "category": "Montar tu lavandería",
+  "title": "¿Cómo elegir el local para una lavandería autoservicio?",
+  "seo_title": "Cómo elegir local para una lavandería autoservicio",
+  "description": "Zona con pisos pequeños, estudiantes o turismo, a pie de calle, con agua, desagüe, luz, gas y salida de aire. Qué revisar antes de firmar y un plano de ejemplo a escala.",
+  "answer": "Elige un local en una zona con muchos pisos pequeños, estudiantes o turismo, que se vea bien desde la calle. Antes de firmar, comprueba que tiene agua, desagüe, luz con potencia suficiente, gas si lo vas a usar y salida para el aire de las secadoras. Si es estrecho, las columnas y las secadoras dobles te ayudan a aprovecharlo.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "200",
+      "u": "mm",
+      "l": "salida de aire de cada secadora"
+    },
+    {
+      "v": "3\"",
+      "l": "desagüe de cada lavadora"
+    },
+    {
+      "v": "2165",
+      "u": "mm",
+      "l": "alto de la columna más baja"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "La zona",
+      "p": [
+        "Tus clientes viven cerca. Busca barrios con pisos pequeños sin sitio para tender, pisos de estudiantes, residencias o apartamentos turísticos.",
+        "La OCU recomienda la lavandería autoservicio para momentos concretos: falta de espacio en casa, mudanzas o piezas voluminosas. Esos son tus clientes.",
+        "Si buscas acompañamiento también en la elección del local, mira [cómo funciona la franquicia Flander](/franquicia/como-funciona/)."
+      ]
+    },
+    {
+      "h2": "La visibilidad",
+      "p": [
+        "Un escaparate a pie de calle, en una zona de paso, te hace publicidad cada día. Mejor en planta baja y con acceso fácil para quien llega cargado."
+      ],
+      "photos": [
+        "fachada-amado-granell",
+        "fachada-valladolid",
+        "fachada-portugal"
+      ]
+    },
+    {
+      "h2": "Las acometidas",
+      "p": [
+        "Revisa qué tiene el local y qué habría que hacer."
+      ],
+      "list": [
+        "Agua: entrada de 3/4\" en las lavadoras LX13-W a LX27-W y de 1\" en LX35-W y LX45-W.",
+        "Desagüe de 3\" en cada lavadora.",
+        "Luz con potencia suficiente para motores y calefacción eléctrica.",
+        "Gas, si eliges secadoras de gas: entrada de 1/2\"."
+      ]
+    },
+    {
+      "h2": "La salida de aire",
+      "p": [
+        "Nuestras secadoras tienen salida de aire de 200 mm. Necesitas un recorrido hasta fachada o cubierta. Comprueba qué permiten la comunidad de vecinos y el ayuntamiento."
+      ]
+    },
+    {
+      "h2": "Cómo queda dentro",
+      "p": [
+        "Un ejemplo a escala de un local de 60 m² con nuestro conjunto de 40 a 80 m²:"
+      ],
+      "figure": "plan",
+      "p2": [
+        "Más ideas de reparto en [cómo distribuir una lavandería autoservicio](/guias/distribucion-de-una-lavanderia-autoservicio/)."
+      ]
+    },
+    {
+      "h2": "Locales estrechos o bajos",
+      "p": [
+        "Si el local es estrecho, aprovecha la altura. Una secadora doble pone dos tambores en el hueco de una máquina. Una columna pone la lavadora abajo y la secadora arriba. Comprueba la puerta y el techo:"
+      ],
+      "tool": "fit"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos metros necesito?",
+      "a": "Nuestro conjunto orientativo más pequeño es para locales de menos de 40 m²: 3 lavadoras LX13-W y 2 secadoras dobles LX13-DD. Con más metros caben más máquinas y capacidades grandes."
+    },
+    {
+      "q": "¿Tengo que hacer obra para anclar las lavadoras?",
+      "a": "No. Las lavadoras LamaLux son soft mount: no necesitan bancada de acero ni hormigón y se colocan con transpalé."
+    },
+    {
+      "q": "¿Qué pregunto en el ayuntamiento antes de alquilar?",
+      "a": "Si el uso del local permite una lavandería, si piden licencia o declaración responsable y qué condiciones ponen a la salida de aire de las secadoras."
+    },
+    {
+      "q": "¿Me ayudáis a valorar un local?",
+      "a": "Sí. Mándanos por WhatsApp al +34 613 856 675 los metros y las tomas de agua, luz y gas, y te proponemos máquinas."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX13-DD",
+    "LX16-DD",
+    "LX13-WD"
+  ],
+  "related": [
+    "como-montar-una-lavanderia-autoservicio",
+    "cuanto-cuesta-montar-una-lavanderia-autoservicio",
+    "distribucion-de-una-lavanderia-autoservicio",
+    "licencias-para-abrir-una-lavanderia-autoservicio",
+    "requisitos-de-instalacion-secadora-industrial"
+  ],
+  "sources": [
+    {
+      "t": "OCU: lavanderías autoservicio, coste de lavar y secar 10 kg (22 de enero de 2026)",
+      "u": "https://www.ocu.org/electrodomesticos/lavadora/noticias/lavanderias-autoservicio"
+    }
+  ],
+  "quiz": {
+    "label": "Que valoréis mi local",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de cómo elegir local. Quiero que valoréis mi local.",
+    "title": "¿Tienes un local en mente?",
+    "text": "Dinos los metros y las tomas y te decimos qué equipo cabe y cuánto cuesta."
+  }
+}

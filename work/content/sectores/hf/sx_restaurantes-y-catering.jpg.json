@@ -1,0 +1,11 @@
+{
+ "model": "higgsfield-ai/soul/standard",
+ "payload": {
+  "prompt": "A restaurant table set with a crisp white linen tablecloth and folded linen napkins, a stack of clean folded white tablecloths and napkins on a side station, wine glasses, warm evening light, elegant Spanish restaurant. Photorealistic editorial still life, shot on a full-frame camera, 50mm lens, natural soft daylight, realistic fabric texture and fibres, shallow depth of field, calm and premium, Spain. No washing machines, no dryers, no appliances of any kind in the frame. No people's faces. Absolutely no text, no letters, no logos, no labels, no signage, no numbers anywhere in the image.",
+  "aspect_ratio": "3:4",
+  "resolution": "1080p",
+  "num_images": 1
+ },
+ "request_id": "01a1d79f-a4de-72f2-803f-606f5de00f47",
+ "usd": 0.188
+}

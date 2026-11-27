@@ -1,0 +1,1 @@
+SELECT ?c ?cLabel ?area WHERE { { ?c wdt:P31 wd:Q10742 } UNION { VALUES ?c { wd:Q5823 wd:Q5831 wd:Q4018 } } OPTIONAL { ?c wdt:P2046 ?area } SERVICE wikibase:label { bd:serviceParam wikibase:language "es". } }

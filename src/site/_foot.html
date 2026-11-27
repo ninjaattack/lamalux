@@ -1,0 +1,104 @@
+<footer class="ftr">
+  <div class="wrap ftr-grid">
+    <div>
+      <a class="logo" href="/" aria-label="LamaLux">{{LOGO}}</a>
+      <p>Lavadoras y secadoras industriales para lavanderías autoservicio, hostels, residencias y hoteles.</p>
+      <p><a href="tel:{{PHONE_TEL}}">{{PHONE}}</a><br><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+    </div>
+    <nav aria-label="Máquinas"><b>Máquinas</b>
+      <a href="/maquinas/lavadoras-industriales/">Lavadoras industriales</a><a href="/maquinas/secadoras-industriales/">Secadoras industriales</a>
+      <a href="/maquinas/secadoras-dobles/">Secadoras dobles</a><a href="/maquinas/columnas-lavadora-secadora/">Columnas lavadora y secadora</a>
+      <a href="/mas-maquinas-en-el-mismo-local/">Más máquinas en el mismo local</a><a href="/renovar-maquinas-de-lavanderia/">Renovar máquinas</a><a href="/ficha-tecnica/">Ficha técnica</a><a href="{{CATALOG_PDF}}" download>Catálogo PDF</a></nav>
+    <nav aria-label="Soluciones"><b>Para tu negocio</b>{{FOOT_SOL}}</nav>
+    <nav aria-label="Empresa"><b>Empresa</b>
+      <a href="/sobre-lamalux/">Sobre LamaLux</a><a href="/financiacion/">Pago a plazos</a><a href="/servicio-tecnico/">Servicio técnico</a><a href="/franquicia/">Franquicia Flander</a><a href="/programa-de-referidos/">Programa de referidos</a><a href="/#red-flander">{{NPOINTS}} lavanderías en Valencia</a>
+      <a href="/guias/">Guías y preguntas</a><a href="/zonas/">Zonas de España</a><a href="/#contacto">Contacto</a>
+      <a href="https://www.instagram.com/lamalux_oficial/" target="_blank" rel="noopener">Instagram LamaLux</a><a href="https://www.instagram.com/lavanderias_flander/" target="_blank" rel="noopener">Instagram Flander</a></nav>
+  </div>
+  <div class="wrap ftr-bottom"><span>© LamaLux, marca de {{LEGAL_NAME}}, CIF {{LEGAL_CIF}}. {{LEGAL_ADDR}}</span>
+    <span class="legal-links"><a href="/aviso-legal/">Aviso legal</a><a href="/politica-de-privacidad/">Privacidad</a><a href="/politica-de-cookies/">Cookies</a>{{CONSENT_LINK}}<a class="made-by" href="https://pazl.ai/" target="_blank" rel="noopener" aria-label="Web hecha por pazl.ai"><span>Hecho por</span><svg viewBox="0 0 200 200" width="14" height="14" aria-hidden="true" focusable="false"><clipPath id="pzl-c"><rect width="200" height="200" rx="34"/></clipPath><g clip-path="url(#pzl-c)"><path fill="#2b5cff" d="M0 0H100V33A17 17 0 0 1 100 67V100H67A17 17 0 0 1 33 100H0Z"/><path fill="#ef4136" d="M100 0H200V100H167A17 17 0 0 0 133 100H100V67A17 17 0 0 0 100 33Z"/><path fill="#ffc21d" d="M0 100H33A17 17 0 0 0 67 100H100V133A17 17 0 0 0 100 167V200H0Z"/><path fill="#17b566" d="M100 100H133A17 17 0 0 1 167 100H200V200H100V167A17 17 0 0 1 100 133Z"/></g></svg><b>pazl.ai</b></a></span></div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a href="tel:{{PHONE_TEL}}" data-ev="call_bar"><svg class="ico"><use href="#i-phone"/></svg>Llamar</a>
+  <a class="wa" href="{{WA}}" target="_blank" rel="noopener" data-ev="wa_bar"><svg class="ico"><use href="#i-wa"/></svg>WhatsApp</a>
+  <a class="go" href="/#contacto" data-quiz data-ev="cta_bar">Presupuesto</a>
+</div>
+
+<div class="chat" id="chat">
+  <div class="chat-panel" id="chatPanel" role="dialog" aria-label="Escríbenos por WhatsApp" hidden>
+    <p class="chat-hi">Hola. ¿Sobre qué quieres hablar?</p>
+    <a href="{{WA_T1}}" target="_blank" rel="noopener" data-ev="chat_topic">Precio de una máquina</a>
+    <a href="{{WA_T2}}" target="_blank" rel="noopener" data-ev="chat_topic">Montar una lavandería desde cero</a>
+    <a href="{{WA_T3}}" target="_blank" rel="noopener" data-ev="chat_topic">Qué hay en almacén</a>
+    <a href="{{WA_T4}}" target="_blank" rel="noopener" data-ev="chat_topic">Vídeo de una máquina funcionando</a>
+    <a href="{{WA_T5}}" target="_blank" rel="noopener" data-ev="chat_topic">Catálogo y precios por WhatsApp</a>
+    <a href="tel:{{PHONE_TEL}}" class="call" data-ev="chat_call"><svg class="ico"><use href="#i-phone"/></svg>Llamar al {{PHONE}}</a>
+  </div>
+  <button class="fab" id="fab" type="button" aria-expanded="false" aria-controls="chatPanel" aria-label="Escríbenos por WhatsApp" title="WhatsApp" data-ev="chat_open"><svg class="ico"><use href="#i-wa"/></svg><span class="fab-t">WhatsApp</span></button>
+</div>
+
+{{CONSENT_FOOT}}
+<aside class="nudge" id="nudge" aria-labelledby="nudgeT" hidden>
+  <button class="nudge-x" type="button" aria-label="Cerrar">×</button>
+  <img src="/assets/img/m/w_front-xs.webp" alt="" width="34" height="53" loading="lazy">
+  <div><b id="nudgeT">¿Te ayudamos a elegir?</b><p>3 preguntas y te proponemos el equipo con precio.</p>
+  <button class="btn btn-primary" type="button" id="nudgeGo" data-ev="nudge_quiz">Empezar</button></div>
+</aside>
+<dialog class="exitd" id="exitDlg" aria-labelledby="exitT">
+  <button class="q-x exitd-x" type="button" aria-label="Cerrar">×</button>
+  <div class="exitd-media" aria-hidden="true"><img src="/assets/img/pack_mediana-960.webp" alt="" width="960" height="540" loading="lazy"></div>
+  <div class="exitd-body">
+    <h2 class="h3" id="exitT">Antes de irte: ¿te enviamos el precio?</h2>
+    <p>Dinos qué negocio tienes y te mandamos el equipo y el precio por WhatsApp. Sin compromiso.</p>
+    <div class="exitd-acts"><button class="btn btn-primary btn-lg" type="button" id="exitGo" data-ev="exit_quiz">Pedir precio en 3 preguntas</button>
+    <a class="btn btn-line" href="{{CATALOG_PDF}}" download data-ev="exit_catalog">Descargar catálogo PDF</a></div>
+    <div class="exitd-trust">{{NETBADGE_LIGHT}}</div>
+  </div>
+</dialog>
+<dialog class="quiz" id="quiz" aria-labelledby="qTitle">
+  <div class="q-top">
+    <button class="q-back" id="qBack" type="button" hidden>Atrás</button>
+    <span class="q-count" id="qCount">Paso 1 de 4</span>
+    <button class="q-x" id="qClose" type="button" aria-label="Cerrar">×</button>
+  </div>
+  <div class="q-bar" aria-hidden="true"><i id="qBar"></i></div>
+  <div class="q-step on" data-q="negocio">
+    <h2 class="h3" id="qTitle">¿Qué vas a montar?</h2>
+    <div class="opts"><button type="button">Lavandería autoservicio</button><button type="button">Hostel o apartahotel</button><button type="button">Residencia de estudiantes</button><button type="button">Hotel o restaurante</button><button type="button">Tintorería</button><button type="button">Franquicia Flander</button><button type="button">Otro negocio</button></div>
+  </div>
+  <div class="q-step" data-q="local">
+    <h2 class="h3">¿Cuántos metros tiene el local?</h2>
+    <div class="opts"><button type="button">Menos de 40 m²</button><button type="button">De 40 a 80 m²</button><button type="button">De 80 a 150 m²</button><button type="button">Más de 150 m²</button><button type="button">Aún no tengo local</button></div>
+  </div>
+  <div class="q-step" data-q="plazo">
+    <h2 class="h3">¿Cuándo quieres empezar?</h2>
+    <div class="opts"><button type="button">Cuanto antes</button><button type="button">En 1 a 3 meses</button><button type="button">En 3 a 6 meses</button><button type="button">Solo estoy mirando</button></div>
+  </div>
+  <form class="q-step" data-q="contacto" id="quizForm" novalidate>
+    <h2 class="h3">Este es el equipo con el que empezaríamos.</h2>
+    <p class="q-for" id="qFor"></p>
+    <ul class="q-rec" id="qRec"></ul>
+    <p class="q-note">Orientativo: lo ajustamos a tus metros, tomas de agua, luz y gas.</p>
+    <div class="q-fields">
+      <div><label for="qName">Nombre</label><input id="qName" autocomplete="name"></div>
+      <div><label for="qPhone">Teléfono o WhatsApp</label><input id="qPhone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="qErr"><p class="err" id="qErr"></p></div>
+    </div>
+    <fieldset class="q-via"><legend>Te enviamos el precio por</legend>
+      <label><input type="radio" name="qVia" value="WhatsApp" checked> WhatsApp</label>
+      <label><input type="radio" name="qVia" value="Llamada"> Llamada</label>
+      <label><input type="radio" name="qVia" value="Email"> Email</label>
+    </fieldset>
+    <button class="btn btn-wa q-send" type="submit"><svg class="ico"><use href="#i-wa"/></svg>Recibir el precio</button>
+  </form>
+  <div class="q-step" data-q="done">
+    <h2 class="h3" id="qDone">Listo.</h2>
+    <p class="q-for" id="qDoneTxt">Hemos abierto WhatsApp con tu solicitud. Envíala y te respondemos con el precio.</p>
+    <div class="send"><a class="btn btn-wa" id="qWa" href="{{WA}}" target="_blank" rel="noopener" data-ev="quiz_wa_again"><svg class="ico"><use href="#i-wa"/></svg>Abrir WhatsApp otra vez</a></div>
+  </div>
+</dialog>
+
+{{DATA}}<script src="/js/data.js?v={{V}}" defer></script>
+<script src="/js/app.js?v={{V}}" defer></script>
+</body>
+</html>

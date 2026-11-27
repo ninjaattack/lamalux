@@ -1,0 +1,119 @@
+{
+  "slug": "que-capacidad-de-lavadora-industrial-elegir",
+  "category": "Elegir máquinas",
+  "title": "¿Qué capacidad de lavadora industrial elegir?",
+  "seo_title": "Qué capacidad de lavadora industrial elegir",
+  "description": "En autoservicio, la base son lavadoras de 13 kg con alguna de 16 o 22 kg para nórdicos. Para grandes volúmenes, 27, 35 o 45 kg. Cada tamaño a escala y con su ficha.",
+  "answer": "Elige según lo que lava tu cliente: en autoservicio, la base son lavadoras de 13 kg, con alguna de 16 o 22 kg para nórdicos y mantas. Para hoteles, residencias y lavanderías propias con mucho volumen encajan 27, 35 o 45 kg. LamaLux tiene lavadoras de 13 a 45 kg.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "6",
+      "l": "lavadoras, de 13 a 45 kg"
+    },
+    {
+      "v": "116",
+      "u": "L",
+      "l": "tambor de la LX13-W"
+    },
+    {
+      "v": "423",
+      "u": "L",
+      "l": "tambor de la LX45-W"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "La gama de 13 a 45 kg",
+      "p": [
+        "LamaLux tiene seis lavadoras soft mount. Así se ven una al lado de otra:"
+      ],
+      "figure": "lineup",
+      "spec": {
+        "cat": "w",
+        "keys": [
+          "load",
+          "vol",
+          "dia",
+          "size",
+          "net"
+        ],
+        "cap": "Capacidad, tambor, medidas y peso"
+      }
+    },
+    {
+      "h2": "13 y 16 kg: la colada diaria",
+      "p": [
+        "Son la base de nuestros conjuntos para autoservicio y encajan en hostels con poco espacio. Como referencia, la OCU compara precios de lavanderías con lavadoras de 10 kg.",
+        "¿Dudas entre una doméstica grande y una industrial? Lo explicamos en [lavadora industrial o doméstica](/guias/lavadora-industrial-o-domestica/)."
+      ],
+      "quote": "varios tamaños de lavadoras"
+    },
+    {
+      "h2": "22 y 27 kg: nórdicos y volumen",
+      "p": [
+        "Sirven para edredones, mantas y ropa de cama. En autoservicio conviene tener al menos una. En hostels, restaurantes y tintorerías, lavan lotes de sábanas o mantelería."
+      ]
+    },
+    {
+      "h2": "35 y 45 kg: grandes volúmenes",
+      "p": [
+        "Para hoteles, residencias y lavanderías propias que lavan mucho de una vez. Llevan entrada de agua de 1\". Pesan 790 y 880 kg y miden 1600 y 1719 mm de alto, así que revisa el acceso y el suelo."
+      ]
+    },
+    {
+      "h2": "¿Una grande o dos pequeñas?",
+      "p": [
+        "Dos pequeñas atienden a dos clientes a la vez. Una grande lava lo que no cabe en las pequeñas. Nuestros conjuntos orientativos combinan las dos:"
+      ],
+      "tool": "plans"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Mejor una lavadora grande o dos pequeñas?",
+      "a": "Dos pequeñas atienden a dos clientes a la vez y una grande lava cargas que no caben en las pequeñas. Nuestros conjuntos para autoservicio combinan las dos."
+    },
+    {
+      "q": "¿Qué secadoras van a juego?",
+      "a": "Las secadoras de tambor individual van de 13 a 33 kg y las dobles, de 2 × 13 a 2 × 27 kg."
+    },
+    {
+      "q": "¿Qué capacidad tiene más sentido para autoservicio?",
+      "a": "Las de 13 kg son la base de nuestros conjuntos para autoservicio. A partir de 40 m² añadimos una de 22 kg para nórdicos y mantas."
+    },
+    {
+      "q": "¿Y si no sé qué combinación me conviene?",
+      "a": "Escríbenos por WhatsApp al +34 613 856 675 con los metros y el tipo de cliente. Te proponemos máquinas y presupuesto."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX16-W",
+    "LX22-W",
+    "LX27-W",
+    "LX35-W",
+    "LX45-W"
+  ],
+  "related": [
+    "cuantas-lavadoras-y-secadoras-necesita-una-lavanderia",
+    "lavadora-industrial-o-domestica",
+    "lavadora-soft-mount-o-hard-mount",
+    "lavanderia-propia-para-hoteles-y-restaurantes",
+    "que-es-una-lavanderia-opl"
+  ],
+  "sources": [
+    {
+      "t": "OCU: lavanderías autoservicio, coste de lavar y secar 10 kg (22 de enero de 2026)",
+      "u": "https://www.ocu.org/electrodomesticos/lavadora/noticias/lavanderias-autoservicio"
+    }
+  ],
+  "quiz": {
+    "label": "Pedir este equipo",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de capacidades y quiero precio del equipo.",
+    "title": "¿Te enviamos el precio de este equipo?",
+    "text": "El botón lleva el conjunto que has elegido arriba. Tres preguntas y te respondemos."
+  }
+}

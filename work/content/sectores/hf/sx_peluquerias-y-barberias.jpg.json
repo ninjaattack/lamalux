@@ -1,0 +1,11 @@
+{
+ "model": "higgsfield-ai/soul/standard",
+ "payload": {
+  "prompt": "A tall neat stack of folded black and charcoal hand towels on a marble shelf in a modern Spanish barbershop, a leather barber chair softly out of focus behind, warm brass details, a folded black cutting cape on top of the stack, clean and stylish. Photorealistic editorial still life, shot on a full-frame camera, 50mm lens, natural soft daylight, realistic fabric texture and fibres, shallow depth of field, calm and premium, Spain. No washing machines, no dryers, no appliances of any kind in the frame. No people's faces. Absolutely no text, no letters, no logos, no labels, no signage, no numbers anywhere in the image.",
+  "aspect_ratio": "3:4",
+  "resolution": "1080p",
+  "num_images": 1
+ },
+ "request_id": "01a1d794-7914-725e-b775-79576f4e6f49",
+ "usd": 0.188
+}

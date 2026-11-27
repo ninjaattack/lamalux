@@ -1,0 +1,127 @@
+{
+  "slug": "distribucion-de-una-lavanderia-autoservicio",
+  "category": "Montar tu lavandería",
+  "title": "¿Cómo distribuir las máquinas en una lavandería autoservicio?",
+  "seo_title": "Distribución de una lavandería autoservicio, con plano",
+  "description": "Lavadoras en una pared con agua y desagüe detrás, secadoras hacia la salida de aire, mesa de doblar y pago junto a la entrada. Plano a escala y calculadora de pared.",
+  "answer": "Pon las lavadoras en fila contra una pared, con el agua y el desagüe detrás. Las secadoras, en la pared más cercana a la fachada o al patio, para que el conducto de aire de 200 mm sea corto. Deja en el centro una mesa de doblar y el punto de pago cerca de la entrada. Mide con las medidas reales de cada máquina.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "839",
+      "u": "mm",
+      "l": "de ancho la LX13-W"
+    },
+    {
+      "v": "800",
+      "u": "mm",
+      "l": "de ancho la LX16-DD"
+    },
+    {
+      "v": "180",
+      "u": "°",
+      "l": "abre la puerta de las secadoras"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Un plano de ejemplo",
+      "p": [
+        "Así cabe nuestro conjunto de 40 a 80 m² en un local de 10 × 6 m:"
+      ],
+      "figure": "plan"
+    },
+    {
+      "h2": "Lavadoras: en fila, con las tomas detrás",
+      "p": [
+        "Las lavadoras necesitan agua y un desagüe de 3\" cada una. En fila contra una pared, las tomas van juntas por detrás y la obra es más sencilla.",
+        "Las lavadoras LamaLux son soft mount: no necesitan bancada ni anclajes, así que puedes moverlas si cambias la distribución."
+      ]
+    },
+    {
+      "h2": "Secadoras: cerca de la salida de aire",
+      "p": [
+        "Cada secadora saca el aire por un conducto de 200 mm. Cuanto más cerca de la fachada o del patio, más corto el conducto.",
+        "La puerta de las secadoras abre 180°: deja paso libre delante para cargar y descargar."
+      ]
+    },
+    {
+      "h2": "Cuántas caben en una pared",
+      "p": [
+        "Mide el largo libre de la pared y prueba con cada modelo:"
+      ],
+      "tool": "wall",
+      "spec": {
+        "cat": "w",
+        "keys": [
+          "load",
+          "size",
+          "net"
+        ],
+        "cap": "Lavadoras: medidas y peso"
+      }
+    },
+    {
+      "h2": "El resto del local",
+      "list": [
+        "Mesa de doblar en el centro o frente a las secadoras.",
+        "Punto de pago y cartel de precios a la vista desde la entrada.",
+        "Asientos junto al escaparate: el cliente espera y el local se ve vivo desde la calle.",
+        "Cuadro eléctrico y cuarto técnico al fondo, fuera del paso.",
+        "Paso libre para el transpalé desde la puerta hasta cada máquina."
+      ]
+    },
+    {
+      "h2": "Si el local es estrecho",
+      "p": [
+        "Gana altura: las [secadoras dobles](/guias/secadora-doble-cuando-conviene/) ponen dos tambores en el hueco de uno y las [columnas](/guias/columna-lavadora-secadora-cuando-conviene/) lavan abajo y secan arriba."
+      ],
+      "spec": {
+        "cat": "dd",
+        "keys": [
+          "load",
+          "size"
+        ],
+        "cap": "Secadoras dobles: medidas"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué espacio dejo entre máquinas?",
+      "a": "El que indique tu instalador para las conexiones y el mantenimiento. En la calculadora de pared puedes probar distintas separaciones."
+    },
+    {
+      "q": "¿Dónde pongo las secadoras?",
+      "a": "Lo más cerca posible de la fachada o del patio, para que el conducto de aire de 200 mm sea corto."
+    },
+    {
+      "q": "¿Puedo poner las lavadoras en un altillo?",
+      "a": "Las soft mount no necesitan bancada, pero un técnico debe comprobar que el forjado aguanta el peso: de 396 kg la LX13-W a 880 kg la LX45-W."
+    },
+    {
+      "q": "¿Me hacéis el plano?",
+      "a": "Mándanos las medidas del local y la posición de las tomas por WhatsApp al +34 613 856 675 y te proponemos una distribución con máquinas."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX22-W",
+    "LX16-DD"
+  ],
+  "related": [
+    "como-elegir-local-para-una-lavanderia-autoservicio",
+    "cuantas-lavadoras-y-secadoras-necesita-una-lavanderia",
+    "requisitos-de-instalacion-lavadora-industrial",
+    "requisitos-de-instalacion-secadora-industrial"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Que me propongáis la distribución",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de distribución. Quiero una propuesta de máquinas para mi local.",
+    "title": "¿Te proponemos la distribución?",
+    "text": "Mándanos las medidas del local y te proponemos máquinas y precio."
+  }
+}

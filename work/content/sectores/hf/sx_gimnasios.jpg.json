@@ -1,0 +1,11 @@
+{
+ "model": "higgsfield-ai/soul/standard",
+ "payload": {
+  "prompt": "Rolled white gym towels stacked in a neat pyramid on a light oak bench in a modern gym changing room, grey lockers and a rack of dumbbells softly blurred behind, black rubber floor, morning light, fresh and clean. This is a changing room, not a laundry room: there are no machines or round doors anywhere. Photorealistic editorial still life, shot on a full-frame camera, 50mm lens, natural soft daylight, realistic fabric texture and fibres, shallow depth of field, calm and premium, Spain. No washing machines, no dryers, no appliances of any kind in the frame. No people's faces. Absolutely no text, no letters, no logos, no labels, no signage, no numbers anywhere in the image.",
+  "aspect_ratio": "3:4",
+  "resolution": "720p",
+  "num_images": 1
+ },
+ "request_id": "01a1d7a5-31fa-74d9-a973-e87e89e3d4c9",
+ "usd": 0.094
+}

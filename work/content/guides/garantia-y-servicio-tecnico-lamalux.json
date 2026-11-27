@@ -1,0 +1,166 @@
+{
+ "slug": "garantia-y-servicio-tecnico-lamalux",
+ "category": "Elegir máquinas",
+ "title": "¿Qué garantía y servicio técnico tienen las máquinas LamaLux?",
+ "seo_title": "Garantía y servicio técnico de LamaLux",
+ "description": "Las máquinas LamaLux tienen 3 años de garantía, dos completos y el tercero en piezas, servicio técnico también después, repuestos en stock y soporte 24/7.",
+ "answer": "Las lavadoras y secadoras LamaLux tienen 3 años de garantía: los dos primeros, completa, con reparación por nuestro técnico, y el tercero, de piezas. El servicio técnico sigue después. Los repuestos esenciales están siempre en stock y el soporte técnico funciona 24/7. Cada máquina pasa 48 horas de prueba de carga después del montaje y está diseñada para 35.000 ciclos.",
+ "published": "2026-11-13",
+ "updated": "2026-11-27",
+ "stats": [
+  {
+   "v": "3",
+   "u": "años",
+   "l": "de garantía: 2 completos y el tercero en piezas"
+  },
+  {
+   "v": "48",
+   "u": "h",
+   "l": "de prueba de carga por máquina tras el montaje"
+  },
+  {
+   "v": "35.000",
+   "l": "ciclos de vida útil de diseño"
+  }
+ ],
+ "sections": [
+  {
+   "h2": "Del montaje al servicio técnico",
+   "steps": [
+    {
+     "t": "Prueba de carga de 48 horas",
+     "d": "Cada máquina la pasa después del montaje."
+    },
+    {
+     "t": "Envío",
+     "d": "Desde almacén, en 24 horas tras el pago. Bajo pedido, de 3 a 4 meses."
+    },
+    {
+     "t": "Instalación y puesta en marcha",
+     "d": "Te acompañamos en las dos."
+    },
+    {
+     "t": "3 años de garantía",
+     "d": "Dos completos y el tercero en piezas. Con soporte técnico 24/7 y repuestos esenciales en stock."
+    },
+    {
+     "t": "Servicio técnico después",
+     "d": "Cuando acaba la garantía, el servicio sigue."
+    }
+   ]
+  },
+  {
+   "h2": "Garantía de 3 años",
+   "p": [
+    "Todas las máquinas tienen 3 años de garantía. Los dos primeros años es completa: piezas y reparación por nuestro técnico. El tercer año cubre las piezas: te las enviamos sin coste.",
+    "Pide las condiciones por escrito junto con el presupuesto."
+   ]
+  },
+  {
+   "h2": "Servicio técnico también después",
+   "p": [
+    "Cuando termina la garantía, LamaLux sigue dando servicio técnico. El soporte técnico está disponible 24/7: escríbenos o llámanos al +34 613 856 675."
+   ]
+  },
+  {
+   "h2": "Repuestos en stock",
+   "p": [
+    "Los repuestos esenciales están siempre en stock. Si necesitas una pieza concreta, pregúntanos por WhatsApp."
+   ]
+  },
+  {
+   "h2": "Prueba de 48 horas y vida útil",
+   "p": [
+    "Cada máquina pasa 48 horas de prueba de carga después del montaje. La vida útil de diseño es de 35.000 ciclos. En las lavadoras, la construcción acompaña:"
+   ],
+   "list": [
+    "Acero inoxidable y carcasa moldeada sin tornillos a la vista.",
+    "Base y tambor soldados por robot.",
+    "Rodamientos con tres retenes de aceite y uno de agua, con aceite lubricante alemán.",
+    "Desagüe de 3\": válvula y tubo grandes que vacían el tambor más rápido."
+   ],
+   "p2": [
+    "Si dudas entre nueva y usada, lo comparamos en [lavadora industrial nueva o de segunda mano](/guias/lavadora-industrial-nueva-o-de-segunda-mano/)."
+   ]
+  },
+  {
+   "h2": "Qué incluye, de un vistazo",
+   "table": {
+    "cap": "Garantía y servicio LamaLux",
+    "head": [
+     "Qué",
+     "Cómo"
+    ],
+    "rows": [
+     [
+      "Garantía de las máquinas",
+      "3 años"
+     ],
+     [
+      "Servicio técnico",
+      "Durante y después de la garantía"
+     ],
+     [
+      "Soporte",
+      "24/7, por teléfono y WhatsApp"
+     ],
+     [
+      "Repuestos esenciales",
+      "Siempre en stock"
+     ],
+     [
+      "Instalación",
+      "Te acompañamos en la instalación y la puesta en marcha"
+     ],
+     [
+      "Sistema de dosificación",
+      "Garantía de por vida mientras mantengas la suscripción"
+     ]
+    ],
+    "src": "Catálogo LamaLux"
+   }
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Cuánto dura la garantía?",
+   "a": "3 años, con servicio técnico durante y después de la garantía."
+  },
+  {
+   "q": "¿El soporte atiende fines de semana?",
+   "a": "Sí. El soporte técnico está disponible 24/7."
+  },
+  {
+   "q": "¿Cuánto tarda en venir un técnico?",
+   "a": "Depende de tu ubicación y de la avería. Pregúntanos por WhatsApp al +34 613 856 675."
+  },
+  {
+   "q": "¿Qué significa 35.000 ciclos?",
+   "a": "Es la vida útil de diseño: el número de ciclos para los que está pensada la máquina."
+  }
+ ],
+ "models": [
+  "LX13-W",
+  "LX16-DD",
+  "LX13-WD"
+ ],
+ "related": [
+  "lavadora-industrial-nueva-o-de-segunda-mano",
+  "mantenimiento-de-lavadoras-industriales",
+  "plazos-de-entrega-de-maquinaria-de-lavanderia",
+  "control-remoto-de-lavanderias",
+  "como-montar-una-lavanderia-autoservicio"
+ ],
+ "sources": [],
+ "quiz": {
+  "label": "Pedir presupuesto con garantía",
+  "biz": "Lavandería autoservicio",
+  "msg": "He leído la guía de garantía y servicio técnico. Quiero presupuesto.",
+  "title": "¿Quieres las condiciones por escrito?",
+  "text": "Te enviamos el presupuesto con la garantía y el servicio incluidos."
+ },
+ "stats_src": [
+  "Datos del catálogo LamaLux",
+  "/catalogo/LamaLux-catalogo-ES.pdf"
+ ]
+}

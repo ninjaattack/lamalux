@@ -1,0 +1,124 @@
+{
+  "slug": "que-es-una-lavanderia-opl",
+  "category": "Por tipo de negocio",
+  "title": "¿Qué es una lavandería OPL?",
+  "seo_title": "Qué es una lavandería OPL (on-premise laundry)",
+  "description": "Una lavandería OPL es la que un negocio monta en sus propias instalaciones para lavar su ropa. Quién la usa, OPL frente a autoservicio y qué máquinas elegir.",
+  "answer": "Una lavandería OPL (on-premise laundry) es la lavandería que un negocio tiene en sus propias instalaciones para lavar su ropa sin externalizar. La usan hoteles, restaurantes, residencias y otros negocios con mucha ropa. Las máquinas LamaLux funcionan en modo OPL o en autoservicio con monedero.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "22 a 45",
+      "u": "kg",
+      "l": "lavadoras para volúmenes altos"
+    },
+    {
+      "v": "2",
+      "l": "modos: OPL o autoservicio con monedero"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "OPL frente a autoservicio",
+      "p": [
+        "En una OPL las máquinas las usa tu personal y no se cobra cada lavado. En una lavandería autoservicio, el cliente paga cada uso con monedas, fichas, QR, tarjeta o app. Las máquinas LamaLux sirven para los dos casos."
+      ],
+      "table": {
+        "cap": "OPL y autoservicio",
+        "head": [
+          "",
+          "OPL (lavandería propia)",
+          "Autoservicio"
+        ],
+        "rows": [
+          [
+            "Quién usa las máquinas",
+            "Tu personal",
+            "Tus clientes"
+          ],
+          [
+            "Cobro por lavado",
+            "No",
+            "Sí: monedas, fichas, QR, tarjeta o app"
+          ],
+          [
+            "Programas",
+            "Los tuyos, por tipo de prenda",
+            "Los que ofreces al cliente"
+          ],
+          [
+            "Máquinas LamaLux",
+            "Mismas máquinas, sin monedero si no hace falta",
+            "Con monedero y pagos"
+          ]
+        ],
+        "src": "Ficha técnica LamaLux"
+      }
+    },
+    {
+      "h2": "Quién monta una OPL",
+      "p": [
+        "Cualquier negocio que lava ropa a diario en volumen:"
+      ],
+      "list": [
+        "Hoteles: sábanas, toallas y albornoces.",
+        "Restaurantes: mantelería, servilletas y uniformes.",
+        "Residencias: ropa de cama y ropa personal.",
+        "Gimnasios, clínicas y otros negocios con mucha ropa."
+      ]
+    },
+    {
+      "h2": "Por qué lavar en casa",
+      "p": [
+        "Controlas cuándo y cómo se lava. No dependes de los horarios de recogida de una lavandería externa.",
+        "Si compensa frente a externalizar depende de tu volumen de ropa. Cuéntanos tu caso y lo vemos."
+      ]
+    },
+    {
+      "h2": "Qué máquinas elegir",
+      "p": [
+        "Para volúmenes altos, lavadoras de 22 a 45 kg y secadoras de 27 o 33 kg. Para negocios pequeños, de 13 o 16 kg. Las lavadoras calientan con electricidad, agua caliente o vapor."
+      ],
+      "figure": "lineup"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué significa OPL?",
+      "a": "On-premise laundry: lavandería en las propias instalaciones del negocio."
+    },
+    {
+      "q": "¿Las máquinas de una OPL llevan monedero?",
+      "a": "No hace falta. Las máquinas LamaLux funcionan en modo OPL o con monedero en autoservicio."
+    },
+    {
+      "q": "¿Necesito bancada para las lavadoras?",
+      "a": "No. Las lavadoras LamaLux son soft mount y no necesitan bancada de acero ni hormigón."
+    },
+    {
+      "q": "¿Qué capacidad necesito?",
+      "a": "Depende de los kilos de ropa que laves al día. Escríbenos por WhatsApp al +34 613 856 675 y te proponemos máquinas."
+    }
+  ],
+  "models": [
+    "LX22-W",
+    "LX45-W",
+    "LX27-DS",
+    "LX33-DS"
+  ],
+  "related": [
+    "lavanderia-propia-para-hoteles-y-restaurantes",
+    "dosificacion-automatica-de-detergente",
+    "que-capacidad-de-lavadora-industrial-elegir",
+    "programas-de-lavado-industrial"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir precio de una OPL",
+    "biz": "Hotel o restaurante",
+    "msg": "He leído la guía de lavandería OPL. Quiero precio.",
+    "title": "¿Montas tu lavandería propia?",
+    "text": "Dinos cuánta ropa lavas al día y te proponemos máquinas con precio."
+  }
+}

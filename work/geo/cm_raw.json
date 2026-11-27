@@ -1,0 +1,968 @@
+{
+  "head" : {
+    "vars" : [ "m", "mLabel", "pop", "date" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "84777"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "74654"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2004-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "84180"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2013-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "83039"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "83117"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "80579"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2010-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "83229"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "84959"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2017-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "84963"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2014-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "82376"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2011-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "84519"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2016-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "75276"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2005-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "76152"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2002-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "83517"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "78674"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2009-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "76603"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2007-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "85144"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "77389"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2008-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "75861"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2006-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "75694"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2001-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "84202"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "84018"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2012-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "84263"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2015-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "87076"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "86384"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "68789"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2001-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "68016"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2004-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "85491"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "73460"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2009-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "86026"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2016-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "84509"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2014-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "66871"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2006-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "65488"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2005-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "76034"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2010-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "86120"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2017-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "80802"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2012-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "85811"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "85584"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2015-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "69184"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2002-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "86261"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "86487"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "83679"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2013-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "71448"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2008-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "85170"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "69440"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2007-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "78476"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2011-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5823"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Ceuta"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "83595"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      }
+    }, {
+      "m" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5831"
+      },
+      "mLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Melilla"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "86780"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-01-01T00:00:00Z"
+      }
+    } ]
+  }
+}

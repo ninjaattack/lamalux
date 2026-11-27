@@ -1,0 +1,136 @@
+{
+  "slug": "epigrafe-iae-de-una-lavanderia-autoservicio",
+  "category": "Montar tu lavandería",
+  "title": "¿Qué epígrafe del IAE tiene una lavandería autoservicio?",
+  "seo_title": "Epígrafe IAE de una lavandería autoservicio",
+  "description": "Hacienda clasificó la lavandería autoservicio sin personal en el epígrafe 969.7 (consulta V2379-20). El lavado y planchado con personal va al 971.1. Fuentes y exenciones.",
+  "answer": "Según la Dirección General de Tributos (consulta V2379-20, de 2020), la lavandería en régimen de autoservicio, con máquinas automáticas y sin personal que preste el servicio, se clasifica en el epígrafe 969.7 del IAE, «Otras máquinas automáticas». El servicio de lavado, limpieza y planchado que hace tu personal va al epígrafe 971.1. Confírmalo con tu gestor.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "969.7",
+      "l": "autoservicio con máquinas, sin personal (DGT, V2379-20)"
+    },
+    {
+      "v": "971.1",
+      "l": "lavado, limpieza y planchado (DGT, 0574-02)"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Autoservicio sin personal: 969.7",
+      "p": [
+        "En la consulta vinculante V2379-20, de 13 de julio de 2020, la Dirección General de Tributos dice que los servicios de lavandería en régimen de autoservicio, a través de máquinas automáticas y sin personal que preste directamente el servicio, se clasifican en el epígrafe 969.7 de la sección primera.",
+        "Esa consulta trataba sobre el tipo reducido del gas natural en el Impuesto sobre Hidrocarburos. La DGT concluyó que las lavanderías autoservicio no pueden aplicarlo."
+      ]
+    },
+    {
+      "h2": "Lavado con personal: 971.1",
+      "p": [
+        "El epígrafe 971.1 es «Tinte, limpieza en seco, lavado y planchado de ropas hechas y de prendas y artículos del hogar usados». En la consulta 0574-02, de 2002, la DGT encuadró ahí un servicio de lavandería para hoteles y restaurantes."
+      ]
+    },
+    {
+      "h2": "Cuál te toca",
+      "table": {
+        "cap": "Epígrafes del IAE según cómo trabajes",
+        "head": [
+          "Cómo trabajas",
+          "Epígrafe que citan las consultas"
+        ],
+        "rows": [
+          [
+            "Autoservicio con máquinas, sin personal que preste el servicio",
+            "969.7, otras máquinas automáticas (V2379-20)"
+          ],
+          [
+            "Lavado, limpieza en seco y planchado con tu personal",
+            "971.1 (0574-02)"
+          ],
+          [
+            "Las dos cosas en el mismo local",
+            "Pregunta a tu gestor si debes darte de alta en los dos"
+          ]
+        ],
+        "src": "Fuentes: consultas de la Dirección General de Tributos"
+      },
+      "note_t": "No es asesoría fiscal",
+      "note": "Te resumimos lo que dicen las consultas publicadas. Tu gestor o asesor fiscal confirma el epígrafe según cómo vas a trabajar."
+    },
+    {
+      "h2": "¿Tienes que pagar el IAE?",
+      "p": [
+        "Darte de alta en el epígrafe es obligatorio, pero pagar el impuesto no siempre. El artículo 82 de la Ley Reguladora de las Haciendas Locales deja exentos:"
+      ],
+      "list": [
+        "A las personas físicas, residentes o no en España.",
+        "A quien empieza una actividad, durante los dos primeros períodos impositivos.",
+        "A las sociedades con un importe neto de la cifra de negocios inferior a 1.000.000 de euros."
+      ]
+    },
+    {
+      "h2": "El epígrafe y la licencia",
+      "p": [
+        "La Ley 12/2012 quita la licencia previa a las actividades de su anexo en locales de hasta 750 m². Ese anexo incluye el grupo 971, pero no el 969.7. Pregunta en tu ayuntamiento qué régimen aplica: lo explicamos en [licencias para abrir una lavandería](/guias/licencias-para-abrir-una-lavanderia-autoservicio/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué epígrafe del IAE es una lavandería autoservicio?",
+      "a": "La Dirección General de Tributos la clasificó en el 969.7, otras máquinas automáticas, cuando funciona con máquinas y sin personal que preste el servicio (consulta V2379-20)."
+    },
+    {
+      "q": "¿Y si ofrezco también lavado por encargo o planchado?",
+      "a": "Ese servicio, hecho por tu personal, encaja en el 971.1. Pregunta a tu gestor si debes darte de alta en los dos epígrafes."
+    },
+    {
+      "q": "¿Pago el IAE si soy autónomo?",
+      "a": "Las personas físicas están exentas del pago según el artículo 82 de la Ley Reguladora de las Haciendas Locales. El alta en el epígrafe sigue siendo necesaria."
+    },
+    {
+      "q": "¿Puede una lavandería autoservicio usar el tipo reducido del gas?",
+      "a": "No. En la consulta V2379-20 la DGT concluyó que solo pueden aplicarlo las actividades industriales de las divisiones 1 a 4 del IAE, y la lavandería autoservicio no lo es."
+    }
+  ],
+  "related": [
+    "licencias-para-abrir-una-lavanderia-autoservicio",
+    "como-montar-una-lavanderia-autoservicio",
+    "secadora-industrial-de-gas-o-electrica",
+    "cuanto-factura-una-lavanderia-autoservicio"
+  ],
+  "sources": [
+    {
+      "t": "Consulta vinculante V2379-20 de la Dirección General de Tributos, 13 de julio de 2020 (texto en conversoriaecnae.es)",
+      "u": "https://www.conversoriaecnae.es/consultas-dgt/v2379-20-especificacion-de-las-actividades-que-pueden"
+    },
+    {
+      "t": "Consulta 0574-02 de la Dirección General de Tributos, 9 de abril de 2002 (texto en conversoriaecnae.es)",
+      "u": "https://www.conversoriaecnae.es/consultas-dgt/0574-02-desea-saber-la-clasificacion-que-corresponde"
+    },
+    {
+      "t": "Buscador oficial de consultas de la Dirección General de Tributos",
+      "u": "https://petete.tributos.hacienda.gob.es/consultas/"
+    },
+    {
+      "t": "Real Decreto Legislativo 2/2004, Ley Reguladora de las Haciendas Locales, artículo 82 (BOE)",
+      "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+    },
+    {
+      "t": "Ley 12/2012, de medidas urgentes de liberalización del comercio y de determinados servicios (BOE, texto consolidado)",
+      "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-15595"
+    }
+  ],
+  "quiz": {
+    "label": "Empezar mi proyecto",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía del epígrafe IAE. Quiero preparar mi lavandería.",
+    "title": "¿Papeles en marcha?",
+    "text": "Mientras tu gestor hace el alta, nosotros te preparamos el equipo y el precio."
+  },
+  "stats_src": [
+    "Fuentes: consultas de la DGT",
+    "#sobre-esta-guia"
+  ]
+}

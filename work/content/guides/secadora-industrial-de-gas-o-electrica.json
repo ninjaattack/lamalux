@@ -1,0 +1,172 @@
+{
+  "slug": "secadora-industrial-de-gas-o-electrica",
+  "category": "Elegir máquinas",
+  "title": "¿Secadora industrial de gas o eléctrica?",
+  "seo_title": "Secadora industrial de gas o eléctrica: cuál elegir",
+  "description": "La secadora de gas pide poca potencia eléctrica; la eléctrica, mucha; la de vapor, una caldera. Comparación con la ficha técnica y test de 3 preguntas.",
+  "answer": "Depende de tu local. La secadora de gas pide poca potencia eléctrica, pero necesita acometida de gas e instalador habilitado. La eléctrica solo necesita luz y salida de aire, pero pide mucha potencia contratada. La de vapor tiene sentido si el edificio ya tiene caldera. Las secadoras LamaLux se fabrican en las tres versiones.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "0,6 a 1,5",
+      "u": "kg/h",
+      "l": "consumo de gas, de LX13-DS a LX33-DS"
+    },
+    {
+      "v": "10,5 a 25,2",
+      "u": "kW",
+      "l": "calefacción eléctrica en el mismo rango"
+    },
+    {
+      "v": "200",
+      "u": "mm",
+      "l": "salida de aire en las tres versiones"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Qué cambia entre gas, electricidad y vapor",
+      "p": [
+        "Solo cambia de dónde sale el calor. El tambor con giro inverso, el filtro de pelusa, el ventilador y la salida de aire son los mismos."
+      ],
+      "figure": "gaselec"
+    },
+    {
+      "h2": "Secadora de gas",
+      "p": [
+        "Calienta con un quemador. Encaja si tu local ya tiene gas o puede tenerlo. La instalación de gas la hace una empresa instaladora de gas habilitada."
+      ],
+      "list": [
+        "Entrada de gas de 1/2\".",
+        "Consumo de gas de 0,6 kg/h (LX13-DS) a 1,5 kg/h (LX33-DS).",
+        "Válvulas y controladores de gas White-Rodgers y Fenwal."
+      ],
+      "spec": {
+        "cat": "ds",
+        "keys": [
+          "load",
+          "gas",
+          "motor",
+          "fan"
+        ],
+        "cap": "Versión de gas: consumo y potencia eléctrica que sigue necesitando"
+      }
+    },
+    {
+      "h2": "Secadora eléctrica",
+      "p": [
+        "Calienta con resistencias. Solo necesita luz y salida de aire, pero pide mucha potencia. Revisa la potencia contratada antes de elegir."
+      ],
+      "spec": {
+        "cat": "ds",
+        "keys": [
+          "load",
+          "heat",
+          "motor",
+          "fan"
+        ],
+        "cap": "Versión eléctrica: potencia por modelo"
+      }
+    },
+    {
+      "h2": "Secadora de vapor",
+      "p": [
+        "Usa el vapor de una caldera que ya exista, por ejemplo en un hotel. Solo tiene sentido si ya hay vapor en el edificio."
+      ]
+    },
+    {
+      "h2": "Comparación",
+      "table": {
+        "cap": "Gas, eléctrica o vapor",
+        "head": [
+          "",
+          "Gas",
+          "Eléctrica",
+          "Vapor"
+        ],
+        "rows": [
+          [
+            "Qué necesita el local",
+            "Acometida de gas y entrada de 1/2\"",
+            "Mucha potencia eléctrica",
+            "Caldera de vapor en el edificio"
+          ],
+          [
+            "Potencia eléctrica",
+            "Motor y ventilador",
+            "Calefacción, motor y ventilador",
+            "Motor y ventilador"
+          ],
+          [
+            "Salida de aire",
+            "200 mm",
+            "200 mm",
+            "200 mm"
+          ],
+          [
+            "Encaja en",
+            "Locales con gas",
+            "Locales sin gas y con potencia",
+            "Hoteles y edificios con caldera"
+          ]
+        ],
+        "src": "Ficha técnica LamaLux"
+      }
+    },
+    {
+      "h2": "Cómo decidir",
+      "p": [
+        "Compara tus tarifas de gas y de luz, la potencia que puedes contratar y lo que cuesta llevar el gas al local. No hay una respuesta única. Empieza por estas tres preguntas:"
+      ],
+      "tool": "gasdec"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál gasta menos?",
+      "a": "Depende de lo que pagues por el gas y por la luz en tu zona. Compáralo con tus tarifas reales."
+    },
+    {
+      "q": "¿Quién instala una secadora de gas?",
+      "a": "Una empresa instaladora de gas habilitada, según el reglamento de combustibles gaseosos. LamaLux te acompaña en la instalación de las máquinas y la puesta en marcha."
+    },
+    {
+      "q": "¿Qué salida de aire necesitan?",
+      "a": "Las secadoras LamaLux de tambor individual tienen salida de aire de 200 mm en las tres versiones."
+    },
+    {
+      "q": "¿Qué seguridad llevan?",
+      "a": "Sensores con corte de emergencia y filtro de pelusa. Las de gas llevan válvulas y controladores White-Rodgers y Fenwal."
+    }
+  ],
+  "models": [
+    "LX13-DS",
+    "LX19-DS",
+    "LX27-DS",
+    "LX33-DS"
+  ],
+  "related": [
+    "requisitos-de-instalacion-secadora-industrial",
+    "potencia-electrica-para-una-lavanderia",
+    "consumo-electrico-lavadora-y-secadora-industrial",
+    "secadora-doble-cuando-conviene"
+  ],
+  "sources": [
+    {
+      "t": "Real Decreto 919/2006, Reglamento técnico de distribución y utilización de combustibles gaseosos (BOE)",
+      "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-15345"
+    },
+    {
+      "t": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión (BOE)",
+      "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099"
+    }
+  ],
+  "quiz": {
+    "label": "Pedir precio de secadoras",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de secadoras de gas o eléctricas. Quiero precio de secadoras.",
+    "title": "¿Gas, electricidad o vapor en tu local?",
+    "text": "Dinos qué tomas tienes y te proponemos la versión y el precio."
+  }
+}

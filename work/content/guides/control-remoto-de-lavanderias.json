@@ -1,0 +1,100 @@
+{
+  "slug": "control-remoto-de-lavanderias",
+  "category": "Pago y gestión",
+  "title": "¿Cómo se controla una lavandería a distancia?",
+  "seo_title": "Control a distancia de lavanderías autoservicio",
+  "description": "Con el control a distancia de LamaLux ves si cada máquina está libre, en uso o en mantenimiento, recibes alertas y cambias precios y programas sin ir a la tienda.",
+  "answer": "Con el control a distancia de LamaLux ves el estado de cada máquina (libre, en uso o en mantenimiento) y recibes alertas. Puedes cambiar precios, programas y duración de los ciclos sin ir a la tienda. Si tienes varias tiendas, las ves todas en un mismo panel.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "3",
+      "l": "estados por máquina: libre, en uso o mantenimiento"
+    },
+    {
+      "v": "24/7",
+      "l": "soporte técnico si algo falla"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Lo que ves en el panel",
+      "figure": "states",
+      "p": [
+        "Ves si cada lavadora y cada secadora está libre, en uso o en mantenimiento, en tiempo real. Sabes cómo va la tienda sin estar allí."
+      ]
+    },
+    {
+      "h2": "Alertas",
+      "p": [
+        "El sistema te avisa al instante por fallos o falta de detergente. Puedes reaccionar antes de que un cliente tenga que llamarte."
+      ],
+      "note_t": "Si algo falla",
+      "note": "El soporte técnico de LamaLux está disponible 24/7 y los repuestos esenciales están en stock."
+    },
+    {
+      "h2": "Cambios sin desplazarte",
+      "p": [
+        "Desde el panel puedes:"
+      ],
+      "list": [
+        "Cambiar los precios de lavado y secado.",
+        "Cambiar programas.",
+        "Ajustar la duración de los ciclos."
+      ]
+    },
+    {
+      "h2": "Varias tiendas en un panel",
+      "p": [
+        "Si tienes más de un local, los gestionas todos desde el mismo panel. Con la [app de reservas](/guias/app-de-reservas-para-lavanderias/) sumas informes de ingresos y de ocupación. Así decides con datos dónde subir o bajar precios."
+      ]
+    },
+    {
+      "h2": "Para quién es útil",
+      "p": [
+        "Para dueños que no están en la tienda todo el día y para lavanderías sin personal. También para hostels y residencias, donde nadie vigila la sala de lavado."
+      ],
+      "photos": [
+        "pasillo-portugal"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Tengo que ir a la tienda para cambiar precios?",
+      "a": "No. Cambias precios, programas y duración de los ciclos a distancia."
+    },
+    {
+      "q": "¿Puedo ver varias lavanderías a la vez?",
+      "a": "Sí. Ves varias tiendas en un solo panel."
+    },
+    {
+      "q": "¿Sirve para una lavandería sin personal?",
+      "a": "Sí. Ves el estado de las máquinas, recibes alertas y ajustas la tienda sin estar allí."
+    },
+    {
+      "q": "¿Qué necesito para instalarlo?",
+      "a": "Depende de tus máquinas y de tu local. Pregúntanos por WhatsApp al +34 613 856 675."
+    }
+  ],
+  "models": [],
+  "related": [
+    "app-de-reservas-para-lavanderias",
+    "sistemas-de-pago-lavanderia-autoservicio",
+    "mantenimiento-de-lavadoras-industriales",
+    "como-montar-una-lavanderia-autoservicio"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir una demo del control",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de control a distancia. Quiero una demo y precio.",
+    "title": "¿Tu tienda en el móvil?",
+    "text": "Te enseñamos el panel y te enviamos el precio con las máquinas."
+  },
+  "stats_src": [
+    "Datos del catálogo LamaLux",
+    "/catalogo/LamaLux-catalogo-ES.pdf"
+  ]
+}

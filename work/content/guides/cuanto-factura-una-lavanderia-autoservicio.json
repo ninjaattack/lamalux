@@ -1,0 +1,124 @@
+{
+  "slug": "cuanto-factura-una-lavanderia-autoservicio",
+  "category": "Montar tu lavandería",
+  "title": "¿Cuánto factura una lavandería autoservicio?",
+  "seo_title": "Cuánto factura una lavandería autoservicio",
+  "description": "Lavadoras × lavados al día × 30 × (precio del lavado + % que seca × precio del secado). Calculadora con precios medios de la OCU y qué gastos restar después.",
+  "answer": "Depende de cuántas lavadoras tengas, de cuántos lavados hace cada una al día y de tus precios. La facturación bruta mensual se estima así: lavadoras × lavados al día por máquina × 30 × (precio del lavado + % de clientes que también secan × precio del secado). Es una estimación de ingresos, no de beneficio.",
+  "published": "2026-11-13",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "4,50",
+      "u": "€",
+      "l": "lavado de 10 kg, media en España (OCU, enero de 2026)"
+    },
+    {
+      "v": "2,00",
+      "u": "€",
+      "l": "secado, misma fuente"
+    },
+    {
+      "v": "30",
+      "l": "días por mes en la fórmula"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Calcula tu facturación",
+      "p": [
+        "Mueve los valores con los datos de tu zona. Los lavados al día y el porcentaje que seca son ejemplos: cámbialos."
+      ],
+      "tool": "rev"
+    },
+    {
+      "h2": "La fórmula",
+      "p": [
+        "Nuestra calculadora multiplica estos datos y te da los ingresos brutos de un mes:"
+      ],
+      "list": [
+        "Número de lavadoras.",
+        "Lavados al día por máquina.",
+        "Precio del lavado.",
+        "Porcentaje de clientes que también secan y precio del secado."
+      ],
+      "formula": "Facturación bruta al mes = lavadoras × lavados al día × 30 × (precio del lavado + % que también seca × precio del secado)"
+    },
+    {
+      "h2": "Precios por defecto",
+      "p": [
+        "La calculadora parte de la media en España para 10 kg según la OCU (enero de 2026): 4,50 € el lavado y 2,00 € el secado. Son orientativos. Cámbialos por los de tu zona.",
+        "Cómo fijar los tuyos, en [cuánto cobrar en una lavandería autoservicio](/guias/precios-de-una-lavanderia-autoservicio/)."
+      ]
+    },
+    {
+      "h2": "Qué no incluye",
+      "p": [
+        "Son ingresos brutos. Para saber lo que gana el negocio, resta los gastos:"
+      ],
+      "list": [
+        "Alquiler del local.",
+        "Luz, agua y gas. El gasto eléctrico lo estimas en [consumo eléctrico](/guias/consumo-electrico-lavadora-y-secadora-industrial/).",
+        "Detergente y productos.",
+        "Mantenimiento y limpieza.",
+        "Seguros, gestoría e impuestos.",
+        "Compra o financiación de las máquinas."
+      ],
+      "p2": [
+        "Para restar tus gastos y ver a partir de cuántos lavados al día cubres costes, usa el [simulador con gastos y punto de equilibrio](/franquicia/rentabilidad/)."
+      ]
+    },
+    {
+      "h2": "Cómo usarla bien",
+      "p": [
+        "Prueba un escenario prudente y otro optimista. Ajusta los lavados al día a lo que veas en tu zona. Para ordenar inversión, ingresos y gastos, sigue el [plan de negocio](/guias/plan-de-negocio-lavanderia-autoservicio/)."
+      ],
+      "note_t": "¿Dudas con los datos?",
+      "note": "Escríbenos por WhatsApp al +34 613 856 675 y repasamos contigo los números de tu local."
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos lavados al día hace una lavadora?",
+      "a": "Depende de la zona, los precios y la competencia. No hay una cifra fija: prueba varios valores en la calculadora."
+    },
+    {
+      "q": "¿Qué rentabilidad tiene una lavandería autoservicio?",
+      "a": "Depende del alquiler, la ocupación y tus precios, y no damos porcentajes de rentabilidad. Haz tus números con la calculadora y resta tus gastos reales."
+    },
+    {
+      "q": "¿Por qué la fórmula multiplica por 30?",
+      "a": "Porque convierte los lavados de un día en un mes de 30 días. Si abres menos días, baja los lavados al día."
+    },
+    {
+      "q": "¿Los precios de la OCU sirven para mis máquinas?",
+      "a": "Son la media en España para 10 kg en enero de 2026. Ajusta el precio a la capacidad de tus lavadoras y a tu zona."
+    }
+  ],
+  "models": [],
+  "related": [
+    "cuanto-cuesta-montar-una-lavanderia-autoservicio",
+    "plan-de-negocio-lavanderia-autoservicio",
+    "precios-de-una-lavanderia-autoservicio",
+    "cuantas-lavadoras-y-secadoras-necesita-una-lavanderia",
+    "consumo-electrico-lavadora-y-secadora-industrial",
+    "como-montar-una-lavanderia-autoservicio"
+  ],
+  "sources": [
+    {
+      "t": "OCU: lavanderías autoservicio, coste de lavar y secar 10 kg (22 de enero de 2026)",
+      "u": "https://www.ocu.org/electrodomesticos/lavadora/noticias/lavanderias-autoservicio"
+    }
+  ],
+  "quiz": {
+    "label": "Pedir precio del equipo",
+    "biz": "Lavandería autoservicio",
+    "msg": "He hecho mis números con la calculadora de facturación de la guía.",
+    "title": "¿Te salen los números?",
+    "text": "Pide el precio del equipo y termina tu cálculo con la inversión real."
+  },
+  "stats_src": [
+    "Precios medios de la OCU, enero de 2026",
+    "https://www.ocu.org/electrodomesticos/lavadora/noticias/lavanderias-autoservicio"
+  ]
+}

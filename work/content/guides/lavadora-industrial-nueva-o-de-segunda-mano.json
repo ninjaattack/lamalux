@@ -1,0 +1,149 @@
+{
+  "slug": "lavadora-industrial-nueva-o-de-segunda-mano",
+  "category": "Elegir máquinas",
+  "title": "¿Lavadora industrial nueva o de segunda mano?",
+  "seo_title": "Lavadora industrial nueva o de segunda mano: cómo decidir",
+  "description": "Una usada cuesta menos al principio, pero llega sin historial claro y con parte de su vida útil gastada. Qué preguntar antes de comprar usada y qué te da una nueva.",
+  "answer": "Una lavadora industrial de segunda mano cuesta menos al principio, pero llega con parte de su vida útil gastada, sin historial de mantenimiento claro y con la garantía que pacte el vendedor. Una nueva de LamaLux tiene 3 años de garantía, pasa 48 horas de prueba de carga y está diseñada para 35.000 ciclos. Si compras usada, pide historial, ciclos y garantía por escrito.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "3",
+      "u": "años",
+      "l": "de garantía en las máquinas nuevas LamaLux"
+    },
+    {
+      "v": "48",
+      "u": "h",
+      "l": "de prueba de carga por máquina"
+    },
+    {
+      "v": "35.000",
+      "l": "ciclos de vida útil de diseño"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Nueva o usada, de un vistazo",
+      "table": {
+        "cap": "Lavadora industrial nueva frente a usada",
+        "head": [
+          "",
+          "Nueva LamaLux",
+          "Usada"
+        ],
+        "rows": [
+          [
+            "Garantía",
+            "3 años, con servicio técnico también después",
+            "La que pacte el vendedor"
+          ],
+          [
+            "Vida útil",
+            "Entera: diseñada para 35.000 ciclos",
+            "Parte ya gastada; pregunta cuántos ciclos lleva"
+          ],
+          [
+            "Prueba antes de salir",
+            "48 horas de prueba de carga",
+            "Según el vendedor"
+          ],
+          [
+            "Repuestos",
+            "Esenciales siempre en stock",
+            "Depende del modelo y del año"
+          ],
+          [
+            "Instalación",
+            "Te acompañamos en la instalación y la puesta en marcha",
+            "Depende del vendedor"
+          ],
+          [
+            "Pago y control",
+            "Monedas, QR, tarjeta y app; control a distancia",
+            "El que traiga la máquina"
+          ]
+        ],
+        "src": "Datos de LamaLux: catálogo y ficha técnica"
+      }
+    },
+    {
+      "h2": "Qué preguntar si compras usada",
+      "p": [
+        "No hay que descartarla, pero compra con datos:"
+      ],
+      "list": [
+        "Cuántos ciclos u horas lleva y en qué tipo de negocio trabajó.",
+        "Historial de mantenimiento y averías, por escrito.",
+        "Año de fabricación y si quedan repuestos de ese modelo.",
+        "Si es hard mount: necesitará bancada y anclajes. Ver [soft mount o hard mount](/guias/lavadora-soft-mount-o-hard-mount/).",
+        "Tensión, potencia y tipo de calefacción: que encajen con tu local.",
+        "Qué sistema de pago lleva y si admite QR, tarjeta o app.",
+        "Qué garantía da el vendedor y quién se encarga del transporte y la instalación."
+      ]
+    },
+    {
+      "h2": "Qué te da una nueva",
+      "p": [
+        "Cada máquina LamaLux pasa 48 horas de prueba de carga después del montaje. Tiene 3 años de garantía, servicio técnico durante y después, soporte 24/7 y repuestos esenciales en stock."
+      ],
+      "big": {
+        "v": "35.000",
+        "l": "ciclos de vida útil de diseño: la máquina empieza su vida contigo, no a mitad."
+      },
+      "list": [
+        "Lavadoras soft mount: sin bancada ni anclajes.",
+        "Centrifugado hasta 1000 rpm y factor G hasta 363.",
+        "Pantalla táctil en 16 idiomas y programas que creas y guardas.",
+        "Desinfección UV con dos lámparas durante todo el ciclo."
+      ]
+    },
+    {
+      "h2": "El precio no es solo el de compra",
+      "p": [
+        "Al comparar, suma lo que cuesta poner la máquina en marcha y mantenerla: transporte, instalación, piezas, paradas por avería y el cliente que se va si la máquina no funciona. Pide el precio de la nueva y compara con la usada en las mismas condiciones."
+      ],
+      "note_t": "Plazos",
+      "note": "Una máquina LamaLux en almacén sale en 24 horas tras el pago. Bajo pedido tarda de 3 a 4 meses."
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Vende LamaLux máquinas de segunda mano?",
+      "a": "No. LamaLux vende máquinas nuevas, con 3 años de garantía y 48 horas de prueba de carga."
+    },
+    {
+      "q": "¿Cuánto dura una lavadora industrial?",
+      "a": "Las lavadoras LamaLux están diseñadas para 35.000 ciclos. Cuánto dura una concreta depende del uso y del mantenimiento."
+    },
+    {
+      "q": "¿Qué garantía tiene una lavadora industrial usada?",
+      "a": "La que te dé el vendedor. Pídela por escrito antes de pagar."
+    },
+    {
+      "q": "¿Y una secadora industrial de segunda mano?",
+      "a": "Aplica lo mismo: historial, repuestos y garantía. En las de gas, la instalación la revisa una empresa instaladora de gas habilitada."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX22-W",
+    "LX13-DS",
+    "LX16-DD"
+  ],
+  "related": [
+    "garantia-y-servicio-tecnico-lamalux",
+    "lavadora-soft-mount-o-hard-mount",
+    "mantenimiento-de-lavadoras-industriales",
+    "cuanto-cuesta-montar-una-lavanderia-autoservicio"
+  ],
+  "sources": [],
+  "quiz": {
+    "label": "Pedir precio de una máquina nueva",
+    "biz": "Lavandería autoservicio",
+    "msg": "He leído la guía de nueva o segunda mano. Quiero comparar con el precio de una nueva.",
+    "title": "¿Comparamos con una nueva?",
+    "text": "Dinos qué máquina buscas y te enviamos el precio para comparar."
+  }
+}

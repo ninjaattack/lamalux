@@ -1,0 +1,130 @@
+{
+  "slug": "potencia-electrica-para-una-lavanderia",
+  "category": "Instalación y uso",
+  "title": "¿Qué potencia eléctrica necesita una lavandería autoservicio?",
+  "seo_title": "Potencia eléctrica de una lavandería: cómo calcularla",
+  "description": "Suma los kW de placa de cada máquina: calefacción y motor en lavadoras; calefacción, motor y ventilador en secadoras. Calculadora con la ficha técnica.",
+  "answer": "Empieza sumando la potencia de placa de cada máquina: calefacción y motor en las lavadoras; calefacción, motor y ventilador en las secadoras. La calefacción es lo que más pesa: con secadoras de gas la suma baja mucho. Con esa cifra, tu electricista calcula la potencia a contratar según cuántas máquinas calientan a la vez.",
+  "published": "2026-11-14",
+  "updated": "2026-11-14",
+  "stats": [
+    {
+      "v": "11,2",
+      "u": "kW",
+      "l": "LX13-W: 9 de calefacción y 2,2 de motor"
+    },
+    {
+      "v": "11,12",
+      "u": "kW",
+      "l": "LX13-DS eléctrica: calefacción, motor y ventilador"
+    },
+    {
+      "v": "0,62",
+      "u": "kW",
+      "l": "LX13-DS de gas: solo motor y ventilador"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Suma tu equipo",
+      "p": [
+        "Elige un conjunto o pon tus máquinas. La calculadora suma los kW de placa de la ficha técnica:"
+      ],
+      "tool": "power"
+    },
+    {
+      "h2": "Qué consume cada máquina",
+      "p": [
+        "En las lavadoras manda la calefacción eléctrica. El variador mueve el motor, así que no se suma aparte."
+      ],
+      "spec": {
+        "cat": "w",
+        "keys": [
+          "load",
+          "heat",
+          "motor"
+        ],
+        "cap": "Lavadoras: potencia de placa"
+      }
+    },
+    {
+      "h2": "Secadoras: gas o electricidad cambia todo",
+      "p": [
+        "Una secadora eléctrica suma su calefacción. Una de gas solo pide motor y ventilador: de 0,62 a 0,92 kW por tambor."
+      ],
+      "spec": {
+        "cat": "ds",
+        "keys": [
+          "load",
+          "heat",
+          "motor",
+          "fan"
+        ],
+        "cap": "Secadoras: potencia de placa"
+      },
+      "p2": [
+        "Las secadoras dobles tienen dos tambores: cuenta dos veces cada cifra. Compara versiones en [secadora de gas o eléctrica](/guias/secadora-industrial-de-gas-o-electrica/)."
+      ]
+    },
+    {
+      "h2": "Potencia instalada no es potencia contratada",
+      "p": [
+        "La suma de placas es el máximo si todo calentara a la vez. Rara vez pasa: las resistencias no están encendidas todo el ciclo y no todas las máquinas arrancan juntas.",
+        "Tu electricista calcula la potencia a contratar y diseña la instalación. Por ley, la hace una empresa instaladora, como pide el Reglamento electrotécnico para baja tensión."
+      ],
+      "note_t": "Pregunta antes de contratar",
+      "note": "La tensión y las fases de cada modelo confírmalas con LamaLux antes de pedir la potencia a la compañía eléctrica."
+    },
+    {
+      "h2": "Cómo bajar la potencia necesaria",
+      "list": [
+        "Secadoras de gas: quitan la calefacción eléctrica de la suma.",
+        "Lavadoras con agua caliente o vapor: si el edificio tiene caldera, la calefacción no sale de la línea eléctrica.",
+        "Programas en frío o a baja temperatura: la resistencia trabaja menos."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánta potencia necesita una lavadora industrial?",
+      "a": "Según la ficha LamaLux, de 11,2 kW la LX13-W (9 de calefacción y 2,2 de motor) a 32,5 kW la LX45-W (27 y 5,5)."
+    },
+    {
+      "q": "¿Sumo el variador al motor?",
+      "a": "No. El variador alimenta el motor; su potencia no se suma aparte."
+    },
+    {
+      "q": "¿Qué potencia contrato?",
+      "a": "La calcula tu electricista con la simultaneidad real de tu local. La suma de placas es el punto de partida."
+    },
+    {
+      "q": "¿Qué tensión necesitan las máquinas?",
+      "a": "Confírmalo con LamaLux para cada modelo por WhatsApp al +34 613 856 675 antes de encargar la instalación."
+    }
+  ],
+  "models": [
+    "LX13-W",
+    "LX22-W",
+    "LX13-DS",
+    "LX16-DD"
+  ],
+  "related": [
+    "consumo-electrico-lavadora-y-secadora-industrial",
+    "secadora-industrial-de-gas-o-electrica",
+    "requisitos-de-instalacion-lavadora-industrial",
+    "como-montar-una-lavanderia-autoservicio"
+  ],
+  "sources": [
+    {
+      "t": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión (BOE)",
+      "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099"
+    }
+  ],
+  "quiz": {
+    "label": "Pedir fichas y precio de mi equipo",
+    "biz": "Lavandería autoservicio",
+    "msg": "He calculado la potencia de mi equipo en la guía. Quiero fichas y precio.",
+    "title": "¿Se lo pasas a tu electricista?",
+    "text": "Te enviamos las fichas de cada máquina y el precio del equipo."
+  }
+}

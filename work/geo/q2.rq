@@ -1,0 +1,8 @@
+SELECT ?m ?mLabel ?pop ?date ?ccaa ?ccaaLabel ?prov ?provLabel WHERE {
+  ?m wdt:P31/wdt:P279* wd:Q2074737 .
+  ?m p:P1082 ?st . ?st ps:P1082 ?pop ; wikibase:rank wikibase:PreferredRank . OPTIONAL { ?st pq:P585 ?date }
+  FILTER(?pop >= 35000)
+  ?m wdt:P131+ ?ccaa . ?ccaa wdt:P31 wd:Q10742 .
+  OPTIONAL { ?m wdt:P131+ ?prov . ?prov wdt:P31 wd:Q162620 . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es". }
+}

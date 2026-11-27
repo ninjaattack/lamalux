@@ -1,0 +1,5 @@
+SELECT ?m ?mLabel ?pop ?date WHERE {
+  VALUES ?m { wd:Q10282 }
+  ?m p:P1082 ?st . ?st ps:P1082 ?pop ; wikibase:rank wikibase:PreferredRank . OPTIONAL { ?st pq:P585 ?date }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es". }
+}

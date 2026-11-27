@@ -1,0 +1,11 @@
+{
+ "model": "higgsfield-ai/soul/standard",
+ "payload": {
+  "prompt": "Football team kits, matching jerseys, shorts and socks, hung neatly in a row in a changing room with wooden benches, a mesh bag of balls on the floor, stadium light, no numbers, no crests, plain fabric. Photorealistic editorial still life, shot on a full-frame camera, 50mm lens, natural soft daylight, realistic fabric texture and fibres, shallow depth of field, calm and premium, Spain. No washing machines, no dryers, no appliances of any kind in the frame. No people's faces. Absolutely no text, no letters, no logos, no labels, no signage, no numbers anywhere in the image.",
+  "aspect_ratio": "3:4",
+  "resolution": "1080p",
+  "num_images": 1
+ },
+ "request_id": "01a1d7a0-8446-736a-994b-36970044cdac",
+ "usd": 0.188
+}

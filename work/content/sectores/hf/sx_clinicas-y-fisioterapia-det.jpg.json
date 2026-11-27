@@ -1,0 +1,11 @@
+{
+ "model": "higgsfield-ai/soul/standard",
+ "payload": {
+  "prompt": "A physiotherapy clinic treatment room, a padded treatment table with a fresh white towel and a face-hole cover, a neat stack of folded white towels and pillowcases on a wooden shelf, a foam roller, soft daylight, calm and clean. Photorealistic editorial still life, shot on a full-frame camera, 50mm lens, natural soft daylight, realistic fabric texture and fibres, shallow depth of field, calm and premium, Spain. No washing machines, no dryers, no appliances of any kind in the frame. No people's faces. Absolutely no text, no letters, no logos, no labels, no signage, no numbers anywhere in the image.",
+  "aspect_ratio": "4:3",
+  "resolution": "720p",
+  "num_images": 1
+ },
+ "request_id": "01a1d7bf-7e90-740f-b14f-cfb32c26c3ad",
+ "usd": 0.094
+}
