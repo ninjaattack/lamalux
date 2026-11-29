@@ -51,7 +51,7 @@ def build(con, m, l):
     with_photo = bool(from_step) and m["step"] >= from_step and os.path.exists(PHOTO)
     e = EmailMessage()
     e["From"] = f"{flow.cfg(con, 'firmante')} · LamaLux <{frm}>"
-    e["To"] = rules.first(l["email"])
+    e["To"] = flow.email_to(con, l)
     e["Subject"] = m["subject"]
     e["Date"] = formatdate(localtime=True)
     e["Message-ID"] = make_msgid(domain=frm.split("@")[-1])

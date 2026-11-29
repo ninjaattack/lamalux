@@ -46,7 +46,7 @@ def payload(con, m, l):
     lang = m["lang"] if m["lang"] in LANG_CODE else "es"
     _, order = template_body(lang, m["offer"], m["step"])
     vals = {"f": flow.cfg(con, "firmante"), "name": texts.nice_name(l["name"], lang)}
-    num = re.sub(r"\D", "", rules.first(l["mobile"]))
+    num = re.sub(r"\D", "", flow.phone_to(con, l))
     comps = [{"type": "body", "parameters": [{"type": "text", "text": vals[k]} for k in order]},
              {"type": "button", "sub_type": "url", "index": "0", "parameters": [{"type": "text", "text": l["code"]}]}]
     img = flow.cfg(con, "wa_image")

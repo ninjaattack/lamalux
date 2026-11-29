@@ -110,6 +110,7 @@ select.pill{appearance:none;border:0;font:700 14px/1 var(--head);color:var(--ink
 .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
 .tabs .pill{background:var(--bg);cursor:pointer}.tabs .pill.on{background:var(--ink);color:#fff}
 
+.box .btn:not(.primary):not(.dark):not(.wa),.box .search{background:var(--bg)}
 /* режим отправки */
 .send{max-width:640px;margin:0 auto}
 .prog{height:8px;border-radius:99px;background:var(--card);overflow:hidden;margin:6px 0 22px}
@@ -126,6 +127,9 @@ select.pill{appearance:none;border:0;font:700 14px/1 var(--head);color:var(--ink
 .alert{display:flex;gap:12px;align-items:center;padding:16px 20px;border-radius:var(--r-card);background:#fde8e3;color:#7c2414;font-weight:700;margin-bottom:14px}
 .alert.soft{background:#fdf0cf;color:#7a5600}
 .alert .btn{margin-left:auto;background:#fff}
+.pulse{width:12px;height:12px;border-radius:50%;background:#c28a00;flex:none}
+.pulse.on{animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.5);opacity:.45}}
 
 /* каналы */
 .chan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}

@@ -103,6 +103,7 @@ def api_today(con):
     warm_total = con.execute(f"SELECT COUNT(*) FROM laundries WHERE {hot}").fetchone()[0]
     one = lambda s: con.execute(s).fetchone()[0]
     return {"day": day, "stats": flow.stats(con, day), "queue": queue, "warm": warm, "warm_total": warm_total, "channels": channels(con),
+            "test": dict(TEST, mode=flow.test_on(con), can=flow.real_sends(con) == 0),
             "totals": {"points": one("SELECT COUNT(*) FROM laundries"),
                        "owners": one("SELECT COUNT(DISTINCT owner_key) FROM laundries WHERE channel IN ('wa','email') AND status!='office'"),
                        "left": one("SELECT COUNT(DISTINCT owner_key) FROM laundries WHERE channel IN ('wa','email') AND status='new'")},
@@ -117,7 +118,7 @@ def api_laundry(con, lid):
     if m:
         msg = {"mid": m["id"], "status": m["status"], "channel": m["channel"], "channel_ru": CH_RU[m["channel"]],
                "lang_ru": LANG_RU.get(m["lang"], m["lang"]), "subject": m["subject"] if m["channel"] == "email" else "", "body": m["body"],
-               "wa": texts.wa_link(l["mobile"], m["body"]) if m["channel"] == "wa" else "", "draft": False, "step": m["step"],
+               "wa": texts.wa_link(flow.phone_to(con, l), m["body"]) if m["channel"] == "wa" else "", "draft": False, "step": m["step"],
                "variant_ru": texts.VARIANT_RU.get(m["variant"], ""), "words": texts.words(m["body"].split("\n\n")[0]),
                "preview": f"/api/email?mid={m['id']}" if m["channel"] == "email" else ""}
     else:   # ещё не в очереди: показываем, что ушло бы
@@ -139,7 +140,7 @@ def api_laundry(con, lid):
              lang_ru=LANG_RU.get(l["lang"], l["lang"]), page=f"/p/{l['code']}?v=0", message=msg, events=ev, signals=sig)
     if l["status"] in ("replied", "talk", "opened", "call") and rules.first(l["mobile"]):      # готовый ответ со ссылкой
         rt = flow.reply_text(con, l)
-        d["reply"] = {"body": rt, "wa": texts.wa_link(l["mobile"], rt)}
+        d["reply"] = {"body": rt, "wa": texts.wa_link(flow.phone_to(con, l), rt)}
     return d
 
 
@@ -278,7 +279,8 @@ class H(BaseHTTPRequestHandler):
                 if p == "/api/summary":
                     return self.send(200, api_summary(CON))
                 if p == "/api/channels":
-                    return self.send(200, dict(channels(CON), settings={k: flow.cfg(CON, k) for k in flow.DEFAULTS}))
+                    return self.send(200, dict(channels(CON), settings={k: flow.cfg(CON, k) for k in flow.DEFAULTS},
+                                               test=dict(TEST, mode=flow.test_on(CON), can=flow.real_sends(CON) == 0)))
                 if p == "/api/email":
                     h = email_preview(CON, (qs.get("mid") or ["0"])[0], 2 if (qs.get("step") or [""])[0] == "2" else None)
                     return self.send(200 if h else 404, h or "<h1>404</h1>", "text/html; charset=utf-8")
@@ -319,6 +321,17 @@ class H(BaseHTTPRequestHandler):
             if p == "/api/send_email":
                 res, why = mailer.send(CON, int(d.get("mid", 0)), today())
                 return self.send(200, {"result": res, "why": why})
+            if p in ("/api/test_run", "/api/test_reset"):
+                if flow.real_sends(CON) or TEST["running"]:
+                    return self.send(200, {"ok": False, "why": "В базе уже есть настоящие отправки или тест ещё идёт."})
+                if p == "/api/test_reset":
+                    from . import demo
+                    demo.clear(CON)
+                    flow.build_day(CON, today())
+                    TEST.update(sent=0, total=0, opened=0, replied=0)
+                    return self.send(200, {"ok": True})
+                threading.Thread(target=test_run, daemon=True).start()
+                return self.send(200, {"ok": True})
             if p == "/api/resume" and d.get("channel") in guard.RAMP:
                 guard.resume(CON, d["channel"], dt.datetime.now().isoformat(timespec="seconds"))
                 return self.send(200, {"ok": True})
@@ -330,6 +343,47 @@ class H(BaseHTTPRequestHandler):
                         db.set_setting(CON, k, str(d[k])[:120])
                 return self.send(200, {"ok": True})
         return self.send(404, {"error": "нет такого адреса"})
+
+
+TEST = {"running": False, "sent": 0, "total": 0, "opened": 0, "replied": 0}
+
+
+def test_run(gap=1.0):
+    """Тестовый прогон: машина сама проходит очередь на сегодня, как при автоотправке, только быстро и НИКОМУ НЕ ШЛЁТ.
+    Письма складываются файлами в machine/data/outbox, WhatsApp только отмечается. Потом условные открытия и ответ,
+    чтобы было видно, как наполняются «Тёплые». Все события помечены как пример."""
+    import random
+    import time
+    day = today()
+    with LOCK:
+        ms = CON.execute("SELECT m.id, m.channel, l.id lid, l.code FROM messages m JOIN laundries l ON l.id=m.laundry_id WHERE m.day=? AND m.status='ready' ORDER BY m.id", (day,)).fetchall()
+        TEST.update(running=True, sent=0, total=len(ms), opened=0, replied=0)
+    try:
+        for m in ms:
+            time.sleep(gap)
+            with LOCK:
+                if m["channel"] == "email":
+                    row = CON.execute("SELECT * FROM messages WHERE id=?", (m["id"],)).fetchone()
+                    l = CON.execute("SELECT * FROM laundries WHERE id=?", (m["lid"],)).fetchone()
+                    os.makedirs(mailer.OUTBOX, exist_ok=True)
+                    with open(os.path.join(mailer.OUTBOX, f"test-{day}-{m['code']}.eml"), "wb") as f:
+                        f.write(bytes(mailer.build(CON, row, l)))
+                flow.mark_sent(CON, m["id"], day, force=True)
+                flow.tag_demo(CON, m["lid"])
+                CON.commit()
+                TEST["sent"] += 1
+        rnd = random.Random(day)
+        for m in rnd.sample(list(ms), k=max(1, len(ms) // 3)):
+            time.sleep(gap)
+            with LOCK:
+                flow.track(CON, m["code"], "open", demo=True)
+                flow.track(CON, m["code"], "read", rnd.choice([20, 45, 70, 130]), demo=True)
+                TEST["opened"] += 1
+                if TEST["opened"] == 2:
+                    flow.mark(CON, m["lid"], "reply", day, demo=True)
+                    TEST["replied"] += 1
+    finally:
+        TEST["running"] = False
 
 
 def auto_loop(stop):

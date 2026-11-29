@@ -4,6 +4,7 @@
   var view = document.getElementById('view'), card = document.getElementById('card'), shade = document.getElementById('shade');
   var COLORS = { queued: 'var(--pz-blue)', sent: 'var(--pz-blue)', opened: 'var(--pz-yellow)', replied: 'var(--pz-green)', talk: 'var(--pz-green)', call: 'var(--pz-red)', won: 'var(--pz-green)', stop: 'var(--ink)', lost: 'var(--ink)' };
   var MONTHS = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+  var poll;
   var baseState = { q: '', status: '', channel: '', offer: '', page: 0 }, sumBy = 'offer';
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -26,6 +27,10 @@
       h += '<div class="top"><div><p class="eyebrow">Сегодня</p><h1>' + dayRu(d.day) + '</h1></div>' + (s.demo ? '<span class="pill demo">Пример, цифры условные</span>' : '') + '<span class="sp"></span>' +
         chanPill(d.channels.wa) + chanPill(d.channels.email) + '</div>';
       h += alerts(d.channels);
+      if (d.test.running || d.test.sent) h += '<div class="alert soft test"><span class="pulse' + (d.test.running ? ' on' : '') + '"></span>' + (d.test.running ? 'Тест идёт' : 'Тест прошёл') + ': отправлено ' + d.test.sent + ' из ' + d.test.total + ', открыли ' + d.test.opened + ', ответили ' + d.test.replied + '. Никому не уходит.</div>';
+      else if (d.test.mode) h += '<div class="alert soft">Тестовые контакты включены: всё уходит на ваш номер и вашу почту.</div>';
+      clearTimeout(poll);
+      if (d.test.running) poll = setTimeout(function () { if ((location.hash || '#today') === '#today') today(); }, 900);
       h += '<div class="tiles">' +
         '<div class="tile lead"><i style="--c:var(--pz-blue)"></i><b>' + s.ready + '</b><span>Написать сегодня</span></div>' +
         '<div class="tile"><i style="--c:var(--pz-yellow)"></i><b>' + s.opened + '</b><span>Открыли страницу</span></div>' +
@@ -105,6 +110,12 @@
       }
       var h = '<div class="top"><div><p class="eyebrow">Каналы</p><h1>Защита номера и ящика</h1></div><span class="sp"></span><span class="pill">Стоп-лист · ' + d.stoplist + '</span></div>' +
         '<div class="chan">' + box(d.wa, 'wa') + box(d.email, 'email') + '</div>' +
+        '<section class="box rules"><div class="box-h"><h2>Тест</h2><span class="sp"></span>' + (d.test.mode ? '<span class="pill warn">Тестовые контакты включены</span>' : '') + '</div>' +
+        '<div class="acts" style="margin-top:0"><button class="btn primary sm" id="trun"' + (d.test.can && !d.test.running ? '' : ' disabled') + '>Тестовый прогон</button>' +
+        '<button class="btn sm" id="treset"' + (d.test.can && !d.test.running ? '' : ' disabled') + '>Сбросить тест</button></div>' +
+        '<p class="note" style="margin-top:10px">Прогон: машина сама проходит очередь, никому не уходит.</p>' +
+        '<div class="filters" style="margin:16px 0 0"><input class="search" id="tphone" placeholder="Ваш номер WhatsApp" value="' + esc(d.settings.test_phone) + '"><input class="search" id="temail" placeholder="Ваша почта" value="' + esc(d.settings.test_email) + '">' +
+        '<button class="btn sm' + (d.test.mode ? '' : ' dark') + '" id="tmode">' + (d.test.mode ? 'Выключить тестовые контакты' : 'Слать всё на эти контакты') + '</button></div></section>' +
         '<section class="box rules"><div class="box-h"><h2>Как машина бережёт номер</h2></div><ul>' +
         '<li>В день пишет мало и прибавляет по неделям.</li><li>Одному владельцу одно сообщение, даже если точек несколько.</li>' +
         '<li>Кто попросил не писать, попадает в стоп-лист навсегда.</li><li>Отказов стало много: канал сам встаёт на паузу.</li>' +
@@ -112,6 +123,11 @@
         '<li>Сама шлёт почту через ящик LamaLux. В WhatsApp сама шлёт только через официальный API, иначе отправляет менеджер.</li></ul></section>';
       view.innerHTML = h;
       view.querySelectorAll('[data-resume]').forEach(function (b) { b.onclick = function () { post('/api/resume', { channel: b.dataset.resume }).then(channels); }; });
+      document.getElementById('trun').onclick = function () { post('/api/test_run').then(function (r) { if (r.why) window.alert(r.why); location.hash = '#today'; }); };
+      document.getElementById('treset').onclick = function () { post('/api/test_reset').then(function (r) { if (r.why) window.alert(r.why); channels(); }); };
+      document.getElementById('tmode').onclick = function () {
+        post('/api/settings', { test_phone: document.getElementById('tphone').value.trim(), test_email: document.getElementById('temail').value.trim(), test_mode: d.test.mode ? 0 : 1 }).then(channels);
+      };
       view.querySelectorAll('[data-set]').forEach(function (b) { b.onclick = function () { var o = {}; o[b.dataset.set] = b.dataset.val; post('/api/settings', o).then(channels); }; });
     });
   }

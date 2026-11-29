@@ -7,7 +7,8 @@ import json
 from . import db, guard, rules, texts
 
 DEFAULTS = {"firmante": "Carlos", "tel": "+34 613 856 675", "public_base": "https://lamalux.online", "variants": "q,l",
-            "from_email": "", "email_photo": "2", "wa_image": ""}   # email_photo: с какого шага письма прикладывать фото (0 = никогда)
+            "from_email": "", "email_photo": "2", "wa_image": "",
+            "test_mode": "0", "test_phone": "", "test_email": ""}   # тест: всё уходит на свои номер и почту   # email_photo: с какого шага письма прикладывать фото (0 = никогда)
 
 
 def cfg(con, k):
@@ -33,6 +34,28 @@ def mark_offices(con):
     con.execute("""UPDATE laundries SET status='office' WHERE status='new' AND owner_key IN
                    (SELECT owner_key FROM laundries GROUP BY owner_key HAVING COUNT(*)>=?)""", (rules.OFFICE_FROM,))
     con.commit()
+
+
+def test_on(con):
+    return cfg(con, "test_mode") == "1"
+
+
+def phone_to(con, l):
+    """Кому на самом деле уйдёт WhatsApp: в тесте на свой номер, владельцу прачечной не пишем."""
+    return cfg(con, "test_phone") if test_on(con) else rules.first(l["mobile"])
+
+
+def email_to(con, l):
+    return cfg(con, "test_email") if test_on(con) else rules.first(l["email"])
+
+
+def real_sends(con):
+    """Сколько настоящих отправок в базе (не пример и не тест). Пока их нет, тест можно запускать и сбрасывать."""
+    return con.execute("SELECT COUNT(*) FROM events WHERE kind='sent' AND (data='' OR json_extract(data,'$.demo') IS NULL)").fetchone()[0]
+
+
+def tag_demo(con, lid):
+    con.execute("UPDATE events SET data=json_set(COALESCE(NULLIF(data,''),'{}'),'$.demo',1) WHERE laundry_id=?", (lid,))
 
 
 def link_for(con, l):

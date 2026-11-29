@@ -334,6 +334,17 @@ class Auto(unittest.TestCase):
         self.assertEqual(seen[0]["template"]["language"]["code"], "es_ES")
         self.assertEqual(self.con.execute("SELECT status FROM messages WHERE id=?", (m["id"],)).fetchone()[0], "sent")
 
+    def test_test_mode_redirects_everything_to_own_contacts(self):
+        for k, v in (("test_mode", 1), ("test_phone", "600 123 123"), ("test_email", "yo@mio.es")):
+            db.set_setting(self.con, k, v)
+        m = self.con.execute("SELECT * FROM messages WHERE channel='wa' ORDER BY id LIMIT 1").fetchone()
+        l = self.con.execute("SELECT * FROM laundries WHERE id=?", (m["laundry_id"],)).fetchone()
+        self.assertEqual(wa_cloud.payload(self.con, m, l)["to"], "34600123123")       # владельцу прачечной не уходит
+        me = self.con.execute("SELECT * FROM messages WHERE channel='email' LIMIT 1").fetchone()
+        le = self.con.execute("SELECT * FROM laundries WHERE id=?", (me["laundry_id"],)).fetchone()
+        self.assertEqual(mailer.build(self.con, me, le)["To"], "yo@mio.es")
+        self.assertEqual(flow.real_sends(self.con), 0)
+
     def test_templates_for_meta(self):
         ts = wa_cloud.templates()
         self.assertEqual(len(ts), 3 * 7)
